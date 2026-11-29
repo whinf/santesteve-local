@@ -50,6 +50,18 @@
     "town": "Martorell"
    },
    {
+    "address": "Cl Pau Claris, 13",
+    "hours": "L-D: 24H",
+    "lat": "41.475167",
+    "lon": "1.927778",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.745,
+     "g95": 1.559
+    },
+    "town": "Martorell"
+   },
+   {
     "address": "Carretera Nacional Ii Km. 588",
     "hours": "L-D: 24H",
     "lat": "41.482111",
@@ -98,18 +110,6 @@
     "town": "Martorell"
    },
    {
-    "address": "Cl Pau Claris, 13",
-    "hours": "L-D: 24H",
-    "lat": "41.475167",
-    "lon": "1.927778",
-    "name": "REPSOL",
-    "prices": {
-     "diesel": 1.745,
-     "g95": 1.559
-    },
-    "town": "Martorell"
-   },
-   {
     "address": "Calle Lapedrosa, 20",
     "hours": "L-D: 24H",
     "lat": "41.496417",
@@ -134,30 +134,6 @@
     "town": "Masquefa"
    },
    {
-    "address": "Calle Carretera de Martorell, 24",
-    "hours": "L-D: 24H",
-    "lat": "41.453250",
-    "lon": "1.969639",
-    "name": "NIEVES",
-    "prices": {
-     "diesel": 1.729,
-     "g95": 1.514
-    },
-    "town": "Sant Andreu de la Barca"
-   },
-   {
-    "address": "Carretera Nacional Ii Km. 593",
-    "hours": "L-D: 24H",
-    "lat": "41.452806",
-    "lon": "1.969167",
-    "name": "PETROMIRALLES",
-    "prices": {
-     "diesel": 1.729,
-     "g95": 1.514
-    },
-    "town": "Sant Andreu de la Barca"
-   },
-   {
     "address": "Carretera Ctra Nacional Ii (SECTOR 21) Parking C. Comercial Atrium Km.",
     "hours": "L-D: 24H",
     "lat": "41.452611",
@@ -178,6 +154,30 @@
     "prices": {
      "diesel": 1.719,
      "g95": 1.549
+    },
+    "town": "Sant Andreu de la Barca"
+   },
+   {
+    "address": "Carretera Nacional Ii Km. 593",
+    "hours": "L-D: 24H",
+    "lat": "41.452806",
+    "lon": "1.969167",
+    "name": "PETROMIRALLES",
+    "prices": {
+     "diesel": 1.729,
+     "g95": 1.514
+    },
+    "town": "Sant Andreu de la Barca"
+   },
+   {
+    "address": "Calle Carretera de Martorell, 24",
+    "hours": "L-D: 24H",
+    "lat": "41.453250",
+    "lon": "1.969639",
+    "name": "NIEVES",
+    "prices": {
+     "diesel": 1.729,
+     "g95": 1.514
     },
     "town": "Sant Andreu de la Barca"
    },
@@ -252,7 +252,7 @@
     "town": "Gelida"
    }
   ],
-  "updated": "29/11/2026 15:32:47"
+  "updated": "29/11/2026 23:16:10"
  },
- "fetched": "2026-11-29T15:31:19+01:00"
+ "fetched": "2026-11-29T23:15:47+01:00"
 }
