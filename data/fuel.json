@@ -8,8 +8,8 @@
     "lon": "1.883722",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.729,
-     "g95": 1.559
+     "diesel": 1.725,
+     "g95": 1.549
     },
     "town": "Sant Esteve Sesrovires"
    },
@@ -26,14 +26,14 @@
     "town": "Sant Esteve Sesrovires"
    },
    {
-    "address": "Cl Pau Claris, 13",
+    "address": "Avenida Comte de Llobregat, 4",
     "hours": "L-D: 24H",
-    "lat": "41.475167",
-    "lon": "1.927778",
-    "name": "REPSOL",
+    "lat": "41.482806",
+    "lon": "1.919778",
+    "name": "PETROPRIX",
     "prices": {
-     "diesel": 1.749,
-     "g95": 1.569
+     "diesel": 1.549,
+     "g95": 1.299
     },
     "town": "Martorell"
    },
@@ -62,18 +62,6 @@
     "town": "Martorell"
    },
    {
-    "address": "Carretera N-2 Km. 593,5",
-    "hours": "L-V: 06:00-21:00; S: 08:00-13:00",
-    "lat": "41.489222",
-    "lon": "1.913083",
-    "name": "PETRONOR",
-    "prices": {
-     "diesel": 1.749,
-     "g95": 1.559
-    },
-    "town": "Martorell"
-   },
-   {
     "address": "Avinguda Compte del Llobregat, 35",
     "hours": "L-D: 24H",
     "lat": "41.484889",
@@ -86,14 +74,14 @@
     "town": "Martorell"
    },
    {
-    "address": "Avenida Comte de Llobregat, 4",
-    "hours": "L-D: 24H",
-    "lat": "41.482806",
-    "lon": "1.919778",
-    "name": "PETROPRIX",
+    "address": "Carretera N-2 Km. 593,5",
+    "hours": "L-V: 06:00-21:00; S: 08:00-13:00",
+    "lat": "41.489222",
+    "lon": "1.913083",
+    "name": "PETRONOR",
     "prices": {
-     "diesel": 1.549,
-     "g95": 1.299
+     "diesel": 1.745,
+     "g95": 1.549
     },
     "town": "Martorell"
    },
@@ -104,8 +92,20 @@
     "lon": "1.948361",
     "name": "MOEVE",
     "prices": {
-     "diesel": 1.809,
-     "g95": 1.604
+     "diesel": 1.759,
+     "g95": 1.579
+    },
+    "town": "Martorell"
+   },
+   {
+    "address": "Cl Pau Claris, 13",
+    "hours": "L-D: 24H",
+    "lat": "41.475167",
+    "lon": "1.927778",
+    "name": "REPSOL",
+    "prices": {
+     "diesel": 1.745,
+     "g95": 1.559
     },
     "town": "Martorell"
    },
@@ -134,11 +134,11 @@
     "town": "Masquefa"
    },
    {
-    "address": "Carretera Nacional Ii Km. 593",
+    "address": "Calle Carretera de Martorell, 24",
     "hours": "L-D: 24H",
-    "lat": "41.452806",
-    "lon": "1.969167",
-    "name": "PETROMIRALLES",
+    "lat": "41.453250",
+    "lon": "1.969639",
+    "name": "NIEVES",
     "prices": {
      "diesel": 1.729,
      "g95": 1.514
@@ -146,11 +146,11 @@
     "town": "Sant Andreu de la Barca"
    },
    {
-    "address": "Calle Carretera de Martorell, 24",
+    "address": "Carretera Nacional Ii Km. 593",
     "hours": "L-D: 24H",
-    "lat": "41.453250",
-    "lon": "1.969639",
-    "name": "NIEVES",
+    "lat": "41.452806",
+    "lon": "1.969167",
+    "name": "PETROMIRALLES",
     "prices": {
      "diesel": 1.729,
      "g95": 1.514
@@ -176,8 +176,8 @@
     "lon": "1.981333",
     "name": "PETROCAT DIRECTE",
     "prices": {
-     "diesel": 1.729,
-     "g95": 1.559
+     "diesel": 1.719,
+     "g95": 1.549
     },
     "town": "Sant Andreu de la Barca"
    },
@@ -252,7 +252,7 @@
     "town": "Gelida"
    }
   ],
-  "updated": "28/11/2026 23:14:27"
+  "updated": "29/11/2026 15:32:47"
  },
- "fetched": "2026-11-28T23:14:09+01:00"
+ "fetched": "2026-11-29T15:31:19+01:00"
 }
