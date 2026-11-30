@@ -1,6 +1,32 @@
 {
  "data": [
   {
+   "company": "Empresa de Sant Esteve Sesrovires",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1885,
+    1886
+   ],
+   "title": "Fisioterapeuta residència geriàtrica",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329872"
+  },
+  {
+   "company": "Serveis Municipals Sant Esteve Sesrovires S.L.U",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1552,
+    1615
+   ],
+   "title": "Gerocultor/a residència geriàtrica indefinit tardes",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329899"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-26",
@@ -142,19 +168,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327051"
   },
   {
-   "company": "Empresa de Sant Esteve Sesrovires",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-16",
-   "hours": "Jornada completa",
-   "salary": [
-    1885,
-    1886
-   ],
-   "title": "Fisioterapeuta residència geriàtrica",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326963"
-  },
-  {
    "company": "Residència",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-16",
@@ -202,19 +215,6 @@
    "title": "Personal gerocultor residència geriàtrica (tarda caps de setmana)",
    "town": "SANT ESTEVE SESROVIRES",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326226"
-  },
-  {
-   "company": "Serveis Municipals Sant Esteve Ssesrovires S.L.U",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-09-30",
-   "hours": "Jornada completa",
-   "salary": [
-    1552,
-    1615
-   ],
-   "title": "Gerocultor/a residència geriàtrica suplència tardes",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325846"
   },
   {
    "company": "LYL INGENIERIA, S.L.",
@@ -652,19 +652,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632152"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-06",
-   "hours": "Jornada completa",
-   "salary": [
-    1285,
-    1285
-   ],
-   "title": "Operador/a de qualitat en indústries gràfiques_31534",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202631534"
-  },
-  {
    "company": "Càritas Diocesana de Sant Feliu de Llobregat",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-10-30",
@@ -818,19 +805,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327341"
   },
   {
-   "company": "CELYMAR SERVICIOS DE OUTSOURCING,S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-09-30",
-   "hours": "Jornada intensiva",
-   "salary": [
-    580,
-    590
-   ],
-   "title": "Limpiador/a oficinas en abrera y esparreguera 15.30h horas semana",
-   "town": "ABRERA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325872"
-  },
-  {
    "company": "LLAR SANT JORDI, S.L",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-01",
@@ -855,6 +829,19 @@
    "title": "Educacion sociocultural",
    "town": "GELIDA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326020"
+  },
+  {
+   "company": "RESIDÈNCIA PER LA TERCERA EDAT L'ONADA SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-11-30",
+   "hours": "Jornada completa",
+   "salary": [
+    1500,
+    1600
+   ],
+   "title": "Auxiliar tècnic/a d'infermeria (tcae) a jornada completa a onacare can sunyer (castellví de rosanes)",
+   "town": "CASTELLVÍ DE ROSANES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329859"
   },
   {
    "company": "ONACARE GLOBAL S.L",
@@ -896,5 +883,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-11-29T15:31:19+01:00"
+ "fetched": "2026-11-30T18:23:15+01:00"
 }
