@@ -7,7 +7,7 @@
     "published": "2026-11-12",
     "short": false,
     "title": "Ple extraordinari 12 novembre 2026",
-    "views": 1167
+    "views": 1180
    },
    {
     "channel": "rtv10",
@@ -15,7 +15,7 @@
     "published": "2026-10-01",
     "short": false,
     "title": "Ple ordinari 30 setembre 2026",
-    "views": 990
+    "views": 998
    },
    {
     "channel": "rtv10",
@@ -23,7 +23,7 @@
     "published": "2026-10-05",
     "short": false,
     "title": "Ple extraordinari 5 octubre 2026",
-    "views": 685
+    "views": 687
    },
    {
     "channel": "rtv10",
@@ -31,7 +31,15 @@
     "published": "2026-10-06",
     "short": false,
     "title": "Alcaldessa sortida pacte i reordenació gover",
-    "views": 476
+    "views": 477
+   },
+   {
+    "channel": "rtv10",
+    "id": "HzO1CaE-CEY",
+    "published": "2026-11-30",
+    "short": false,
+    "title": "Ple ordinari 30 novembre 2026",
+    "views": 419
    },
    {
     "channel": "rtv10",
@@ -47,7 +55,7 @@
     "published": "2026-10-29",
     "short": false,
     "title": "Inauguració planta SAICA a Sant Esteve Sesrovires 28.10.2026",
-    "views": 111
+    "views": 112
    },
    {
     "channel": "rtv10",
@@ -112,16 +120,8 @@
     "short": true,
     "title": "Balls gallegos i aragonesos",
     "views": 26
-   },
-   {
-    "channel": "rtv10",
-    "id": "HzO1CaE-CEY",
-    "published": "2026-11-30",
-    "short": false,
-    "title": "Ple ordinari 30 novembre 2026",
-    "views": 0
    }
   ]
  },
- "fetched": "2026-11-30T18:23:15+01:00"
+ "fetched": "2026-12-01T10:04:58+01:00"
 }

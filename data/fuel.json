@@ -8,8 +8,8 @@
     "lon": "1.883722",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.725,
-     "g95": 1.549
+     "diesel": 1.745,
+     "g95": 1.555
     },
     "town": "Sant Esteve Sesrovires"
    },
@@ -32,56 +32,8 @@
     "lon": "1.927778",
     "name": "REPSOL",
     "prices": {
-     "diesel": 1.755,
-     "g95": 1.569
-    },
-    "town": "Martorell"
-   },
-   {
-    "address": "Carretera N-2 Km. 593,5",
-    "hours": "L-V: 06:00-21:00; S: 08:00-13:00",
-    "lat": "41.489222",
-    "lon": "1.913083",
-    "name": "PETRONOR",
-    "prices": {
-     "diesel": 1.745,
-     "g95": 1.549
-    },
-    "town": "Martorell"
-   },
-   {
-    "address": "Avinguda Compte del Llobregat, 35",
-    "hours": "L-D: 24H",
-    "lat": "41.484889",
-    "lon": "1.915806",
-    "name": "PETROLOWCOST SL",
-    "prices": {
-     "diesel": 1.589,
-     "g95": 1.329
-    },
-    "town": "Martorell"
-   },
-   {
-    "address": "Carretera Nacional Ii Km. 588",
-    "hours": "L-D: 24H",
-    "lat": "41.482111",
-    "lon": "1.919500",
-    "name": "CARREFOUR",
-    "prices": {
-     "diesel": 1.679,
-     "g95": 1.419
-    },
-    "town": "Martorell"
-   },
-   {
-    "address": "Cr N-2, 591,3",
-    "hours": "L-D: 06:00-22:00",
-    "lat": "41.464778",
-    "lon": "1.948361",
-    "name": "MOEVE",
-    "prices": {
-     "diesel": 1.749,
-     "g95": 1.569
+     "diesel": 1.759,
+     "g95": 1.555
     },
     "town": "Martorell"
    },
@@ -98,6 +50,42 @@
     "town": "Martorell"
    },
    {
+    "address": "Carretera N-2 Km. 593,5",
+    "hours": "L-V: 06:00-21:00; S: 08:00-13:00",
+    "lat": "41.489222",
+    "lon": "1.913083",
+    "name": "PETRONOR",
+    "prices": {
+     "diesel": 1.755,
+     "g95": 1.545
+    },
+    "town": "Martorell"
+   },
+   {
+    "address": "Carretera Nacional Ii Km. 588",
+    "hours": "L-D: 24H",
+    "lat": "41.482111",
+    "lon": "1.919500",
+    "name": "CARREFOUR",
+    "prices": {
+     "diesel": 1.679,
+     "g95": 1.419
+    },
+    "town": "Martorell"
+   },
+   {
+    "address": "Avinguda Compte del Llobregat, 35",
+    "hours": "L-D: 24H",
+    "lat": "41.484889",
+    "lon": "1.915806",
+    "name": "PETROLOWCOST SL",
+    "prices": {
+     "diesel": 1.589,
+     "g95": 1.329
+    },
+    "town": "Martorell"
+   },
+   {
     "address": "Avenida Comte Llobregat, 107",
     "hours": "L-D: 24H",
     "lat": "41.491111",
@@ -108,6 +96,30 @@
      "g95": 1.299
     },
     "town": "Martorell"
+   },
+   {
+    "address": "Cr N-2, 591,3",
+    "hours": "L-D: 06:00-22:00",
+    "lat": "41.464778",
+    "lon": "1.948361",
+    "name": "MOEVE",
+    "prices": {
+     "diesel": 1.759,
+     "g95": 1.579
+    },
+    "town": "Martorell"
+   },
+   {
+    "address": "Calle Lapedrosa, 20",
+    "hours": "L-D: 24H",
+    "lat": "41.496417",
+    "lon": "1.825611",
+    "name": "PEDROSA CENTER",
+    "prices": {
+     "diesel": 1.559,
+     "g95": 1.319
+    },
+    "town": "Masquefa"
    },
    {
     "address": "Poligono Ind. la Pedrosa, S/N",
@@ -122,16 +134,16 @@
     "town": "Masquefa"
    },
    {
-    "address": "Calle Lapedrosa, 20",
+    "address": "Carretera Nacional Ii Km. 593",
     "hours": "L-D: 24H",
-    "lat": "41.496417",
-    "lon": "1.825611",
-    "name": "PEDROSA CENTER",
+    "lat": "41.452806",
+    "lon": "1.969167",
+    "name": "PETROMIRALLES",
     "prices": {
-     "diesel": 1.559,
-     "g95": 1.319
+     "diesel": 1.729,
+     "g95": 1.514
     },
-    "town": "Masquefa"
+    "town": "Sant Andreu de la Barca"
    },
    {
     "address": "Calle Carretera de Martorell, 24",
@@ -153,19 +165,7 @@
     "name": "PETROCAT DIRECTE",
     "prices": {
      "diesel": 1.719,
-     "g95": 1.549
-    },
-    "town": "Sant Andreu de la Barca"
-   },
-   {
-    "address": "Carretera Nacional Ii Km. 593",
-    "hours": "L-D: 24H",
-    "lat": "41.452806",
-    "lon": "1.969167",
-    "name": "PETROMIRALLES",
-    "prices": {
-     "diesel": 1.729,
-     "g95": 1.514
+     "g95": 1.545
     },
     "town": "Sant Andreu de la Barca"
    },
@@ -194,17 +194,6 @@
     "town": "Abrera"
    },
    {
-    "address": "Calle Treball, 1",
-    "hours": "L-D: 24H",
-    "lat": "41.514583",
-    "lon": "1.897944",
-    "name": "HAM",
-    "prices": {
-     "diesel": 1.689
-    },
-    "town": "Abrera"
-   },
-   {
     "address": "Calle Salvador Segui,1,",
     "hours": "L-D: 24H",
     "lat": "41.515306",
@@ -213,6 +202,17 @@
     "prices": {
      "diesel": 1.689,
      "g95": 1.459
+    },
+    "town": "Abrera"
+   },
+   {
+    "address": "Calle Treball, 1",
+    "hours": "L-D: 24H",
+    "lat": "41.514583",
+    "lon": "1.897944",
+    "name": "HAM",
+    "prices": {
+     "diesel": 1.689
     },
     "town": "Abrera"
    },
@@ -252,7 +252,7 @@
     "town": "Gelida"
    }
   ],
-  "updated": "30/11/2026 18:32:07"
+  "updated": "01/12/2026 10:06:24"
  },
- "fetched": "2026-11-30T18:23:15+01:00"
+ "fetched": "2026-12-01T10:04:58+01:00"
 }

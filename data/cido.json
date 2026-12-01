@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-11-30",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 22.1,
-   "org": "Ajuntament d'Esplugues de Llobregat",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Economista",
-   "url": "https://cido.diba.cat/oposicions/22498237"
-  },
-  {
-   "end": "2026-11-30",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Clinical Scientist - Biostatistics and Data Science - BIO-HEART",
-   "url": "https://cido.diba.cat/oposicions/22561914"
-  },
-  {
-   "end": "2026-11-30",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Institut de Ciències Fotòniques (ICFO)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Biology Lab Research Support Technician",
-   "url": "https://cido.diba.cat/oposicions/22427772"
-  },
-  {
    "end": "2026-12-01",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -683,6 +650,17 @@
    "url": "https://cido.diba.cat/oposicions/22539792"
   },
   {
+   "end": "2026-12-14",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician - Vascular Risk Unit",
+   "url": "https://cido.diba.cat/oposicions/22586692"
+  },
+  {
    "end": "2026-12-15",
    "group": "A1",
    "kind": "Funcionari",
@@ -758,6 +736,72 @@
    "pool": true,
    "title": "Borsa de treball de places de Tècnic superior psicòleg per al Servei d'Atenció a la Infància i l'Adolescència del Baix Llobregat (SEAIA)",
    "url": "https://cido.diba.cat/oposicions/22538186"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Encarregat de paleteria",
+   "url": "https://cido.diba.cat/oposicions/22552682"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic auxiliar d'educació",
+   "url": "https://cido.diba.cat/oposicions/22552947"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A2",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic d'Arxiu",
+   "url": "https://cido.diba.cat/oposicions/22553028"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A2",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic d'esports",
+   "url": "https://cido.diba.cat/oposicions/22552730"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A2",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic de Joventut",
+   "url": "https://cido.diba.cat/oposicions/22553003"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic de desenvolupament professional",
+   "url": "https://cido.diba.cat/oposicions/22552980"
   },
   {
    "end": "2026-12-16",
@@ -879,6 +923,17 @@
    "pool": false,
    "title": "1 plaça de PICs@ICFO Strategic Initiative: Innovation Manager: Photonics Integrated Circuits (PICs) Portfolio",
    "url": "https://cido.diba.cat/oposicions/22529290"
+  },
+  {
+   "end": "2026-12-21",
+   "group": "C1",
+   "kind": "Funcionari interí",
+   "km": 5.6,
+   "org": "Ajuntament d'Olesa de Montserrat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Cap de Departament d'Innovació i Qualitat",
+   "url": "https://cido.diba.cat/oposicions/22586574"
   },
   {
    "end": "2026-12-22",
@@ -1299,5 +1354,5 @@
    "url": "https://cido.diba.cat/oposicions/22220170"
   }
  ],
- "fetched": "2026-11-30T18:23:15+01:00"
+ "fetched": "2026-12-01T10:04:58+01:00"
 }

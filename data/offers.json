@@ -217,6 +217,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326226"
   },
   {
+   "company": "Centro médico",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada intensiva",
+   "salary": [
+    1300,
+    1900
+   ],
+   "title": "Enfermero/a",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329968"
+  },
+  {
    "company": "LYL INGENIERIA, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-25",
@@ -588,19 +601,6 @@
   },
   {
    "company": "EULEN.SA",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-01",
-   "hours": "Jornada completa",
-   "salary": [
-    1217,
-    1217
-   ],
-   "title": "Limpiador/a - jornada completa (martorell)",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326011"
-  },
-  {
-   "company": "EULEN.SA",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-25",
    "hours": "Jornada parcial (8 hores - jornada setmanal)",
@@ -805,32 +805,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327341"
   },
   {
-   "company": "LLAR SANT JORDI, S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial tarda (886 hores - jornada anual)",
-   "salary": [
-    750,
-    780
-   ],
-   "title": "Enfermero/a",
-   "town": "GELIDA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326019"
-  },
-  {
-   "company": "LLAR SANT JORDI, S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-01",
-   "hours": "Jornada parcial tarda (886 hores - jornada anual)",
-   "salary": [
-    589,
-    590
-   ],
-   "title": "Educacion sociocultural",
-   "town": "GELIDA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326020"
-  },
-  {
    "company": "RESIDÈNCIA PER LA TERCERA EDAT L'ONADA SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -883,5 +857,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-11-30T18:23:15+01:00"
+ "fetched": "2026-12-01T10:04:58+01:00"
 }

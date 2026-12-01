@@ -1213,42 +1213,6 @@
      "business"
     ]
    },
-   "931664": {
-    "budget": 35300,
-    "checked": "2026-11-30",
-    "end": "2026-11-30",
-    "id": "931664",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-09-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-09-25",
-    "term": "",
-    "title": "Resolución de 24 de septiembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en NAFEM SHOW Orlando Fl, del 11 de febrero de 2027 al 13 de febrero de 2027.",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
-   "931689": {
-    "budget": 88590,
-    "checked": "2026-11-30",
-    "end": "2026-11-30",
-    "id": "931689",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-09-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-09-25",
-    "term": "",
-    "title": "Resolución de 24 de septiembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en SIRHA Lyon, Francia del 21 de enero de 2027 al 25 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "931749": {
     "budget": 100000,
     "checked": "2026-11-30",
@@ -1409,24 +1373,6 @@
     "title_ca": "",
     "who": [
      "business"
-    ]
-   },
-   "938088": {
-    "budget": 160000,
-    "checked": "2026-11-30",
-    "end": "",
-    "id": "938088",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
-    "purpose": "Cultura",
-    "received": "2026-10-27",
-    "region": "CATALUÑA",
-    "start": "2026-10-31",
-    "term": "1 Mesos",
-    "title": "Ayudas a las universidades del sistema universitario de Cataluña para la edición de libros de texto, manuales universitarios, libros científico-técnicos o de referencia, en soporte papel o electrónico, escritos o traducidos en lengua catalana (MANUALS)",
-    "title_ca": "Aajuts a les universitats del sistema universitari de Catalunya per a l’edició de llibres de text, manuals universitaris, llibres cientificotècnics o de referència, en suport paper o electrònic, escrits o traduïts en llengua catalana (MANUALS)",
-    "who": [
-     "entities"
     ]
    },
    "938389": {
@@ -1627,24 +1573,6 @@
      "business"
     ]
    },
-   "938528": {
-    "budget": 100000,
-    "checked": "2026-11-30",
-    "end": "2026-11-30",
-    "id": "938528",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-30",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación WHO'S NEXT I París del 16 de enero de 2027 al 18 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "938566": {
     "budget": 50000,
     "checked": "2026-11-30",
@@ -1730,24 +1658,6 @@
     "start": "2026-10-28",
     "term": "",
     "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación en la Feria_Asociación Coterie,Magic,Designers&Agents y Brand Assembly Nueva York del 7-18/02/2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
-   "938595": {
-    "budget": 55000,
-    "checked": "2026-11-30",
-    "end": "2026-11-30",
-    "id": "938595",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-28",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación Whos' Next y SIL I 2027 París del 16 al 18 de enero de 2027",
     "title_ca": "",
     "who": [
      "business"
@@ -2499,7 +2409,7 @@
    },
    "944494": {
     "budget": 750000,
-    "checked": "2026-11-24",
+    "checked": "2026-12-01",
     "end": "",
     "id": "944494",
     "level": "AUTONOMICA",
@@ -2507,7 +2417,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-11-24",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-01",
     "term": "05 Dies Hàbils",
     "title": "Ayudas a las comunidades de regantes para la gestión sostenible del agua en relación con las medidas ambientales aplicables en zonas de la red Natura 2000",
     "title_ca": "Ajuts a les comunitats de regants per a la gestió sostenible de l'aigua en relació amb les mesures ambientals aplicables en zones de la xarxa Natura 2000",
@@ -4621,7 +4531,9 @@
    "931647",
    "931648",
    "931654",
+   "931664",
    "931674",
+   "931689",
    "931701",
    "931703",
    "931705",
@@ -4761,6 +4673,7 @@
    "937528",
    "937540",
    "937657",
+   "938088",
    "938244",
    "938362",
    "938365",
@@ -4774,9 +4687,11 @@
    "938491",
    "938518",
    "938522",
+   "938528",
    "938576",
    "938580",
    "938582",
+   "938595",
    "938643",
    "938649",
    "938650",
@@ -4963,5 +4878,5 @@
    "945667"
   ]
  },
- "fetched": "2026-11-30T18:23:15+01:00"
+ "fetched": "2026-12-01T10:04:58+01:00"
 }
