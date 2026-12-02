@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "GROWING UP HR SL",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    1950,
+    2300
+   ],
+   "title": "Coordinador/a magatzem - san esteve sesrovires - 209",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329961"
+  },
+  {
    "company": "Empresa de Sant Esteve Sesrovires",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -240,58 +253,6 @@
    "title": "Operarios/as de instalación",
    "town": "MARTORELL",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329574"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral temporal (6 mesos)",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    3674,
-    3674
-   ],
-   "title": "Metge/essa especialista en obstetrícia i ginecologia",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633072"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    3674,
-    3674
-   ],
-   "title": "Metges/esses especialistes en servei d'urgències",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633060"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    3674,
-    3674
-   ],
-   "title": "Metges/esses especialistes en anestesiologia i reanimació",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633078"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-25",
-   "hours": "Jornada completa",
-   "salary": [
-    3674,
-    3674
-   ],
-   "title": "Metge/essa cap servei d'urologia",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633069"
   },
   {
    "company": "CATERING CASANOVAS",
@@ -600,6 +561,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326220"
   },
   {
+   "company": "Com a casa menjadors escolars S.L",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-01",
+   "hours": "Jornada parcial (3 hores - jornada diaria)",
+   "salary": [
+    410,
+    515
+   ],
+   "title": "Vetlladors/es espai migdia (sant andreu de la barca)",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329997"
+  },
+  {
    "company": "EULEN.SA",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-25",
@@ -699,6 +673,19 @@
    "title": "Limpiadores/as - fin de semana / indefinido (sant andreu de la barca)",
    "town": "SANT ANDREU DE LA BARCA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326359"
+  },
+  {
+   "company": "ANANDA GESTION ETT",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-01",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    2200
+   ],
+   "title": "Administrativo/a contable – abrera",
+   "town": "ABRERA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330024"
   },
   {
    "company": "EMPRESA SECTOR QUÍMIC",
@@ -857,5 +844,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-01T10:04:58+01:00"
+ "fetched": "2026-12-02T10:23:17+01:00"
 }
