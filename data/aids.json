@@ -2461,24 +2461,6 @@
      "business"
     ]
    },
-   "944578": {
-    "budget": 28700,
-    "checked": "2026-12-02",
-    "end": "2026-12-02",
-    "id": "944578",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-11-25",
-    "term": "",
-    "title": "Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación IDEX 2027 Abu Dabi del 25 de enero de 2027 al 29 de enero de 2027.",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944611": {
     "budget": 8256,
     "checked": "2026-12-02",
@@ -2789,7 +2771,7 @@
    },
    "944949": {
     "budget": 1000000,
-    "checked": "2026-11-26",
+    "checked": "2026-12-03",
     "end": "",
     "id": "944949",
     "level": "AUTONOMICA",
@@ -2807,7 +2789,7 @@
    },
    "945017": {
     "budget": 1800000,
-    "checked": "2026-11-26",
+    "checked": "2026-12-03",
     "end": "2027-07-20",
     "id": "945017",
     "level": "AUTONOMICA",
@@ -2815,7 +2797,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-11-26",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-02",
     "term": "",
     "title": "Ayudas a la destilación de subproductos de la vinificación campaña 2026-2027",
     "title_ca": "Ajut a la destillació de subproductes de la vinificació, campanya 2026/2027",
@@ -2825,7 +2807,7 @@
    },
    "945034": {
     "budget": 12000,
-    "checked": "2026-11-26",
+    "checked": "2026-12-03",
     "end": "2026-12-29",
     "id": "945034",
     "level": "AUTONOMICA",
@@ -2833,7 +2815,7 @@
     "purpose": "Educación",
     "received": "2026-11-26",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-02",
     "term": "25 d'octubre de 2021",
     "title": "El objetivo de la ayuda Carnet Jove de Còmic es fomentar y promover el acceso profesional de los jóvenes dibujantes y guionistas de viñetas.",
     "title_ca": "L'objecte de l'ajut Carnet Jove de Còmic és fomentar i promoure l'accés al món professional dels joves dibuixants i guionistes de vinyetes.",
@@ -2843,7 +2825,7 @@
    },
    "945036": {
     "budget": 280000,
-    "checked": "2026-11-26",
+    "checked": "2026-12-03",
     "end": "",
     "id": "945036",
     "level": "AUTONOMICA",
@@ -3097,27 +3079,82 @@
     "who": [
      "business"
     ]
+   },
+   "946362": {
+    "budget": 500000,
+    "checked": "2026-12-03",
+    "end": "2027-01-20",
+    "id": "946362",
+    "level": "AUTONOMICA",
+    "organ": "OFICINA DE SUPORT A LA INICIATIVA CULTURAL",
+    "purpose": "Cultura",
+    "received": "2026-12-02",
+    "region": "CATALUÑA",
+    "start": "2026-12-11",
+    "term": "",
+    "title": "Convocatoria de subvenciones para el impulso de la accesibilidad a las bibliotecas integradas en el Sistema de Lectura Pública de Cataluña",
+    "title_ca": "Convocatòria de subvencions per a l'impuls de l'accessibilitat a les biblioteques integrades en el Sistema de Lectura Pública de Catalunya",
+    "who": [
+     "entities"
+    ]
+   },
+   "946400": {
+    "budget": 98000,
+    "checked": "2026-12-03",
+    "end": "2027-01-25",
+    "id": "946400",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Educación",
+    "received": "2026-12-02",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
+    "title_ca": "Convocatòria d'ajuts a l'estudiantat universitari de centres adscrits (ACA 2026-2027)",
+    "who": [
+     "people"
+    ]
+   },
+   "946404": {
+    "budget": 3000000,
+    "checked": "2026-12-03",
+    "end": "2027-03-01",
+    "id": "946404",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-02",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas destinadas a la implementación de estrategias de desarrollo rural a través del Ticket Rural en el marco del Plan estratégico de la PAC 2023-2027",
+    "title_ca": "Ajuts destinats a la implementació d'estratègies de desenvolupament rural a través del Tiquet Rural en el marc del Pla estratègic de la PAC 2023-2027",
+    "who": [
+     "business"
+    ]
+   },
+   "946472": {
+    "budget": 1948487.2,
+    "checked": "2026-12-03",
+    "end": "2027-01-20",
+    "id": "946472",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Investigación, desarrollo e innovación",
+    "received": "2026-12-02",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Convocatoria derivada de las bases reguladoras de las ayudas BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) para incorporar personal investigador posdoctoral proveniente de Estados Unidos de América",
+    "title_ca": "Convocatòria derivada de les bases reguladores dels ajuts BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) per incorporar personal investigador postdoctoral provinent dels Estats Units d’Amèrica",
+    "who": [
+     "business",
+     "entities"
+    ]
    }
   },
   "closed": [
-   "872218",
-   "872226",
-   "872229",
-   "872231",
-   "872238",
-   "872241",
-   "872243",
-   "872244",
-   "872284",
-   "872286",
-   "872297",
-   "872299",
-   "872300",
-   "872306",
-   "872313",
-   "872317",
-   "872320",
-   "872322",
    "872525",
    "872578",
    "872582",
@@ -4870,6 +4907,7 @@
    "944490",
    "944492",
    "944506",
+   "944578",
    "944632",
    "944640",
    "944702",
@@ -4939,8 +4977,14 @@
    "945963",
    "945993",
    "946004",
-   "946007"
+   "946007",
+   "946214",
+   "946266",
+   "946306",
+   "946308",
+   "946328",
+   "946506"
   ]
  },
- "fetched": "2026-12-02T10:23:17+01:00"
+ "fetched": "2026-12-03T14:48:43+01:00"
 }

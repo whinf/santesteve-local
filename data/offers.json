@@ -230,6 +230,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326226"
   },
   {
+   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    2000,
+    3200
+   ],
+   "title": "Técnicos/as eléctricos/as (montaje y cableado eléctrico de maquinaria industrial)",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330169"
+  },
+  {
+   "company": "ANANDA GESTION ETT",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-02",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    1900
+   ],
+   "title": "CARPINTEROS/AS OFICIALES/AS 1ª O 2ª (MARTORELL)",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330108"
+  },
+  {
    "company": "Centro médico",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -266,19 +292,6 @@
    "title": "Xofer",
    "town": "MARTORELL",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329494"
-  },
-  {
-   "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-23",
-   "hours": "Jornada completa",
-   "salary": [
-    1800,
-    2500
-   ],
-   "title": "TÉCNICO/A ELÉCTRICO/A - MÁQUINAS INDUSTRIALES (OFICIAL 3ª)",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329346"
   },
   {
    "company": "TALLERES SERRA S.L.",
@@ -831,6 +844,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326650"
   },
   {
+   "company": "CET",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-03",
+   "hours": "Jornada completa",
+   "salary": [
+    1230,
+    1400
+   ],
+   "title": "Operario/a manipulados (piera)",
+   "town": "PIERA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-10-16",
@@ -844,5 +870,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-02T10:23:17+01:00"
+ "fetched": "2026-12-03T14:48:43+01:00"
 }

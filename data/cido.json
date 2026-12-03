@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-02",
-   "group": "Agrupacions professionals",
-   "kind": "Laboral temporal",
-   "km": 18.7,
-   "org": "Ajuntament de Begues",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Conserge. Pla d'ocupació local 2025",
-   "url": "https://cido.diba.cat/oposicions/22512727"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "A1",
-   "kind": "Interí o temporal",
-   "km": 25.2,
-   "org": "Ajuntament de Castelldefels",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic superior Desenvolupament de Programari i Administració Electrònica",
-   "url": "https://cido.diba.cat/oposicions/22461683"
-  },
-  {
-   "end": "2026-12-02",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Technician - Histology (Temporary)",
-   "url": "https://cido.diba.cat/oposicions/22522551"
-  },
-  {
    "end": "2026-12-03",
    "group": "C1",
    "kind": "Interí o temporal",
@@ -453,6 +420,17 @@
   },
   {
    "end": "2026-12-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior al Servei Territorial a Barcelona (Barcelona)",
+   "url": "https://cido.diba.cat/oposicions/22597418"
+  },
+  {
+   "end": "2026-12-11",
    "group": "C1",
    "kind": "Laboral temporal",
    "km": 25.7,
@@ -782,6 +760,17 @@
    "url": "https://cido.diba.cat/oposicions/22552802"
   },
   {
+   "end": "2026-12-16",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Biomedical Research Laboratory Technician - BIO-HEART Research Group",
+   "url": "https://cido.diba.cat/oposicions/22601855"
+  },
+  {
    "end": "2026-12-17",
    "group": "A1",
    "kind": "Funcionari",
@@ -824,6 +813,28 @@
    "pool": true,
    "title": "Borsa de treball de places de Personal d'oficis, cementiri, peó, subaltern i similars (ampliació)",
    "url": "https://cido.diba.cat/oposicions/22521853"
+  },
+  {
+   "end": "2026-12-17",
+   "group": "A1",
+   "kind": "Interí o temporal",
+   "km": 23.6,
+   "org": "Ajuntament de Gavà",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Psicòleg",
+   "url": "https://cido.diba.cat/oposicions/22528619"
+  },
+  {
+   "end": "2026-12-17",
+   "group": "A2",
+   "kind": "Interí o temporal",
+   "km": 23.6,
+   "org": "Ajuntament de Gavà",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic d'educació",
+   "url": "https://cido.diba.cat/oposicions/22528694"
   },
   {
    "end": "2026-12-17",
@@ -945,6 +956,39 @@
    "pool": true,
    "title": "1 plaça de Tècnic superior Activitats Culturals - Coordinador de serveis d'interpretació històrica",
    "url": "https://cido.diba.cat/oposicions/16461792"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Interí o temporal",
+   "km": 19.0,
+   "org": "Ajuntament de Sant Feliu de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic d'infraestructures",
+   "url": "https://cido.diba.cat/oposicions/22604618"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Interí o temporal",
+   "km": 19.0,
+   "org": "Ajuntament de Sant Feliu de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic en ciberseguretat i continuïtat (CISO)",
+   "url": "https://cido.diba.cat/oposicions/22604591"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Interí o temporal",
+   "km": 19.0,
+   "org": "Ajuntament de Sant Feliu de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic en desenvolupament",
+   "url": "https://cido.diba.cat/oposicions/22604624"
   },
   {
    "end": "2026-12-18",
@@ -1418,7 +1462,29 @@
    "pool": false,
    "title": "1 plaça d'Auxiliary Support - Animal Facility",
    "url": "https://cido.diba.cat/oposicions/22491364"
+  },
+  {
+   "end": "2027-01-03",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Catalonia Quantum Academy (CQA) Program & Communication Manager",
+   "url": "https://cido.diba.cat/oposicions/22601887"
+  },
+  {
+   "end": "2027-01-05",
+   "group": "C1",
+   "kind": "Funcionari",
+   "km": 12.8,
+   "org": "Ajuntament de Vallirana",
+   "places": 2,
+   "pool": true,
+   "title": "2 places d'Administratiu - Serveis territorials",
+   "url": "https://cido.diba.cat/oposicions/21485846"
   }
  ],
- "fetched": "2026-12-02T10:23:17+01:00"
+ "fetched": "2026-12-03T14:48:43+01:00"
 }
