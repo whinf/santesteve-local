@@ -3134,6 +3134,79 @@
     "who": [
      "entities"
     ]
+   },
+   "946952": {
+    "budget": 60000,
+    "checked": "2026-12-04",
+    "end": "",
+    "id": "946952",
+    "level": "ESTADO",
+    "organ": "SECRETARÍA GENERAL DE FORMACIÓN PROFESIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-04",
+    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
+    "start": "",
+    "term": "Diez días (10) hábiles contados desde el día siguiente al de la publicación en BOE",
+    "title": "Resolución de concesión directa de una subvención a la federación española de universidades populares (feup), al amparo del real decreto 829/2026, de 14 de octubre",
+    "title_ca": "",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "946956": {
+    "budget": 344358,
+    "checked": "2026-12-04",
+    "end": "",
+    "id": "946956",
+    "level": "ESTADO",
+    "organ": "SUBSECRETARÍA DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+    "purpose": "Educación",
+    "received": "2026-12-04",
+    "region": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
+    "start": "",
+    "term": "15 días hábiles a partir de la publicación del extracto de convocatoria en el BOE",
+    "title": "Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
+   },
+   "947012": {
+    "budget": 77446.69,
+    "checked": "2026-12-04",
+    "end": "",
+    "id": "947012",
+    "level": "AUTONOMICA",
+    "organ": "CONSORCI DEL BARRI DE LA MINA",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-04",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "1 Mesos",
+    "title": "Resolución por la que se abre la convocatoria para la concesión de subvenciones a entidades sin ánimo de lucro que lleven a cabo actuaciones cívicas, sociales, educativas, lúdicas, culturales y deportivas en el barrio de la Mina, en Sant Adrià de Besòs, p",
+    "title_ca": "Resolució per la qual s'obre la convocatòria per a la concessió de subvencions a entitats sense ànim de lucre que duguin a terme actuacions cíviques, socials, educatives, lúdiques, culturals i esportives al barri de la Mina, a Sant Adrià de Besòs, per a l",
+    "who": [
+     "entities"
+    ]
+   },
+   "947054": {
+    "budget": 20000,
+    "checked": "2026-12-04",
+    "end": "2027-01-18",
+    "id": "947054",
+    "level": "LOCAL",
+    "organ": "AYUNTAMIENTO DE SANT ESTEVE SESROVIRES",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-04",
+    "region": "SANT ESTEVE SESROVIRES",
+    "start": "2026-12-15",
+    "term": "",
+    "title": "Convocatoria para la concesión de subvenciones universales bajo un régimen competitivo dirigido a niños y jóvenes matriculados en un programa deportivo para la temporada 2026-2027",
+    "title_ca": "Convocatòria per a la concessió de subvencions universals en règim de concurrència competitiva destinades a infants i joves inscrits en un programa esportiu per a la temporada 2026-2027",
+    "who": [
+     "business"
+    ]
    }
   },
   "closed": [
@@ -4955,8 +5028,11 @@
    "946328",
    "946506",
    "946583",
-   "946589"
+   "946589",
+   "946870",
+   "946871",
+   "946980"
   ]
  },
- "fetched": "2026-12-04T09:46:52+01:00"
+ "fetched": "2026-12-04T20:52:42+01:00"
 }

@@ -688,6 +688,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326359"
   },
   {
+   "company": "Biblox Termoformados",
+   "contract": "Contracte laboral temporal (6 mesos)",
+   "date": "2026-12-04",
+   "hours": "Jornada parcial (4 hores - jornada diaria)",
+   "salary": [
+    610,
+    800
+   ],
+   "title": "Becario/a ingeniería mecánica",
+   "town": "ABRERA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330226"
+  },
+  {
    "company": "ANANDA GESTION ETT",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-01",
@@ -870,5 +883,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-04T09:46:52+01:00"
+ "fetched": "2026-12-04T20:52:42+01:00"
 }
