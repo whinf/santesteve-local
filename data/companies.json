@@ -2,6 +2,13 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-04",
+    "id": "2026-12-04-550186-closed",
+    "kind": "closed",
+    "name": "TAKSAY TRADE S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-233-08"
+   },
+   {
     "capital": 150000.0,
     "date": "2026-12-01",
     "id": "2026-12-01-541765-capital",
@@ -92,7 +99,6 @@
    "B 419599": "NORD CARGO TRUCKING SL",
    "B 548157": "COVER DREAM CORREDURIA DE SEGUROS S.L.",
    "B 554810": "SERVEIS AMBIENTALS GERMAN S.L.",
-   "B 645481": "TAKSAY TRADE S.L.",
    "B 647651": "HUMAR PINTURA INDUSTRIAL S.L.",
    "B 647906": "TULSAR STEEL S.L.",
    "B 648806": "DELBRUC S.L.",
@@ -117,8 +123,8 @@
    "B 664964": "AGAM INTERNACIONAL CARIBE S.L.",
    "B 666080": "GERMAN ZERO INVERSIONES S.L."
   },
-  "last": "2026-12-03",
+  "last": "2026-12-04",
   "since": "2025-11-24"
  },
- "fetched": "2026-12-03T14:48:43+01:00"
+ "fetched": "2026-12-04T09:46:52+01:00"
 }

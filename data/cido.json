@@ -1,138 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-03",
-   "group": "C1",
-   "kind": "Interí o temporal",
-   "km": 5.0,
-   "org": "Ajuntament d'Esparreguera",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Administratiu",
-   "url": "https://cido.diba.cat/oposicions/22442616"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A2",
-   "kind": "Funcionari interí",
-   "km": 5.0,
-   "org": "Ajuntament d'Esparreguera",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic mitjà de serveis a les persones del servei de promoció econòmica",
-   "url": "https://cido.diba.cat/oposicions/22488622"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 15.9,
-   "org": "Ajuntament de Sant Vicenç dels Horts",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic de participació, civisme i convivència",
-   "url": "https://cido.diba.cat/oposicions/22523712"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A1",
-   "kind": "Interí o temporal",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic superiors en l'àmbit d'economia",
-   "url": "https://cido.diba.cat/oposicions/22523960"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Consultor d'Observabilitat i AIOps",
-   "url": "https://cido.diba.cat/oposicions/22540188"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Consultor de dada",
-   "url": "https://cido.diba.cat/oposicions/22540170"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Consultor de seguretat",
-   "url": "https://cido.diba.cat/oposicions/22540106"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Gestor de transformació",
-   "url": "https://cido.diba.cat/oposicions/22540352"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Consultor d'arquitectura empresarial",
-   "url": "https://cido.diba.cat/oposicions/22539908"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Gestor d'Infraestructures - Especialista en projectes de govern i implantació de connectivitats",
-   "url": "https://cido.diba.cat/oposicions/22539708"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de HRBP (Responsable de Relació entre Persones i Organització i Negoci)",
-   "url": "https://cido.diba.cat/oposicions/22540267"
-  },
-  {
-   "end": "2026-12-03",
-   "group": "A",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Generalitat de Catalunya - Centre de Telecomunicacions i Tecnologies de la Informació (CTTI)",
-   "places": 3,
-   "pool": false,
-   "title": "3 places de Gestor d'Infraestructures",
-   "url": "https://cido.diba.cat/oposicions/22539644"
-  },
-  {
    "end": "2026-12-04",
    "group": "C1",
    "kind": "Laboral temporal",
@@ -1024,6 +892,17 @@
    "url": "https://cido.diba.cat/oposicions/22586574"
   },
   {
+   "end": "2026-12-21",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 15.9,
+   "org": "Ajuntament de Sant Vicenç dels Horts",
+   "places": 3,
+   "pool": false,
+   "title": "3 places d'Auxiliar tècnic de sistemes informàtics. Pla local d'ocupació 2025",
+   "url": "https://cido.diba.cat/oposicions/22610205"
+  },
+  {
    "end": "2026-12-22",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -1486,5 +1365,5 @@
    "url": "https://cido.diba.cat/oposicions/21485846"
   }
  ],
- "fetched": "2026-12-03T14:48:43+01:00"
+ "fetched": "2026-12-04T09:46:52+01:00"
 }
