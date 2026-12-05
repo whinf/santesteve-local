@@ -1213,24 +1213,6 @@
      "business"
     ]
    },
-   "931749": {
-    "budget": 100000,
-    "checked": "2026-11-30",
-    "end": "2026-12-04",
-    "id": "931749",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-09-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-09-28",
-    "term": "",
-    "title": "Resolución de 24 de septiembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en Feria_Asociación EXPO RIVA SCHUH & GARDA BAGS I Riva Del Garda del 16 al 19 enero del 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "933756": {
     "budget": 1590813.9,
     "checked": "2026-11-30",
@@ -1519,24 +1501,6 @@
      "business"
     ]
    },
-   "938474": {
-    "budget": 16500,
-    "checked": "2026-11-30",
-    "end": "2026-12-04",
-    "id": "938474",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-10-28",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-10-28",
-    "term": "",
-    "title": "Resolución de 27 de octubre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación MILANO FASHION & JEWELS Milán 20 febrerode 2027 al 22 febrero 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "938482": {
     "budget": 60000,
     "checked": "2026-11-30",
@@ -1643,24 +1607,6 @@
     "title_ca": "",
     "who": [
      "business"
-    ]
-   },
-   "938809": {
-    "budget": 450000,
-    "checked": "2026-11-30",
-    "end": "",
-    "id": "938809",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
-    "purpose": "Educación",
-    "received": "2026-10-29",
-    "region": "CATALUÑA",
-    "start": "2026-11-04",
-    "term": "1 Mesos",
-    "title": "Ayudas para estudiantes matriculados en una universidad catalana que tengan concedida una beca general para estudios postobligatorios o una beca Equidad para promover la formación y la acreditación de terceres lenguas (Parla 3) del curso 2026-2027",
-    "title_ca": "Ajuts per als estudiants matriculats en una universitat catalana que tinguin concedida una beca de caràcter general per a estudis postobligatoris o una beca Equitat per promoure la formació i l'acreditació de terceres llengües (Parla 3) del curs 2026-2027",
-    "who": [
-     "people"
     ]
    },
    "939196": {
@@ -2461,24 +2407,6 @@
      "business"
     ]
    },
-   "944616": {
-    "budget": 5500,
-    "checked": "2026-12-02",
-    "end": "2026-12-04",
-    "id": "944616",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-11-25",
-    "term": "",
-    "title": "Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación Innatex 2027 Hofheim Am Taunus del 16 al 18 de enero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944624": {
     "budget": 45000,
     "checked": "2026-12-02",
@@ -3210,24 +3138,6 @@
    }
   },
   "closed": [
-   "872893",
-   "872897",
-   "872952",
-   "872953",
-   "872977",
-   "872978",
-   "873059",
-   "873085",
-   "873088",
-   "873102",
-   "873135",
-   "873137",
-   "873139",
-   "873142",
-   "873144",
-   "873145",
-   "873150",
-   "873151",
    "873371",
    "873408",
    "873413",
@@ -4651,6 +4561,7 @@
    "931703",
    "931705",
    "931709",
+   "931749",
    "931754",
    "931761",
    "931763",
@@ -4795,6 +4706,7 @@
    "938459",
    "938461",
    "938468",
+   "938474",
    "938479",
    "938488",
    "938491",
@@ -4811,6 +4723,7 @@
    "938650",
    "938654",
    "938665",
+   "938809",
    "938982",
    "939101",
    "939190",
@@ -4951,6 +4864,7 @@
    "944492",
    "944506",
    "944578",
+   "944616",
    "944632",
    "944640",
    "944702",
@@ -5034,5 +4948,5 @@
    "946980"
   ]
  },
- "fetched": "2026-12-04T20:52:42+01:00"
+ "fetched": "2026-12-05T15:40:14+01:00"
 }

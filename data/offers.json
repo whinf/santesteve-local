@@ -217,19 +217,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326402"
   },
   {
-   "company": "Serveis Municipals Sant Esteve Ssesrovires S.L.U",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-05",
-   "hours": "Jornada parcial tarda (720 hores - jornada anual)",
-   "salary": [
-    757,
-    857
-   ],
-   "title": "Personal gerocultor residència geriàtrica (tarda caps de setmana)",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326226"
-  },
-  {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-03",
@@ -561,19 +548,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326459"
   },
   {
-   "company": "ACTUA SCCL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-05",
-   "hours": "Jornada completa",
-   "salary": [
-    2215,
-    2230
-   ],
-   "title": "Orientadors/es laborals projecte fpo dual",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326220"
-  },
-  {
    "company": "Com a casa menjadors escolars S.L",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -883,5 +857,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-04T20:52:42+01:00"
+ "fetched": "2026-12-05T15:40:14+01:00"
 }

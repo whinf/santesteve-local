@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-04",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Generalitat de Catalunya - Institut Català d'Oncologia (ICO)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic en farmàcia",
-   "url": "https://cido.diba.cat/oposicions/22563475"
-  },
-  {
-   "end": "2026-12-04",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Technician - Molecular Epidemiology and Genetics Unit",
-   "url": "https://cido.diba.cat/oposicions/22540556"
-  },
-  {
    "end": "2026-12-07",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -1365,5 +1343,5 @@
    "url": "https://cido.diba.cat/oposicions/21485846"
   }
  ],
- "fetched": "2026-12-04T20:52:42+01:00"
+ "fetched": "2026-12-05T15:40:14+01:00"
 }
