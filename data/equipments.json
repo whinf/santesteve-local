@@ -311,26 +311,6 @@
    "sub": "Centres penitenciaris"
   },
   {
-   "address": "Pau Costas",
-   "cat": "Justícia",
-   "cp": "08635",
-   "lat": "41.4925768",
-   "lon": "1.8739579",
-   "name": "Oficina de Justícia de Sant Esteve Sesrovires",
-   "phone": "937715190",
-   "sub": "Jutjats de pau"
-  },
-  {
-   "address": "Finca Can Duran",
-   "cat": "Justícia",
-   "cp": "08760",
-   "lat": "41.4977786",
-   "lon": "1.8695787",
-   "name": "CP Brians",
-   "phone": "",
-   "sub": "Jutjats i tribunals"
-  },
-  {
    "address": "C/ DE MIQUEL SERVET 23",
    "cat": "Medi ambient",
    "cp": "08635",
@@ -421,5 +401,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-04T20:52:42+01:00"
+ "fetched": "2026-12-05T23:27:17+01:00"
 }
