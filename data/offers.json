@@ -639,29 +639,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327215"
   },
   {
-   "company": "JAN BCS, S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada parcial tarda (1 hores - jornada setmanal)",
-   "salary": [],
-   "title": "Tallerista coral - sant andreu de la barca",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326288"
-  },
-  {
-   "company": "EULEN.SA",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-06",
-   "hours": "Jornada parcial (8 hores - jornada setmanal)",
-   "salary": [
-    243,
-    304
-   ],
-   "title": "Limpiadores/as - fin de semana / indefinido (sant andreu de la barca)",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326359"
-  },
-  {
    "company": "Biblox Termoformados",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-04",
@@ -857,5 +834,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-05T15:40:14+01:00"
+ "fetched": "2026-12-06T15:39:41+01:00"
 }
