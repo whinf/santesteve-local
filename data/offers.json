@@ -204,19 +204,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326559"
   },
   {
-   "company": "Serveis Municipals Sant Esteve Ssesrovires S.L.U",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-07",
-   "hours": "Jornada parcial matí (720 hores - jornada anual)",
-   "salary": [
-    757,
-    857
-   ],
-   "title": "Personal gerocultor residència geriàtrica (matí caps de setmana)",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326402"
-  },
-  {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-03",
@@ -808,6 +795,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326650"
   },
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-07",
+   "hours": "Jornada completa",
+   "salary": [
+    2142,
+    2142
+   ],
+   "title": "Tècnic/a analista de laboratori",
+   "town": "SANT LLORENÇ D'HORTONS",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634279"
+  },
+  {
    "company": "CET",
    "contract": "Contracte laboral temporal (1 mesos)",
    "date": "2026-12-03",
@@ -819,20 +819,7 @@
    "title": "Operario/a manipulados (piera)",
    "town": "PIERA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-16",
-   "hours": "Jornada parcial (25 hores - jornada setmanal)",
-   "salary": [
-    1020,
-    1020
-   ],
-   "title": "Cuiner/a - 30486",
-   "town": "PIERA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202630486"
   }
  ],
- "fetched": "2026-12-06T15:39:41+01:00"
+ "fetched": "2026-12-07T18:29:17+01:00"
 }

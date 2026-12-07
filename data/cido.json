@@ -2,17 +2,6 @@
  "data": [
   {
    "end": "2026-12-07",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 9.7,
-   "org": "Ajuntament de Corbera de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic de Serveis Públics",
-   "url": "https://cido.diba.cat/oposicions/22498758"
-  },
-  {
-   "end": "2026-12-07",
    "group": "A1",
    "kind": "Funcionari",
    "km": 17.5,
@@ -659,6 +648,17 @@
    "pool": true,
    "title": "Borsa de treball de places de Personal d'oficis, cementiri, peó, subaltern i similars (ampliació)",
    "url": "https://cido.diba.cat/oposicions/22521853"
+  },
+  {
+   "end": "2026-12-17",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 9.7,
+   "org": "Ajuntament de Corbera de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic de serveis públics",
+   "url": "https://cido.diba.cat/oposicions/22498758"
   },
   {
    "end": "2026-12-17",
@@ -1343,5 +1343,5 @@
    "url": "https://cido.diba.cat/oposicions/21485846"
   }
  ],
- "fetched": "2026-12-06T23:28:07+01:00"
+ "fetched": "2026-12-07T18:29:17+01:00"
 }
