@@ -1,83 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-07",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 17.5,
-   "org": "Ajuntament de Torrelles de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça d'Enginyer",
-   "url": "https://cido.diba.cat/oposicions/21917329"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 3,
-   "pool": false,
-   "title": "3 places d'Administratiu de gestió",
-   "url": "https://cido.diba.cat/oposicions/22556314"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 35,
-   "pool": false,
-   "title": "35 places d'Administratiu assistencial",
-   "url": "https://cido.diba.cat/oposicions/22556164"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 6,
-   "pool": false,
-   "title": "6 places d'Administratiu d'atenció al ciutadà",
-   "url": "https://cido.diba.cat/oposicions/22556261"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 7,
-   "pool": false,
-   "title": "7 places d'Auxiliar UAC - Recepcionista telefonista",
-   "url": "https://cido.diba.cat/oposicions/22556282"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 22.3,
-   "org": "Generalitat de Catalunya - Departament d'Esports",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Oficial 1a de manteniment al Servei de Recursos Humans i Règim Interior (Esplugues de Llobregat)",
-   "url": "https://cido.diba.cat/oposicions/22572517"
-  },
-  {
-   "end": "2026-12-07",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Technician - Preclinical and Experimental Research in Thoracic Tumors (PRETT Group)",
-   "url": "https://cido.diba.cat/oposicions/22545417"
-  },
-  {
    "end": "2026-12-08",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1343,5 +1266,5 @@
    "url": "https://cido.diba.cat/oposicions/21485846"
   }
  ],
- "fetched": "2026-12-07T18:29:17+01:00"
+ "fetched": "2026-12-08T07:32:57+01:00"
 }
