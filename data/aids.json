@@ -2044,24 +2044,6 @@
      "entities"
     ]
    },
-   "942229": {
-    "budget": 106200,
-    "checked": "2026-12-07",
-    "end": "",
-    "id": "942229",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL",
-    "purpose": "Educación",
-    "received": "2026-11-16",
-    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
-    "start": "",
-    "term": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
-    "title": "Resolución de la Secretaría de Estado de Educación, de 3 de noviembre de 2026, por la que se convocan plazas de asistencia a eventos de formación dentro del marco de la acción eTwinning para el año 2027.",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
    "942269": {
     "budget": 19780000,
     "checked": "2026-12-07",
@@ -2281,27 +2263,9 @@
      "entities"
     ]
    },
-   "944494": {
-    "budget": 750000,
-    "checked": "2026-12-08",
-    "end": "",
-    "id": "944494",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-11-24",
-    "region": "CATALUÑA",
-    "start": "2026-12-01",
-    "term": "05 Dies Hàbils",
-    "title": "Ayudas a las comunidades de regantes para la gestión sostenible del agua en relación con las medidas ambientales aplicables en zonas de la red Natura 2000",
-    "title_ca": "Ajuts a les comunitats de regants per a la gestió sostenible de l'aigua en relació amb les mesures ambientals aplicables en zones de la xarxa Natura 2000",
-    "who": [
-     "business"
-    ]
-   },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -2319,7 +2283,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -2337,7 +2301,7 @@
    },
    "944571": {
     "budget": 50000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2026-12-18",
     "id": "944571",
     "level": "ESTADO",
@@ -2355,7 +2319,7 @@
    },
    "944611": {
     "budget": 8256,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2026-12-22",
     "id": "944611",
     "level": "ESTADO",
@@ -2373,7 +2337,7 @@
    },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -2391,7 +2355,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -2409,7 +2373,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -2427,7 +2391,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -2445,7 +2409,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -2463,7 +2427,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -2481,7 +2445,7 @@
    },
    "944663": {
     "budget": 20000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2026-12-15",
     "id": "944663",
     "level": "ESTADO",
@@ -2499,7 +2463,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -2517,7 +2481,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -2535,7 +2499,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2553,7 +2517,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2571,7 +2535,7 @@
    },
    "944743": {
     "budget": 300000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2026-12-22",
     "id": "944743",
     "level": "ESTADO",
@@ -2589,7 +2553,7 @@
    },
    "944809": {
     "budget": 800000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "",
     "id": "944809",
     "level": "ESTADO",
@@ -2607,7 +2571,7 @@
    },
    "944819": {
     "budget": 665000000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "",
     "id": "944819",
     "level": "ESTADO",
@@ -2625,7 +2589,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -2883,7 +2847,7 @@
    },
    "945741": {
     "budget": 49740,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "",
     "id": "945741",
     "level": "ESTADO",
@@ -2901,7 +2865,7 @@
    },
    "945863": {
     "budget": 2600000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "",
     "id": "945863",
     "level": "AUTONOMICA",
@@ -2909,7 +2873,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-01",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-05",
     "term": "01 Mesos",
     "title": "Ayudas para el sector agrícola en materia de sanidad vegetal 2027",
     "title_ca": "Ajuts per al sector agrícola en matèria de sanitat vegetal 2027",
@@ -2919,7 +2883,7 @@
    },
    "945966": {
     "budget": 700000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "2027-12-09",
     "id": "945966",
     "level": "AUTONOMICA",
@@ -2938,7 +2902,7 @@
    },
    "945996": {
     "budget": 480000,
-    "checked": "2026-12-02",
+    "checked": "2026-12-09",
     "end": "",
     "id": "945996",
     "level": "ESTADO",
@@ -3116,6 +3080,61 @@
     "title_ca": "Convocatòria per a la concessió de subvencions universals en règim de concurrència competitiva destinades a infants i joves inscrits en un programa esportiu per a la temporada 2026-2027",
     "who": [
      "business"
+    ]
+   },
+   "947333": {
+    "budget": 26636.4,
+    "checked": "2026-12-09",
+    "end": "2027-01-25",
+    "id": "947333",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Educación",
+    "received": "2026-12-09",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas a las asociaciones de estudiantado universitario para el curso 2026-2027 (AEU)",
+    "title_ca": "Ajuts a les associacions d'estudiantat universitari per al curs 2026-2027 (AEU)",
+    "who": [
+     "entities"
+    ]
+   },
+   "947503": {
+    "budget": 8300000,
+    "checked": "2026-12-09",
+    "end": "2027-02-01",
+    "id": "947503",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-09",
+    "region": "CATALUÑA",
+    "start": "2027-01-19",
+    "term": "15:00 h del 15 de Julio de 2021",
+    "title": "Resolución por la cual se aprueba la convocatoria anticipada del año 2027, , para la concesión de subvenciones de la línia 2 a las empresas de inserción para la realización de acciones para la mejora de la ocupación y la inserción laboral",
+    "title_ca": "Resolució per la qual s'aprova la convocatòria anticipada de l'any 2027, per a la concessió de subvencions de la línia 2 a les empreses d'inserció per a la realització d'accions per a la millora de l'ocupació i la inserció laboral",
+    "who": [
+     "business"
+    ]
+   },
+   "947520": {
+    "budget": 9077623.89,
+    "checked": "2026-12-09",
+    "end": "",
+    "id": "947520",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-09",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "10 Dies Hàbils",
+    "title": "Financiación de gastos de personal de los monitores de comedor, recreo y transporte de los centros educativos privados concertados de educación especial.",
+    "title_ca": "Finançament de despeses de personal dels monitors de menjador, esbarjo i transport dels centres educatius privats concertats d'educació especial.",
+    "who": [
+     "business",
+     "entities"
     ]
    }
   },
@@ -4764,6 +4783,7 @@
    "942220",
    "942221",
    "942223",
+   "942229",
    "942232",
    "942234",
    "942279",
@@ -4834,6 +4854,7 @@
    "944489",
    "944490",
    "944492",
+   "944494",
    "944506",
    "944578",
    "944616",
@@ -4917,8 +4938,18 @@
    "946589",
    "946870",
    "946871",
-   "946980"
+   "946980",
+   "947299",
+   "947344",
+   "947346",
+   "947356",
+   "947358",
+   "947363",
+   "947484",
+   "947508",
+   "947539",
+   "947540"
   ]
  },
- "fetched": "2026-12-08T23:37:06+01:00"
+ "fetched": "2026-12-09T20:22:20+01:00"
 }

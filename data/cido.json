@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-08",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de CM Research Dietitian - Clinical Nutrition Unit",
-   "url": "https://cido.diba.cat/oposicions/22553542"
-  },
-  {
-   "end": "2026-12-08",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Support - Cancer Metabolism Group",
-   "url": "https://cido.diba.cat/oposicions/22553788"
-  },
-  {
    "end": "2026-12-09",
    "group": "A1",
    "kind": "Funcionari",
@@ -343,6 +321,83 @@
   },
   {
    "end": "2026-12-14",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Encarregat general - Especialitat en Cabalímetres i equips rotatius (Cardedeu)",
+   "url": "https://cido.diba.cat/oposicions/22628175"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Oficial ETAP Terrassa (Abrera)",
+   "url": "https://cido.diba.cat/oposicions/22628204"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Oficial ITAM Llobregat (El Prat de Llobregat)",
+   "url": "https://cido.diba.cat/oposicions/22628319"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Responsable d'operació centralitzada (Sant Joan Despí)",
+   "url": "https://cido.diba.cat/oposicions/22628129"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic d'automatització i de programació (Sant Joan Despí)",
+   "url": "https://cido.diba.cat/oposicions/22628108"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic de BIM i d'informació tècnica (Sant Joan Despí)",
+   "url": "https://cido.diba.cat/oposicions/22628155"
+  },
+  {
+   "end": "2026-12-14",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 21.1,
+   "org": "Generalitat de Catalunya - Ens d'Abastament d'Aigua Ter-Llobregat (ATL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic de laboratori ETAP Llobregat (Cardedeu)",
+   "url": "https://cido.diba.cat/oposicions/22628236"
+  },
+  {
+   "end": "2026-12-14",
    "group": "C1",
    "kind": "Laboral temporal",
    "km": 25.7,
@@ -351,28 +406,6 @@
    "pool": false,
    "title": "1 plaça de Research Technician - Vascular Risk Unit",
    "url": "https://cido.diba.cat/oposicions/22586692"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 5.0,
-   "org": "Ajuntament d'Esparreguera",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Titulat superior - Assessor Jurídic àmbit persones",
-   "url": "https://cido.diba.cat/oposicions/22582710"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Funcionari",
-   "km": 5.0,
-   "org": "Ajuntament d'Esparreguera",
-   "places": 4,
-   "pool": false,
-   "title": "4 places d'Auxiliar administració general",
-   "url": "https://cido.diba.cat/oposicions/17274506"
   },
   {
    "end": "2026-12-15",
@@ -497,6 +530,17 @@
   },
   {
    "end": "2026-12-15",
+   "group": "C2",
+   "kind": "Funcionari interí",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Auxiliar administratiu al Servei Territorial de Barcelona",
+   "url": "https://cido.diba.cat/oposicions/22626991"
+  },
+  {
+   "end": "2026-12-15",
    "group": "A1",
    "kind": "Laboral temporal",
    "km": 25.7,
@@ -527,6 +571,17 @@
    "pool": false,
    "title": "1 plaça de Biomedical Research Laboratory Technician - BIO-HEART Research Group",
    "url": "https://cido.diba.cat/oposicions/22601855"
+  },
+  {
+   "end": "2026-12-16",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Fish Facility (Maternity Leave Cover)",
+   "url": "https://cido.diba.cat/oposicions/22625668"
   },
   {
    "end": "2026-12-17",
@@ -771,6 +826,182 @@
    "url": "https://cido.diba.cat/oposicions/16773319"
   },
   {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Educador social - Residència Collblanc",
+   "url": "https://cido.diba.cat/oposicions/22628027"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Optometrista - Hospital General de l'Hospitalet",
+   "url": "https://cido.diba.cat/oposicions/22628057"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 2,
+   "pool": false,
+   "title": "2 places de Nutricionista",
+   "url": "https://cido.diba.cat/oposicions/22628063"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 4,
+   "pool": false,
+   "title": "4 places de Tècnic valorador de dependència i/o discapacitat",
+   "url": "https://cido.diba.cat/oposicions/22628207"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 5,
+   "pool": false,
+   "title": "5 places de Treballador social",
+   "url": "https://cido.diba.cat/oposicions/22628051"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 21.3,
+   "org": "Consorci Sanitari Integral (CSI)",
+   "places": 9,
+   "pool": false,
+   "title": "9 places de Fisioterapeuta",
+   "url": "https://cido.diba.cat/oposicions/22628069"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Data Entry - Neurologic diseases and neurogenetics",
+   "url": "https://cido.diba.cat/oposicions/22625652"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Data Entry USRC",
+   "url": "https://cido.diba.cat/oposicions/22625873"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Medical research fellow in hepato-biliary diseases",
+   "url": "https://cido.diba.cat/oposicions/22625824"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Postdoctoral Researcher in Translational Cardiology",
+   "url": "https://cido.diba.cat/oposicions/22625791"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Predoctoral Researcher - Stem Cell Aging group",
+   "url": "https://cido.diba.cat/oposicions/22625885"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Predoctoral researcher - Translational Imaging Biomarkers Group of Bellvitge (TRIBIO)",
+   "url": "https://cido.diba.cat/oposicions/22625771"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician - Experimental Nephrology Unit",
+   "url": "https://cido.diba.cat/oposicions/22625726"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician - Pancreatic Cancer Lab",
+   "url": "https://cido.diba.cat/oposicions/22625673"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Specialist Technician - Neurological Diseases and Neurogenetics Group",
+   "url": "https://cido.diba.cat/oposicions/22625699"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Specialist Technician - Neurological Diseases and Neurogenetics Group",
+   "url": "https://cido.diba.cat/oposicions/22625744"
+  },
+  {
    "end": "2026-12-19",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -813,6 +1044,17 @@
    "pool": false,
    "title": "1 plaça de Fisioterapeuta al Centre d'Atenció Primària (CAP) La Torrassa de l'Hospitalet de Llobregat",
    "url": "https://cido.diba.cat/oposicions/21980978"
+  },
+  {
+   "end": "2026-12-22",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Photon Harvesting in Plants and Biomolecules Group: Post-doctoral position in ultrafast multipulse spectroscopy",
+   "url": "https://cido.diba.cat/oposicions/22626776"
   },
   {
    "end": "2026-12-28",
@@ -1264,7 +1506,73 @@
    "pool": true,
    "title": "2 places d'Administratiu - Serveis territorials",
    "url": "https://cido.diba.cat/oposicions/21485846"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 19.0,
+   "org": "Ajuntament de Sant Feliu de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic d'emergències i resiliència urbana",
+   "url": "https://cido.diba.cat/oposicions/22580224"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "C1",
+   "kind": "Laboral",
+   "km": 19.0,
+   "org": "Ajuntament de Sant Feliu de Llobregat",
+   "places": 4,
+   "pool": true,
+   "title": "4 places d'Educador d'escola bressol",
+   "url": "https://cido.diba.cat/oposicions/16781335"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "C2",
+   "kind": "Funcionari interí",
+   "km": 20.6,
+   "org": "Ajuntament de Sant Joan Despí",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Auxiliar administratiu",
+   "url": "https://cido.diba.cat/oposicions/22580626"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "Agrupacions professionals",
+   "kind": "Funcionari interí",
+   "km": 20.6,
+   "org": "Ajuntament de Sant Joan Despí",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Subaltern",
+   "url": "https://cido.diba.cat/oposicions/22580601"
+  },
+  {
+   "end": "2027-01-11",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 3.3,
+   "org": "Ajuntament d'Abrera",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic d'Administració General (2a convocatòria)",
+   "url": "https://cido.diba.cat/oposicions/22629431"
+  },
+  {
+   "end": "2027-01-15",
+   "group": "A",
+   "kind": "Laboral",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Cap de Labor Affairs",
+   "url": "https://cido.diba.cat/oposicions/22626746"
   }
  ],
- "fetched": "2026-12-08T23:37:06+01:00"
+ "fetched": "2026-12-09T20:22:20+01:00"
 }

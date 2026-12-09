@@ -2,6 +2,13 @@
  "data": {
   "events": [
    {
+    "date": "2026-12-09",
+    "id": "2026-12-09-552163-moved_in",
+    "kind": "moved_in",
+    "name": "CELLERS GIL S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-234-08"
+   },
+   {
     "date": "2026-12-04",
     "id": "2026-12-04-550186-closed",
     "kind": "closed",
@@ -121,10 +128,11 @@
    "B 661876": "MONTELIER S.L.",
    "B 662555": "GESTION ESPECIALIZADA EN METALES PRECIOSOS S.L.",
    "B 664964": "AGAM INTERNACIONAL CARIBE S.L.",
-   "B 666080": "GERMAN ZERO INVERSIONES S.L."
+   "B 666080": "GERMAN ZERO INVERSIONES S.L.",
+   "B 667739": "CELLERS GIL S.L."
   },
-  "last": "2026-12-07",
+  "last": "2026-12-09",
   "since": "2025-11-24"
  },
- "fetched": "2026-12-08T23:37:06+01:00"
+ "fetched": "2026-12-09T20:22:20+01:00"
 }
