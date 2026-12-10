@@ -1,138 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 3.3,
-   "org": "Ajuntament d'Abrera",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic d'esports - Cap del servei d'esports",
-   "url": "https://cido.diba.cat/oposicions/22327369"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Interí o temporal",
-   "km": 14.8,
-   "org": "Ajuntament de Molins de Rei",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Educador social",
-   "url": "https://cido.diba.cat/oposicions/22545466"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "C1",
-   "kind": "Funcionari",
-   "km": 23.2,
-   "org": "Ajuntament de Viladecans",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic especialista dinamització",
-   "url": "https://cido.diba.cat/oposicions/16723226"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "C1",
-   "kind": "Funcionari",
-   "km": 23.2,
-   "org": "Ajuntament de Viladecans",
-   "places": 2,
-   "pool": true,
-   "title": "2 places d'Inspector municipal",
-   "url": "https://cido.diba.cat/oposicions/16723214"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Laboral",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça d'Educador social",
-   "url": "https://cido.diba.cat/oposicions/20864546"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà de cultura",
-   "url": "https://cido.diba.cat/oposicions/21939282"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà de turisme",
-   "url": "https://cido.diba.cat/oposicions/21996476"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "C1",
-   "kind": "Funcionari",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 2,
-   "pool": true,
-   "title": "2 places d'Educador escola bressol",
-   "url": "https://cido.diba.cat/oposicions/16773097"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 2,
-   "pool": true,
-   "title": "2 places de Tècnic mitjà de comunicació",
-   "url": "https://cido.diba.cat/oposicions/22208830"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 25.7,
-   "org": "Ajuntament del Prat de Llobregat",
-   "places": 7,
-   "pool": true,
-   "title": "7 places d'Educador social",
-   "url": "https://cido.diba.cat/oposicions/16773104"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Healthcare Documentation and Administration Technician for the Health Services Research Group",
-   "url": "https://cido.diba.cat/oposicions/22561729"
-  },
-  {
-   "end": "2026-12-09",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Specialist Technician - Tobacco Control research group",
-   "url": "https://cido.diba.cat/oposicions/22561648"
-  },
-  {
    "end": "2026-12-10",
    "group": "A1",
    "kind": "Funcionari",
@@ -1057,6 +925,39 @@
    "url": "https://cido.diba.cat/oposicions/22626776"
   },
   {
+   "end": "2026-12-23",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Clinical Reseach Assistant for the Department of Internal Medicine",
+   "url": "https://cido.diba.cat/oposicions/22632972"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de PostDoctoral Researcher in Zebrafish Heart Regeneration",
+   "url": "https://cido.diba.cat/oposicions/22632999"
+  },
+  {
+   "end": "2026-12-23",
+   "group": "A",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Transformative Innovation Project Manager",
+   "url": "https://cido.diba.cat/oposicions/22632985"
+  },
+  {
    "end": "2026-12-28",
    "group": "A1",
    "kind": "Funcionari interí",
@@ -1509,6 +1410,28 @@
   },
   {
    "end": "2027-01-08",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 5.0,
+   "org": "Ajuntament d'Esparreguera",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Titulat superior - Assessor Jurídic àmbit persones",
+   "url": "https://cido.diba.cat/oposicions/22582710"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "C2",
+   "kind": "Funcionari",
+   "km": 5.0,
+   "org": "Ajuntament d'Esparreguera",
+   "places": 4,
+   "pool": false,
+   "title": "4 places d'Auxiliar administració general",
+   "url": "https://cido.diba.cat/oposicions/17274506"
+  },
+  {
+   "end": "2027-01-08",
    "group": "A2",
    "kind": "Funcionari",
    "km": 19.0,
@@ -1552,6 +1475,28 @@
    "url": "https://cido.diba.cat/oposicions/22580601"
   },
   {
+   "end": "2027-01-08",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Quantum Photonics with Solids and Atoms Group: Post-doctoral position in Development of quantum repeaters",
+   "url": "https://cido.diba.cat/oposicions/22633265"
+  },
+  {
+   "end": "2027-01-11",
+   "group": "A2",
+   "kind": "Laboral temporal",
+   "km": 3.3,
+   "org": "Ajuntament d'Abrera",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Professor de l'Escola de Música",
+   "url": "https://cido.diba.cat/oposicions/22626966"
+  },
+  {
    "end": "2027-01-11",
    "group": "A1",
    "kind": "Funcionari interí",
@@ -1574,5 +1519,5 @@
    "url": "https://cido.diba.cat/oposicions/22626746"
   }
  ],
- "fetched": "2026-12-09T20:22:20+01:00"
+ "fetched": "2026-12-10T09:33:47+01:00"
 }

@@ -85,15 +85,6 @@
     "kind": "moved_in",
     "name": "SESROVIRES ASSEGURANCES SL",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
-   },
-   {
-    "activity": "Instalacion y montaje de muebles y carpinteria (cnae 4332); transporte de mercancias por carretera (4941);…",
-    "capital": 3000.0,
-    "date": "2026-08-11",
-    "id": "2026-08-11-372664-new",
-    "kind": "new",
-    "name": "MONTELIER S.L.",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-153-08"
    }
   ],
   "known": {
@@ -131,8 +122,8 @@
    "B 666080": "GERMAN ZERO INVERSIONES S.L.",
    "B 667739": "CELLERS GIL S.L."
   },
-  "last": "2026-12-09",
+  "last": "2026-12-10",
   "since": "2025-11-24"
  },
- "fetched": "2026-12-09T20:22:20+01:00"
+ "fetched": "2026-12-10T09:33:47+01:00"
 }

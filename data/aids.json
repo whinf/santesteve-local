@@ -2609,7 +2609,7 @@
    },
    "944949": {
     "budget": 1000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "",
     "id": "944949",
     "level": "AUTONOMICA",
@@ -2627,7 +2627,7 @@
    },
    "945017": {
     "budget": 1800000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-07-20",
     "id": "945017",
     "level": "AUTONOMICA",
@@ -2645,7 +2645,7 @@
    },
    "945034": {
     "budget": 12000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2026-12-29",
     "id": "945034",
     "level": "AUTONOMICA",
@@ -2663,7 +2663,7 @@
    },
    "945036": {
     "budget": 280000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "",
     "id": "945036",
     "level": "AUTONOMICA",
@@ -2807,24 +2807,6 @@
      "business"
     ]
    },
-   "945390": {
-    "budget": 1817944,
-    "checked": "2026-12-04",
-    "end": "",
-    "id": "945390",
-    "level": "AUTONOMICA",
-    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
-    "purpose": "Fomento del Empleo",
-    "received": "2026-11-27",
-    "region": "CATALUÑA",
-    "start": "2026-12-02",
-    "term": "05 Dies Hàbils",
-    "title": "Subvenciones para la financiación de planes de formación del ámbito de Cataluña dirigidos a la capacitación para el desarrollo de las funciones relacionadas con el diálogo social y la negociación colectiva",
-    "title_ca": "Subvencions per al finanament de plans de formació de l'àmbit de Catalunya adreats a la capacitació per al desenvolupament de les funcions relacionades amb el diàleg social i la negociació collectiva",
-    "who": [
-     "entities"
-    ]
-   },
    "945551": {
     "budget": 150000,
     "checked": "2026-12-07",
@@ -2920,7 +2902,7 @@
    },
    "946362": {
     "budget": 500000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-20",
     "id": "946362",
     "level": "AUTONOMICA",
@@ -2938,7 +2920,7 @@
    },
    "946400": {
     "budget": 98000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-25",
     "id": "946400",
     "level": "AUTONOMICA",
@@ -2946,7 +2928,7 @@
     "purpose": "Educación",
     "received": "2026-12-02",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-10",
     "term": "",
     "title": "Convocatoria de ayudas al estudiantado universitario de centros adscritos (ACA 2026-2027)",
     "title_ca": "Convocatòria d'ajuts a l'estudiantat universitari de centres adscrits (ACA 2026-2027)",
@@ -2956,7 +2938,7 @@
    },
    "946404": {
     "budget": 3000000,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-03-01",
     "id": "946404",
     "level": "AUTONOMICA",
@@ -2974,7 +2956,7 @@
    },
    "946472": {
     "budget": 1948487.2,
-    "checked": "2026-12-03",
+    "checked": "2026-12-10",
     "end": "2027-01-20",
     "id": "946472",
     "level": "AUTONOMICA",
@@ -2982,7 +2964,7 @@
     "purpose": "Investigación, desarrollo e innovación",
     "received": "2026-12-02",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-10",
     "term": "",
     "title": "Convocatoria derivada de las bases reguladoras de las ayudas BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) para incorporar personal investigador posdoctoral proveniente de Estados Unidos de América",
     "title_ca": "Convocatòria derivada de les bases reguladores dels ajuts BEATRIU DE PINÓS - CATALUNYA TALENT BRIDGE (BP-TB 2026) per incorporar personal investigador postdoctoral provinent dels Estats Units d’Amèrica",
@@ -3139,12 +3121,6 @@
    }
   },
   "closed": [
-   "873570",
-   "873573",
-   "873607",
-   "873685",
-   "873686",
-   "873694",
    "873915",
    "873991",
    "874034",
@@ -4868,6 +4844,7 @@
    "944853",
    "945086",
    "945255",
+   "945390",
    "945392",
    "945397",
    "945513",
@@ -4951,5 +4928,5 @@
    "947540"
   ]
  },
- "fetched": "2026-12-09T20:22:20+01:00"
+ "fetched": "2026-12-10T09:33:47+01:00"
 }
