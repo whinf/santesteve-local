@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 1033106.9,
+   "date": "2026-12-10",
+   "deadline": "2027-01-29T14:00",
+   "id": "4879414/1159/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Serveis de monitoratge esportiu, personal de recepció, activitats dirigides, activitats aquàtiques, sala de fitness, socorrisme aquàtic, consergeria d’espais esportius i coordinació d´activitats al Complex Esportiu de l’Ajuntament de Sant E",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/58792223-565f-4551-9e9b-2a176f2d9729/300965540",
+   "winners": []
+  },
+  {
    "amount": 1469100.78,
    "date": "2026-11-24",
    "deadline": "2026-04-08T13:00",
@@ -723,5 +736,5 @@
    ]
   }
  ],
- "fetched": "2026-12-11T05:42:34+01:00"
+ "fetched": "2026-12-11T23:20:58+01:00"
 }

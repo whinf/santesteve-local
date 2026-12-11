@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Empresa transportista de residus",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1900,
+    2000
+   ],
+   "title": "Conductor/a camión rígido sistema de gancho porta-contenedores",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330527"
+  },
+  {
    "company": "Gi Group Spain",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-10",
@@ -205,6 +218,32 @@
    "title": "Fisioterapeuta mitja jornada residència geriàtrica",
    "town": "SANT ESTEVE SESROVIRES",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326958"
+  },
+  {
+   "company": "AKTRION IBERIA S.L.",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1424,
+    1424
+   ],
+   "title": "Operarios/as reparadores/as de cableado en automoción",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330496"
+  },
+  {
+   "company": "BARNAPORTERS,S.L.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1235,
+    1235
+   ],
+   "title": "Auxiliar de serveis temporal nits martorell",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330499"
   },
   {
    "company": "GRUP CATALA DE TREBALL, ETT, S.L.",
@@ -528,6 +567,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326668"
   },
   {
+   "company": "EULEN.SA",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-11",
+   "hours": "Jornada completa",
+   "salary": [
+    1237,
+    1237
+   ],
+   "title": "Limpiador/a especialista industrial / mañanas - st. andreu b",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330528"
+  },
+  {
    "company": "Com a casa menjadors escolars S.L",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -788,5 +840,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-11T05:42:34+01:00"
+ "fetched": "2026-12-11T23:20:58+01:00"
 }

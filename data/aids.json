@@ -3082,6 +3082,24 @@
      "entities"
     ]
    },
+   "947369": {
+    "budget": 42000000,
+    "checked": "2026-12-11",
+    "end": "",
+    "id": "947369",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE AGENDA URBANA Y ARQUITECTURA",
+    "purpose": "Acceso a la vivienda y fomento de la edificación",
+    "received": "2026-12-09",
+    "region": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+    "start": "",
+    "term": "Dos meses desde el día siguiente al de la publicación del extracto en el BOE.",
+    "title": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan ayudas para actividades de impulso de la construcción industrializada de la vivienda correspondientes al año 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
    "947503": {
     "budget": 8300000,
     "checked": "2026-12-09",
@@ -3155,6 +3173,24 @@
      "business",
      "entities",
      "people"
+    ]
+   },
+   "948002": {
+    "budget": 3000000,
+    "checked": "2026-12-11",
+    "end": "",
+    "id": "948002",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE AGENDA URBANA Y ARQUITECTURA",
+    "purpose": "Acceso a la vivienda y fomento de la edificación",
+    "received": "2026-12-11",
+    "region": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+    "start": "",
+    "term": "Dos meses desde el día siguiente al de la publicación del extracto en el BOE.",
+    "title": "Resolución de 26 de noviembre de 2026, de la Secretaría de Estado de Vivienda y Agenda Urbana, por la que se convocan ayudas para actividades de impulso de la construcción industrializada de la vivienda correspondientes al año 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
     ]
    }
   },
@@ -4961,8 +4997,17 @@
    "947836",
    "947848",
    "947870",
-   "947890"
+   "947890",
+   "947936",
+   "947938",
+   "947939",
+   "947940",
+   "947993",
+   "948003",
+   "948128",
+   "948165",
+   "948222"
   ]
  },
- "fetched": "2026-12-11T05:42:34+01:00"
+ "fetched": "2026-12-11T23:20:58+01:00"
 }
