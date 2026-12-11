@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Gi Group Spain",
+   "contract": "Contracte laboral temporal (3 mesos)",
+   "date": "2026-12-10",
+   "hours": "Jornada completa",
+   "salary": [
+    1600,
+    1600
+   ],
+   "title": "Operarios/as de produccion (sant esteve ses rovires)",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330457"
+  },
+  {
    "company": "GROWING UP HR SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-01",
@@ -775,5 +788,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-10T09:33:47+01:00"
+ "fetched": "2026-12-11T05:42:34+01:00"
 }

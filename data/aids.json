@@ -2682,7 +2682,7 @@
    },
    "945161": {
     "budget": 140000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-20",
     "id": "945161",
     "level": "LOCAL",
@@ -2700,7 +2700,7 @@
    },
    "945164": {
     "budget": 4000000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "945164",
     "level": "ESTADO",
@@ -2718,7 +2718,7 @@
    },
    "945201": {
     "budget": 1000000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-18",
     "id": "945201",
     "level": "LOCAL",
@@ -2736,7 +2736,7 @@
    },
    "945229": {
     "budget": 300000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "945229",
     "level": "AUTONOMICA",
@@ -2754,7 +2754,7 @@
    },
    "945238": {
     "budget": 200000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-29",
     "id": "945238",
     "level": "LOCAL",
@@ -2772,7 +2772,7 @@
    },
    "945340": {
     "budget": 2194800,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "945340",
     "level": "ESTADO",
@@ -2791,7 +2791,7 @@
    },
    "945376": {
     "budget": 2300000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-18",
     "id": "945376",
     "level": "AUTONOMICA",
@@ -2975,7 +2975,7 @@
    },
    "946721": {
     "budget": 425000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-28",
     "id": "946721",
     "level": "AUTONOMICA",
@@ -2983,7 +2983,7 @@
     "purpose": "Educación",
     "received": "2026-12-03",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-10",
     "term": "",
     "title": "Ayudas de investigación para la mejora de la formación inicial de maestros y profesorado de secundaria (ARMIF 2026)",
     "title_ca": "Ajuts de recerca per a la millora de la formació inicial de mestres i professorat de secundària (ARMIF 2026)",
@@ -2993,7 +2993,7 @@
    },
    "946952": {
     "budget": 60000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "946952",
     "level": "ESTADO",
@@ -3012,7 +3012,7 @@
    },
    "946956": {
     "budget": 344358,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "946956",
     "level": "ESTADO",
@@ -3030,7 +3030,7 @@
    },
    "947012": {
     "budget": 77446.69,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "",
     "id": "947012",
     "level": "AUTONOMICA",
@@ -3048,7 +3048,7 @@
    },
    "947054": {
     "budget": 20000,
-    "checked": "2026-12-04",
+    "checked": "2026-12-11",
     "end": "2027-01-18",
     "id": "947054",
     "level": "LOCAL",
@@ -3118,20 +3118,47 @@
      "business",
      "entities"
     ]
+   },
+   "947638": {
+    "budget": 125000,
+    "checked": "2026-12-11",
+    "end": "",
+    "id": "947638",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-10",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "15 Dies Hàbils",
+    "title": "Ayudas al fomento de las razas autóctonas para el año 2027",
+    "title_ca": "Ajuts al foment de les races autòctones per a l'any 2027",
+    "who": [
+     "business"
+    ]
+   },
+   "947662": {
+    "budget": 10137814.8,
+    "checked": "2026-12-11",
+    "end": "2027-02-24",
+    "id": "947662",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Investigación, desarrollo e innovación",
+    "received": "2026-12-10",
+    "region": "CATALUÑA",
+    "start": "2027-01-12",
+    "term": "",
+    "title": "Convocatoria derivada de las bases reguladoras de las ayudas postdoctorales Beatriu de Pinós 2026",
+    "title_ca": "Convocatòria derivada de les bases reguladores dels ajuts postdoctorals Beatriu de Pinós 2026",
+    "who": [
+     "business",
+     "entities",
+     "people"
+    ]
    }
   },
   "closed": [
-   "873915",
-   "873991",
-   "874034",
-   "874048",
-   "874055",
-   "874062",
-   "874066",
-   "874073",
-   "874084",
-   "874086",
-   "874088",
    "874193",
    "874483",
    "874498",
@@ -4925,8 +4952,17 @@
    "947484",
    "947508",
    "947539",
-   "947540"
+   "947540",
+   "947765",
+   "947807",
+   "947810",
+   "947811",
+   "947814",
+   "947836",
+   "947848",
+   "947870",
+   "947890"
   ]
  },
- "fetched": "2026-12-10T09:33:47+01:00"
+ "fetched": "2026-12-11T05:42:34+01:00"
 }

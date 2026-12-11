@@ -311,6 +311,26 @@
    "sub": "Centres penitenciaris"
   },
   {
+   "address": "Pau Costas",
+   "cat": "Justícia",
+   "cp": "08635",
+   "lat": "41.4925768",
+   "lon": "1.8739579",
+   "name": "Oficina de Justícia de Sant Esteve Sesrovires",
+   "phone": "937715190",
+   "sub": "Jutjats de pau"
+  },
+  {
+   "address": "Finca Can Duran",
+   "cat": "Justícia",
+   "cp": "08760",
+   "lat": "41.4977786",
+   "lon": "1.8695787",
+   "name": "CP Brians",
+   "phone": "",
+   "sub": "Jutjats i tribunals"
+  },
+  {
    "address": "C/ DE MIQUEL SERVET 23",
    "cat": "Medi ambient",
    "cp": "08635",
@@ -329,16 +349,6 @@
    "name": "S.S.A.P. - Patronat Municipal de Serveis Socials, Cultura i Esports",
    "phone": "937713679",
    "sub": "Servei bàsic d'atenció social"
-  },
-  {
-   "address": "C.  Alba, 2-4, loc 1ª",
-   "cat": "Serveis socials bàsics",
-   "cp": "08635",
-   "lat": "41.49303139",
-   "lon": "1.8752355600000001",
-   "name": "Appcuida",
-   "phone": "609059417",
-   "sub": "Servei d'ajuda a domicili"
   },
   {
    "address": "C.  Masia Can Serra, s/n",
@@ -401,5 +411,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-09T20:22:20+01:00"
+ "fetched": "2026-12-11T05:42:34+01:00"
 }

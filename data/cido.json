@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-10",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 22.1,
-   "org": "Ajuntament d'Esplugues de Llobregat",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Director d'Organització i Gestió de les Persones",
-   "url": "https://cido.diba.cat/oposicions/22551813"
-  },
-  {
-   "end": "2026-12-10",
-   "group": "C1",
-   "kind": "Funcionari interí",
-   "km": 5.2,
-   "org": "Ajuntament de Martorell",
-   "places": 6,
-   "pool": true,
-   "title": "6 places d'Agent de la Policia Local",
-   "url": "https://cido.diba.cat/oposicions/22579994"
-  },
-  {
    "end": "2026-12-11",
    "group": "A1",
    "kind": "Funcionari interí",
@@ -903,6 +881,17 @@
    "url": "https://cido.diba.cat/oposicions/22610205"
   },
   {
+   "end": "2026-12-21",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Cambrer - Netejador a la Residència Joaquim Blume (Esplugues de Llobregat)",
+   "url": "https://cido.diba.cat/oposicions/22633512"
+  },
+  {
    "end": "2026-12-22",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -1388,6 +1377,17 @@
   },
   {
    "end": "2027-01-03",
+   "group": "C2",
+   "kind": "Laboral",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat - Igualssom, SRL",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Oficial d'horts comunitaris i verd urbà",
+   "url": "https://cido.diba.cat/oposicions/22635329"
+  },
+  {
+   "end": "2027-01-03",
    "group": "A",
    "kind": "Laboral temporal",
    "km": 26.1,
@@ -1519,5 +1519,5 @@
    "url": "https://cido.diba.cat/oposicions/22626746"
   }
  ],
- "fetched": "2026-12-10T09:33:47+01:00"
+ "fetched": "2026-12-11T05:42:34+01:00"
 }
