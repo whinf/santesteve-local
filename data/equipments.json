@@ -341,36 +341,6 @@
    "sub": "Deixalleries"
   },
   {
-   "address": "Av. Montserrat, 2, bxs 1ª",
-   "cat": "Serveis socials bàsics",
-   "cp": "08781",
-   "lat": "41.49377715",
-   "lon": "1.8747741",
-   "name": "S.S.A.P. - Patronat Municipal de Serveis Socials, Cultura i Esports",
-   "phone": "937713679",
-   "sub": "Servei bàsic d'atenció social"
-  },
-  {
-   "address": "C.  Masia Can Serra, s/n",
-   "cat": "Serveis socials especialitzats",
-   "cp": "08635",
-   "lat": "41.4977786",
-   "lon": "1.8695787",
-   "name": "Centre de dia Can Serra",
-   "phone": "937713017",
-   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
-  },
-  {
-   "address": "C.  Masia de Can Serra, s/n",
-   "cat": "Serveis socials especialitzats",
-   "cp": "08635",
-   "lat": "41.4977786",
-   "lon": "1.8695787",
-   "name": "Residència assistida Can Serra",
-   "phone": "937713017",
-   "sub": "Serveis adreçats a persones grans amb dependència o risc social"
-  },
-  {
    "address": "Carrer Pau Costas s/n",
    "cat": "Societat. Ciutadania. Famílies",
    "cp": "08635",
@@ -411,5 +381,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-11T05:42:34+01:00"
+ "fetched": "2026-12-12T21:59:45+01:00"
 }

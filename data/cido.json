@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 22.3,
-   "org": "Generalitat de Catalunya - Departament d'Esports",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior al Servei Territorial a Barcelona (Barcelona)",
-   "url": "https://cido.diba.cat/oposicions/22597418"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Data Entry - USRC",
-   "url": "https://cido.diba.cat/oposicions/22579806"
-  },
-  {
-   "end": "2026-12-11",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Predoctoral Researcher - Hematopoietic Stem Cell Biology and Leukemogenesis",
-   "url": "https://cido.diba.cat/oposicions/22579821"
-  },
-  {
    "end": "2026-12-13",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -1519,5 +1486,5 @@
    "url": "https://cido.diba.cat/oposicions/22626746"
   }
  ],
- "fetched": "2026-12-11T23:20:58+01:00"
+ "fetched": "2026-12-12T21:59:45+01:00"
 }
