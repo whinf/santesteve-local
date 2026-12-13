@@ -1645,24 +1645,6 @@
      "people"
     ]
    },
-   "940056": {
-    "budget": 1400000,
-    "checked": "2026-12-07",
-    "end": "",
-    "id": "940056",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DE POLÍTICA ENERGÉTICA Y MINAS",
-    "purpose": "Industria y Energía",
-    "received": "2026-11-05",
-    "region": "MINISTERIO PARA LA TRANSICIÓN ECOLÓGICA Y EL RETO DEMOGRÁFICO",
-    "start": "",
-    "term": "UN MES A PARTIR DE PUBLICACIÓN EXTRACTO EN BOE",
-    "title": "Resolución de la Secretaría de Estado de Energía por la que se aprueba la convocatoria para la concesión de ayudas públicas en 2027 del Programa Nacional de Exploración Minera 2026-2030",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "940640": {
     "budget": 669016,
     "checked": "2026-12-07",
@@ -3195,10 +3177,6 @@
    }
   },
   "closed": [
-   "874645",
-   "874651",
-   "874731",
-   "874868",
    "874959",
    "875038",
    "875158",
@@ -4773,6 +4751,7 @@
    "939699",
    "940024",
    "940027",
+   "940056",
    "940057",
    "940103",
    "940107",
@@ -5005,5 +4984,5 @@
    "948222"
   ]
  },
- "fetched": "2026-12-12T21:59:45+01:00"
+ "fetched": "2026-12-13T21:17:45+01:00"
 }

@@ -531,42 +531,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326801"
   },
   {
-   "company": "Empresa de mantenimiento y reparación",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1636,
-    1980
-   ],
-   "title": "Personal peó / ajudant de manteniment i muntatge mecànic (h/d)",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326654"
-  },
-  {
-   "company": "Empresa de mantenimiento y reparación",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1800,
-    2063
-   ],
-   "title": "Oficial/a de 2a de manteniment i muntatge mecànic industrial",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326676"
-  },
-  {
-   "company": "TALLERES SERRA S.L.",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-13",
-   "hours": "Jornada completa",
-   "salary": [],
-   "title": "Mecánico/a senior maquinaria industrial",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326668"
-  },
-  {
    "company": "EULEN.SA",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-11",
@@ -840,5 +804,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-12T21:59:45+01:00"
+ "fetched": "2026-12-13T21:17:45+01:00"
 }
