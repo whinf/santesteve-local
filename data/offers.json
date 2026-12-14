@@ -220,6 +220,32 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326958"
   },
   {
+   "company": "EMPRESA SECTOR SERVEIS SOCIALS",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-14",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1300
+   ],
+   "title": "Aprenents/entes d’electromecànica de vehicles",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330652"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-14",
+   "hours": "Jornada completa",
+   "salary": [
+    1857,
+    1857
+   ],
+   "title": "Electromecànic/a d'autobusos i autocars - ref. 34687",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634687"
+  },
+  {
    "company": "AKTRION IBERIA S.L.",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-11",
@@ -321,19 +347,6 @@
    "title": "Técnico/a eléctrico/a oficial/oficiala de 3a",
    "town": "MARTORELL",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329140"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-18",
-   "hours": "Jornada completa",
-   "salary": [
-    1522,
-    1522
-   ],
-   "title": "Personal de neteja o netejadors/ores",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632419"
   },
   {
    "company": "Supermercado de Martorell",
@@ -518,17 +531,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327317"
   },
   {
-   "company": "Empresa de Martorell",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-14",
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-14",
    "hours": "Jornada completa",
    "salary": [
-    1248,
-    1248
+    1221,
+    1221
    ],
-   "title": "Personal auxiliar informació estacions d'hospitalet, martorell, rubi i sant cugat",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326801"
+   "title": "Assistent/a de la llar",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634686"
+  },
+  {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-14",
+   "hours": "Jornada completa",
+   "salary": [
+    1948,
+    1948
+   ],
+   "title": "Conductor/a de camió rígid_34652",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634652"
   },
   {
    "company": "EULEN.SA",
@@ -594,19 +620,6 @@
    "title": "Técnico/a postventa",
    "town": "SANT ANDREU DE LA BARCA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328989"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-12",
-   "hours": "Jornada completa",
-   "salary": [
-    1603,
-    1603
-   ],
-   "title": "Tècnic/a superior en prevenció de riscos laborals - ref. 32152",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202632152"
   },
   {
    "company": "Càritas Diocesana de Sant Feliu de Llobregat",
@@ -804,5 +817,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-13T21:17:45+01:00"
+ "fetched": "2026-12-15T00:18:17+01:00"
 }

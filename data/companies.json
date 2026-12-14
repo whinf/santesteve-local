@@ -2,6 +2,15 @@
  "data": {
   "events": [
    {
+    "activity": "Actividades de programacion informatica",
+    "capital": 10.0,
+    "date": "2026-12-14",
+    "id": "2026-12-14-559643-new",
+    "kind": "new",
+    "name": "CHIMAERA LABS S.L.",
+    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-237-08"
+   },
+   {
     "date": "2026-12-09",
     "id": "2026-12-09-552163-moved_in",
     "kind": "moved_in",
@@ -120,10 +129,11 @@
    "B 662555": "GESTION ESPECIALIZADA EN METALES PRECIOSOS S.L.",
    "B 664964": "AGAM INTERNACIONAL CARIBE S.L.",
    "B 666080": "GERMAN ZERO INVERSIONES S.L.",
-   "B 667739": "CELLERS GIL S.L."
+   "B 667739": "CELLERS GIL S.L.",
+   "B 668003": "CHIMAERA LABS S.L."
   },
-  "last": "2026-12-12",
+  "last": "2026-12-14",
   "since": "2025-11-24"
  },
- "fetched": "2026-12-13T21:17:45+01:00"
+ "fetched": "2026-12-15T00:18:17+01:00"
 }
