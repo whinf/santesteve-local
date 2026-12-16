@@ -749,6 +749,39 @@
    "url": "https://cido.diba.cat/oposicions/22648455"
   },
   {
+   "end": "2026-12-29",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician - Hereditary Cancer Group",
+   "url": "https://cido.diba.cat/oposicions/22662813"
+  },
+  {
+   "end": "2026-12-29",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician for the Neurometabolic Diseases Laboratory",
+   "url": "https://cido.diba.cat/oposicions/22662805"
+  },
+  {
+   "end": "2026-12-29",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Specialist Technician - Nephrology and Renal Transplantation Group",
+   "url": "https://cido.diba.cat/oposicions/22662828"
+  },
+  {
    "end": "2026-12-30",
    "group": "A2",
    "kind": "Funcionari interí",
@@ -1365,5 +1398,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-16T02:29:37+01:00"
+ "fetched": "2026-12-16T17:17:41+01:00"
 }

@@ -220,6 +220,45 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327051"
   },
   {
+   "company": "ACTUA SCCL",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1300
+   ],
+   "title": "Aprenents/es d’assessorament tècnic i atenció al client en automoció",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330760"
+  },
+  {
+   "company": "ACTUA SCCL",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1300
+   ],
+   "title": "Aprenents/es de carrosseria i pintura de vehicles",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330759"
+  },
+  {
+   "company": "EULEN.SA",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-16",
+   "hours": "Jornada intensiva",
+   "salary": [
+    1603,
+    1603
+   ],
+   "title": "Mozos/as con diploma de carretilla - martorell",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330783"
+  },
+  {
    "company": "TALLERES SERRA S.L.",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-15",
@@ -674,6 +713,19 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327215"
   },
   {
+   "company": "COMSA SERVICE FM S.A.U",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-16",
+   "hours": "Jornada completa",
+   "salary": [
+    2063,
+    2065
+   ],
+   "title": "OFICIAL/A 1ª ELECTRICIDAD - ABRERA --",
+   "town": "ABRERA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330772"
+  },
+  {
    "company": "Biblox Termoformados",
    "contract": "Contracte laboral temporal (6 mesos)",
    "date": "2026-12-04",
@@ -843,5 +895,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-16T02:29:37+01:00"
+ "fetched": "2026-12-16T17:17:41+01:00"
 }

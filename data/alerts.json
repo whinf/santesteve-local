@@ -2,6 +2,24 @@
  "data": [
   {
    "lines": [
+    "R8"
+   ],
+   "text": {
+    "ca": "A causa d'una incidència operativa, els trens circulen amb demores que poden superar els 30 minuts de mitjana.",
+    "es": "Debido a una incidencia operativa, los trenes circulan con demoras que pueden superar los 30 minutos de media."
+   }
+  },
+  {
+   "lines": [
+    "R4"
+   ],
+   "text": {
+    "ca": "A causa d'una incidència a la infraestructura entre Arc de Triomf i Fabra i Puig, els trens circulen fora del seu horari habitual, amb demores que poden superar els 30 minuts de mitjana.",
+    "es": "Debido a una incidencia en la infraestructura entre Arc de Triomf y Fabra i Puig, los trenes circulan fuera de su horario habitual, con demoras que pueden superar los 30 minutos de media."
+   }
+  },
+  {
+   "lines": [
     "R4"
    ],
    "text": {
@@ -10,5 +28,5 @@
    }
   }
  ],
- "fetched": "2026-12-16T02:29:37+01:00"
+ "fetched": "2026-12-16T17:17:41+01:00"
 }

@@ -3030,6 +3030,80 @@
     "who": [
      "people"
     ]
+   },
+   "948939": {
+    "budget": 198000,
+    "checked": "2026-12-16",
+    "end": "",
+    "id": "948939",
+    "level": "ESTADO",
+    "organ": "SUBSECRETARÍA DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-15",
+    "region": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
+    "start": "",
+    "term": "Lo indicado en el Real Decreto-ley 33/2026",
+    "title": "Disp. adicional 1ª. Real Decreto-ley 33/2026 medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos de la DANA",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949030": {
+    "budget": 14625000,
+    "checked": "2026-12-16",
+    "end": "2027-02-19",
+    "id": "949030",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EDUCACIÓ I FORMACIÓ PROFESSIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-16",
+    "region": "CATALUÑA",
+    "start": "2027-02-01",
+    "term": "",
+    "title": "Subvenciones destinadas a la escolarización de niños de cero a tres años en las guarderías infantiles de titularidad privada, para el curso 2026-2027",
+    "title_ca": "Subvencions destinades a l'escolarització d'infants de zero a tres anys a les llars d'infants de titularitat privada, per al curs 2026-2027",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "949031": {
+    "budget": 8000000,
+    "checked": "2026-12-16",
+    "end": "2026-12-30",
+    "id": "949031",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-16",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas de la medida de promoción de productos vinícolas en los mercados de terceros países",
+    "title_ca": "Ajuts de la mesura de promoció de productes vinícoles en els mercats de països tercers",
+    "who": [
+     "business"
+    ]
+   },
+   "949134": {
+    "budget": 21000000,
+    "checked": "2026-12-16",
+    "end": "2027-08-02",
+    "id": "949134",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-16",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
+    "title_ca": "Resolució EMT/ /,de de, per la qual saprova la convocatòria anticipada de subvencions per a lany 2027 en relació amb les actuacions del programa de la Línia 2. Entitats contractants del Programa Integral Plus per a la inserció de persones",
+    "who": [
+     "business",
+     "entities"
+    ]
    }
   },
   "closed": [
@@ -3900,6 +3974,7 @@
    "912778",
    "912790",
    "912795",
+   "912809",
    "912885",
    "912887",
    "912889",
@@ -4861,8 +4936,14 @@
    "948736",
    "948739",
    "948829",
-   "948893"
+   "948893",
+   "949053",
+   "949121",
+   "949124",
+   "949140",
+   "949167",
+   "949262"
   ]
  },
- "fetched": "2026-12-16T02:29:37+01:00"
+ "fetched": "2026-12-16T17:17:41+01:00"
 }
