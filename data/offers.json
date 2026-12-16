@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "EUBOLAR,S.A.",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
+   "salary": [
+    1216,
+    1216
+   ],
+   "title": "Operario/a limpieza - suplencia (sant esteve sesrovires)",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330691"
+  },
+  {
    "company": "Empresa transportista de residus",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-11",
@@ -207,17 +220,30 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327051"
   },
   {
-   "company": "Residència",
+   "company": "TALLERES SERRA S.L.",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-16",
-   "hours": "Jornada parcial tarda (20 hores - jornada setmanal)",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
    "salary": [
-    942,
-    943
+    2600,
+    2800
    ],
-   "title": "Fisioterapeuta mitja jornada residència geriàtrica",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326958"
+   "title": "Redactor/a técnico/a",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330678"
+  },
+  {
+   "company": "FUNDACIO PRIVADA MAS ALBORNA",
+   "contract": "Contracte laboral temporal (12 mesos)",
+   "date": "2026-12-15",
+   "hours": "Jornada completa",
+   "salary": [
+    1420,
+    1420
+   ],
+   "title": "Operari/ària neteja i manteniment martorell (amb certificat de discapacitat)",
+   "town": "MARTORELL",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330697"
   },
   {
    "company": "EMPRESA SECTOR SERVEIS SOCIALS",
@@ -817,5 +843,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-15T00:18:17+01:00"
+ "fetched": "2026-12-16T02:29:37+01:00"
 }

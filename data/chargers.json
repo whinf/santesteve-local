@@ -3,24 +3,6 @@
   {
    "access": "targeta",
    "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
-   "lat": "41.492126",
-   "lon": "1.848447",
-   "name": "21XP22T3KK4AM00312",
-   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "semiRAPID"
-  },
-  {
-   "access": "targeta",
-   "address": "Carrer Martorell, 08635 Sant Esteve Sesrov...",
-   "lat": "41.49304",
-   "lon": "1.87452",
-   "name": "Carrer Martorell, Sant Esteve Sesrovires",
-   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "semiRAPID"
-  },
-  {
-   "access": "targeta",
-   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
    "lat": "41.49209",
    "lon": "1.848522",
    "name": "C6E06BCC21JAHWSMNH",
@@ -29,12 +11,21 @@
   },
   {
    "access": "targeta",
-   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
-   "lat": "41.492058",
-   "lon": "1.848557",
-   "name": "C6E06BCC21GBJMCHMG",
+   "address": "Calle de Isaac Peral",
+   "lat": "41.50124",
+   "lon": "1.88388",
+   "name": "Atlante - Nieves Sant Esteve",
    "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "RAPID i semiRAPID"
+   "speed": "superRAPID i semiRAPID"
+  },
+  {
+   "access": "targeta",
+   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
+   "lat": "41.492126",
+   "lon": "1.848447",
+   "name": "21XP22T3KK4AM00312",
+   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
+   "speed": "semiRAPID"
   },
   {
    "access": "targeta",
@@ -47,6 +38,15 @@
   },
   {
    "access": "targeta",
+   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
+   "lat": "41.492058",
+   "lon": "1.848557",
+   "name": "C6E06BCC21GBJMCHMG",
+   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
+   "speed": "RAPID i semiRAPID"
+  },
+  {
+   "access": "targeta",
    "address": "Carrer Pou del Merli, 58,",
    "lat": "41.478863",
    "lon": "1.896761",
@@ -56,13 +56,13 @@
   },
   {
    "access": "targeta",
-   "address": "Calle de Isaac Peral",
-   "lat": "41.50124",
-   "lon": "1.88388",
-   "name": "Atlante - Nieves Sant Esteve",
+   "address": "Carrer Martorell, 08635 Sant Esteve Sesrov...",
+   "lat": "41.49304",
+   "lon": "1.87452",
+   "name": "Carrer Martorell, Sant Esteve Sesrovires",
    "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "superRAPID i semiRAPID"
+   "speed": "semiRAPID"
   }
  ],
- "fetched": "2026-12-15T00:18:17+01:00"
+ "fetched": "2026-12-16T02:29:37+01:00"
 }

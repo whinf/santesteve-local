@@ -1,149 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 9.7,
-   "org": "Ajuntament de Corbera de Llobregat",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic de comunicació. Pla local d'ocupació 2025",
-   "url": "https://cido.diba.cat/oposicions/22579764"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 14.8,
-   "org": "Ajuntament de Molins de Rei",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Professor de música",
-   "url": "https://cido.diba.cat/oposicions/22580033"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 15.9,
-   "org": "Ajuntament de Sant Vicenç dels Horts",
-   "places": 2,
-   "pool": true,
-   "title": "2 places de Tècnic superior d'economia i hisenda",
-   "url": "https://cido.diba.cat/oposicions/21030385"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Interí o temporal",
-   "km": 19.9,
-   "org": "Consell Comarcal del Baix Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic superior pedagog per al Servei d'Atenció a la Infància i l'Adolescència del Baix Llobregat (SEAIA)",
-   "url": "https://cido.diba.cat/oposicions/22538205"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Interí o temporal",
-   "km": 19.9,
-   "org": "Consell Comarcal del Baix Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic superior psicòleg per al Servei d'Atenció a la Infància i l'Adolescència del Baix Llobregat (SEAIA)",
-   "url": "https://cido.diba.cat/oposicions/22538186"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Mosso de neteja",
-   "url": "https://cido.diba.cat/oposicions/22593775"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Suport administratiu",
-   "url": "https://cido.diba.cat/oposicions/22593934"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 10,
-   "pool": false,
-   "title": "10 places de Netejador",
-   "url": "https://cido.diba.cat/oposicions/22593860"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Conserge",
-   "url": "https://cido.diba.cat/oposicions/22593714"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "Agrupacions professionals",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Suport auxiliar",
-   "url": "https://cido.diba.cat/oposicions/22593959"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Laboral",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 5,
-   "pool": false,
-   "title": "5 places d'Ajudant de magatzem",
-   "url": "https://cido.diba.cat/oposicions/22593391"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "C2",
-   "kind": "Funcionari interí",
-   "km": 22.3,
-   "org": "Generalitat de Catalunya - Departament d'Esports",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça d'Auxiliar administratiu al Servei Territorial de Barcelona",
-   "url": "https://cido.diba.cat/oposicions/22626991"
-  },
-  {
-   "end": "2026-12-15",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Postdoctoral Researcher - Hereditary Cancer Group",
-   "url": "https://cido.diba.cat/oposicions/22593333"
-  },
-  {
    "end": "2026-12-16",
    "group": "A2",
    "kind": "Estatutari fix",
@@ -705,6 +562,28 @@
    "url": "https://cido.diba.cat/oposicions/22632985"
   },
   {
+   "end": "2026-12-24",
+   "group": "Agrupacions professionals",
+   "kind": "Interí o temporal",
+   "km": 13.0,
+   "org": "Ajuntament de Cervelló",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Operari de neteja",
+   "url": "https://cido.diba.cat/oposicions/22656134"
+  },
+  {
+   "end": "2026-12-24",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Periodista a l'Oficina de Comunicació (Esplugues de Llobregat)",
+   "url": "https://cido.diba.cat/oposicions/22656761"
+  },
+  {
    "end": "2026-12-25",
    "group": "A1",
    "kind": "Laboral temporal",
@@ -739,6 +618,17 @@
   },
   {
    "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 20.6,
+   "org": "Ajuntament de Sant Joan Despí",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Arquitecte",
+   "url": "https://cido.diba.cat/oposicions/22629130"
+  },
+  {
+   "end": "2026-12-28",
    "group": "A2",
    "kind": "Funcionari",
    "km": 12.8,
@@ -769,6 +659,39 @@
    "pool": true,
    "title": "1 plaça de Tècnic mitjà reactivació econòmica",
    "url": "https://cido.diba.cat/oposicions/18050707"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Clinical Research Technician - AECC Prehabilitation Project",
+   "url": "https://cido.diba.cat/oposicions/22654039"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Research Technician - Molecular Epidemiology and Genetics Unit",
+   "url": "https://cido.diba.cat/oposicions/22654053"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Study Coordinator in Nuclear Medicine Department",
+   "url": "https://cido.diba.cat/oposicions/22654077"
   },
   {
    "end": "2026-12-29",
@@ -824,6 +747,39 @@
    "pool": false,
    "title": "1 plaça de Tècnic superior d'arquitectura",
    "url": "https://cido.diba.cat/oposicions/22648455"
+  },
+  {
+   "end": "2026-12-30",
+   "group": "A2",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic orientador de l'àmbit de foment de l'ocupació",
+   "url": "https://cido.diba.cat/oposicions/22620100"
+  },
+  {
+   "end": "2026-12-30",
+   "group": "A2",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic orientador formador de l'àmbit de foment de l'ocupació",
+   "url": "https://cido.diba.cat/oposicions/22620043"
+  },
+  {
+   "end": "2026-12-30",
+   "group": "C1",
+   "kind": "Funcionari interí",
+   "km": 21.5,
+   "org": "Ajuntament de Sant Boi de Llobregat",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places de Tècnic prospector empresarial de l'àmbit de foment de l'ocupació",
+   "url": "https://cido.diba.cat/oposicions/22620135"
   },
   {
    "end": "2026-12-31",
@@ -1189,6 +1145,17 @@
    "url": "https://cido.diba.cat/oposicions/22601887"
   },
   {
+   "end": "2027-01-04",
+   "group": "C2",
+   "kind": "Funcionari interí",
+   "km": 5.2,
+   "org": "Ajuntament de Martorell",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Oficial de la brigada municipal",
+   "url": "https://cido.diba.cat/oposicions/22654315"
+  },
+  {
    "end": "2027-01-05",
    "group": "C1",
    "kind": "Funcionari",
@@ -1398,5 +1365,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-15T00:18:17+01:00"
+ "fetched": "2026-12-16T02:29:37+01:00"
 }
