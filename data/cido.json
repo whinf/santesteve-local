@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-16",
-   "group": "A2",
-   "kind": "Estatutari fix",
-   "km": 24.9,
-   "org": "Generalitat de Catalunya - Hospital Universitari de Bellvitge",
-   "places": 2,
-   "pool": false,
-   "title": "2 places de Comandament adjunt de supervisió d'infermeria de la Direcció Infermera",
-   "url": "https://cido.diba.cat/oposicions/22552802"
-  },
-  {
-   "end": "2026-12-16",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Biomedical Research Laboratory Technician - BIO-HEART Research Group",
-   "url": "https://cido.diba.cat/oposicions/22601855"
-  },
-  {
-   "end": "2026-12-16",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Fish Facility (Maternity Leave Cover)",
-   "url": "https://cido.diba.cat/oposicions/22625668"
-  },
-  {
    "end": "2026-12-17",
    "group": "A1",
    "kind": "Funcionari",
@@ -1398,5 +1365,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-16T17:17:41+01:00"
+ "fetched": "2026-12-17T02:00:40+01:00"
 }
