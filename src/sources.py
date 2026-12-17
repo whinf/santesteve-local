@@ -968,7 +968,7 @@ def fetch_offers(now):
 
 
 # ---------- carburantes (Ministerio para la Transición Ecológica; reutilización libre citando la fuente) ----------
-FUEL_API = ("https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
+FUEL_API = ("https://energia.serviciosmin.gob.es/ServiciosRESTCarburantes/PreciosCarburantes/"
             "EstacionesTerrestres/FiltroMunicipio/{}")
 FUEL_HOME = 1070  # código del Ministerio para Sant Esteve Sesrovires
 FUEL_TOWNS = {FUEL_HOME: "Sant Esteve Sesrovires", 980: "Martorell", 985: "Masquefa",
