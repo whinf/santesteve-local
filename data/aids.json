@@ -3050,6 +3050,42 @@
      "business",
      "entities"
     ]
+   },
+   "949435": {
+    "budget": 3000000,
+    "checked": "2026-12-17",
+    "end": "2027-07-30",
+    "id": "949435",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-17",
+    "region": "CATALUÑA",
+    "start": "2027-01-11",
+    "term": "30 de noviembre de 2021",
+    "title": "Resolución EMT/ /,de de 2026, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación profesional para el empleo promovidas por",
+    "title_ca": "Resolució EMT/ /, de de 2026, per la qual s'obre la convocatòria anticipada per a l'any 2027 d'ajuts i beques a les persones treballadores desocupades que participen en accions de formació professional per a l'ocupació promogudes pel",
+    "who": [
+     "people"
+    ]
+   },
+   "949439": {
+    "budget": 180000,
+    "checked": "2026-12-17",
+    "end": "2027-08-31",
+    "id": "949439",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-17",
+    "region": "CATALUÑA",
+    "start": "2027-02-01",
+    "term": "",
+    "title": "Resolución EMT/ /2026, de de , por la que se aprueba la convocatoria anticipada para el año 2027 en relación con la concesión de becas de alojamiento y manutención a las personas beneficiarias del programa Eurodyssey en Catalunya",
+    "title_ca": "Resolució EMT/ /2026, de de , per la qual s'aprova la convocatòria anticipada per a l'any 2027 en relació amb la concessió de beques d'allotjament i manutenció a les persones beneficiàries del programa Eurodyssey a Catalunya",
+    "who": [
+     "people"
+    ]
    }
   },
   "closed": [
@@ -4881,8 +4917,21 @@
    "949124",
    "949140",
    "949167",
-   "949262"
+   "949262",
+   "949448",
+   "949462",
+   "949470",
+   "949522",
+   "949526",
+   "949528",
+   "949535",
+   "949539",
+   "949545",
+   "949547",
+   "949552",
+   "949619",
+   "949621"
   ]
  },
- "fetched": "2026-12-17T12:53:13+01:00"
+ "fetched": "2026-12-17T20:55:45+01:00"
 }
