@@ -570,19 +570,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327279"
   },
   {
-   "company": "Ajuntament de Martorell",
-   "contract": "Contracte laboral temporal (9 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada intensiva",
-   "salary": [
-    2142,
-    2142
-   ],
-   "title": "Tècnic/a acompanyament pla de barris",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327319"
-  },
-  {
    "company": "TOYS CENTRE SL",
    "contract": "Contracte laboral temporal (2 mesos)",
    "date": "2026-10-21",
@@ -895,5 +882,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-17T02:00:40+01:00"
+ "fetched": "2026-12-17T12:53:13+01:00"
 }
