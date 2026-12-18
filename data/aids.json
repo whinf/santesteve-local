@@ -3028,6 +3028,420 @@
     "who": [
      "entities"
     ]
+   },
+   "949703": {
+    "budget": 475000,
+    "checked": "2026-12-18",
+    "end": "2027-02-15",
+    "id": "949703",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Cultura",
+    "received": "2026-12-18",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "",
+    "term": "",
+    "title": "Concesión de subvenciones destinadas a financiar actividades de cultura popular y tradicional a realizar dentro de la demarcación de la diputación de barcelona durante el año 2027, organizadas por entidades culturales sin ánimo de lucro",
+    "title_ca": "Concessió de subvencions destinades a finançar activitats de cultura popular i tradicional a realitzar dins de la demarcació de la diputació de barcelona durant l'any 2027, organitzades per les entitats culturals sense ànim de lucre",
+    "who": [
+     "entities"
+    ]
+   },
+   "949742": {
+    "budget": 150000,
+    "checked": "2026-12-18",
+    "end": "2027-02-15",
+    "id": "949742",
+    "level": "LOCAL",
+    "organ": "DIPUTACIÓN PROVINCIAL DE BARCELONA",
+    "purpose": "Cultura",
+    "received": "2026-12-18",
+    "region": "DIPUTACIÓN PROV. DE BARCELONA",
+    "start": "",
+    "term": "",
+    "title": "Subvenciones destinadas a financiar las actuaciones a realizar dentro de la demarcación de la diputación de barcelona durante el año 2027 por las federaciones que agrupan entidades dedicadas a fomentar y difundir la cultura popular y tradicional",
+    "title_ca": "Subvencions destinades a finançar les actuacions a realitzar dins de la demarcació de la diputació de barcelona durant l’any 2027 per les federacions que aglutinen entitats dedicades a fomentar i difondre la cultura popular i tradicional",
+    "who": [
+     "entities"
+    ]
+   },
+   "949743": {
+    "budget": 80000,
+    "checked": "2026-12-18",
+    "end": "2027-10-30",
+    "id": "949743",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ayudas a los seguros de invernaderos correspondientes a la campaña 2026-2027",
+    "title_ca": "Ajuts a les assegurances d'hivernacles corresponents a la campanya 2026-2027.",
+    "who": [
+     "business"
+    ]
+   },
+   "949745": {
+    "budget": 30000,
+    "checked": "2026-12-18",
+    "end": "2026-12-26",
+    "id": "949745",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria Feria_Asociación SAUDI INTERNATIONAL RAIL 2027 Riad, 14 al 15 de noviembre de 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949755": {
+    "budget": 11500,
+    "checked": "2026-12-18",
+    "end": "2027-02-14",
+    "id": "949755",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2027-02-01",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Jornada BIOEUROPE SPRING 2027 Lyon del 5 al 7 de abril de 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949795": {
+    "budget": 36650,
+    "checked": "2026-12-18",
+    "end": "2027-04-05",
+    "id": "949795",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2027-01-11",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación Agrupada en la Feria BEAUTYISTANBUL 2027 Estambul del 3 al 5 de junio de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949807": {
+    "budget": 28800,
+    "checked": "2026-12-18",
+    "end": "2027-03-18",
+    "id": "949807",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2027-02-02",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria Asociación PROPOSTE Como, Milán (Italia) del 4 al 6 de mayo de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949819": {
+    "budget": 20000,
+    "checked": "2026-12-18",
+    "end": "2027-08-01",
+    "id": "949819",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA FSB Colonia del 26 al 29 de octubre de 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949841": {
+    "budget": 16000,
+    "checked": "2026-12-18",
+    "end": "2027-09-01",
+    "id": "949841",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA ISPO Amsterdam del 2 al 4 de noviembre de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949852": {
+    "budget": 800000,
+    "checked": "2026-12-18",
+    "end": "2027-02-04",
+    "id": "949852",
+    "level": "AUTONOMICA",
+    "organ": "INSTITUT CATALÀ DE LES EMPRESES CULTURALS (ICEC)",
+    "purpose": "Cultura",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "2027-01-12",
+    "term": "",
+    "title": "Resolución de convocatoria para la concesión de subvenciones, en régimen de concurrencia competitiva, para la edición de libros de especial interés cultural o de temáticas y géneros poco difundidos en lengua catalana u occitana",
+    "title_ca": "Resolució de convocatòria per a la concessió de subvencions, en règim de concurrència competitiva, per a l'edició de llibres d'interès cultural especial o de temàtiques i gèneres poc difosos en llengua catalana o occitana",
+    "who": [
+     "business"
+    ]
+   },
+   "949864": {
+    "budget": 100000,
+    "checked": "2026-12-18",
+    "end": "2027-01-29",
+    "id": "949864",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Educación",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Convocatoria derivada de las ayudas Joan Fuster para la movilidad del estudiantado de máster y doctorado entre las universidades que integran la Red Vives de Universidades",
+    "title_ca": "Convocatòria derivada convocatòria dels ajuts Joan Fuster per a la mobilitat de l'estudiantat de màster i doctorat entre les universitats que integren la Xarxa Vives d'Universitats",
+    "who": [
+     "people"
+    ]
+   },
+   "949868": {
+    "budget": 44000000,
+    "checked": "2026-12-18",
+    "end": "2027-01-28",
+    "id": "949868",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "2027-01-18",
+    "term": "Hasta las 15:00 horas del 11 de febrero de 2021",
+    "title": "Subvenciones para el apoyo a la ocupación de personas trabajadoras con discapacidad en centros especiales de empleo (L1- Apoyo salarial a personas con discapacidad contratadas en centros especiales de empleo), para el año 2027 (CETS) -L1 (anticipada)",
+    "title_ca": "Subvencions per al suport a l'ocupació de persones treballadores amb discapacitat en centres especials de treball (L1-Suport salarial a persones amb discapacitat contractades en centres especials de treball), per a l'any 2027 (CETS)-L1 (anticipada)",
+    "who": [
+     "business"
+    ]
+   },
+   "949875": {
+    "budget": 20000,
+    "checked": "2026-12-18",
+    "end": "2027-03-31",
+    "id": "949875",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA OUTDOOR & ORBDAYS Riva de Garda del 10 al 12 de mayo de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949886": {
+    "budget": 50000,
+    "checked": "2026-12-18",
+    "end": "2027-02-19",
+    "id": "949886",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA WORKSPACE EXPO PARIS del 16 al 18 de marzo de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949892": {
+    "budget": 106000,
+    "checked": "2026-12-18",
+    "end": "2027-03-10",
+    "id": "949892",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-21",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria Asociación Euroluce Milán del 13 al 18 de abril de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949901": {
+    "budget": 39000,
+    "checked": "2026-12-18",
+    "end": "2027-01-21",
+    "id": "949901",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación WORKSPACE DESIGN SHOW LONDON Londres del 24 al 25 de febrero 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949907": {
+    "budget": 12000,
+    "checked": "2026-12-18",
+    "end": "2027-02-11",
+    "id": "949907",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación EUROPROPRE París del 16 al 18 de marzo de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949921": {
+    "budget": 5200,
+    "checked": "2026-12-18",
+    "end": "2027-03-26",
+    "id": "949921",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-21",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA Internacional del Libro de Bogotá del 20 de abril al 3 mayo de 2027.",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949940": {
+    "budget": 6200,
+    "checked": "2026-12-18",
+    "end": "2027-03-26",
+    "id": "949940",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-21",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria FA Internacional del Libro de Buenos Aires del 20 de abril al 10 de mayo 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949964": {
+    "budget": 38000,
+    "checked": "2026-12-18",
+    "end": "2027-02-17",
+    "id": "949964",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación AGRITECHNICA ASIA Y HORTEX Ho Chi Mihn del 17 al 19 de marzo 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "949973": {
+    "budget": 21000,
+    "checked": "2026-12-18",
+    "end": "2027-02-26",
+    "id": "949973",
+    "level": "ESTADO",
+    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-18",
+    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
+    "start": "2026-12-18",
+    "term": "",
+    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la participación en la Agrupada en la Feria_Asociación DJAZAGRO 2027 Argel del 12 al 15 de abril de 2027",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "950015": {
+    "budget": 2557440,
+    "checked": "2026-12-18",
+    "end": "",
+    "id": "950015",
+    "level": "AUTONOMICA",
+    "organ": "CENTRE D'ESTUDIS JURÍDICS I FORMACIÓ ESPECIALITZADA",
+    "purpose": "Justicia",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "20 Dies Hàbils",
+    "title": "Preparar el acceso, por el turno libre, a las carreras judicial y fiscal",
+    "title_ca": "Preparar l'accés, pel torn lliure, a les carreres judicial i fiscal",
+    "who": [
+     "people"
+    ]
+   },
+   "950066": {
+    "budget": 284160,
+    "checked": "2026-12-18",
+    "end": "",
+    "id": "950066",
+    "level": "AUTONOMICA",
+    "organ": "CENTRE D'ESTUDIS JURÍDICS I FORMACIÓ ESPECIALITZADA",
+    "purpose": "Justicia",
+    "received": "2026-12-18",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "20 Dies Hàbils",
+    "title": "Preparar el acceso, por el turno libre, al cuerpo de letrados/adas de la Administración de justicia.",
+    "title_ca": "Preparar l'accés, pel torn lliure, al cos de lletrats/ades de l'Administració de justícia.",
+    "who": [
+     "people"
+    ]
    }
   },
   "closed": [
@@ -4869,8 +5283,14 @@
    "949547",
    "949552",
    "949619",
-   "949621"
+   "949621",
+   "949796",
+   "949833",
+   "949838",
+   "949871",
+   "949957",
+   "949959"
   ]
  },
- "fetched": "2026-12-18T12:34:46+01:00"
+ "fetched": "2026-12-18T17:54:46+01:00"
 }

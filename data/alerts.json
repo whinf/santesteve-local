@@ -5,10 +5,19 @@
     "R4"
    ],
    "text": {
+    "ca": "A causa d'una incidència a la infraestructura entre les estacions de Fabra i Puig i Arc de Triomf del passat dia 15, els trens poden circular amb demores d'entre 10 i 15 minuts de mitjana.",
+    "es": "A causa de una incidencia en la infraestructura entre las estaciones de Fabra i Puig y Arc de Triomf del pasado día 15, los trenes pueden circular con demoras de entre 10 y 15 minutos de media."
+   }
+  },
+  {
+   "lines": [
+    "R4"
+   ],
+   "text": {
     "ca": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat.",
     "es": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat."
    }
   }
  ],
- "fetched": "2026-12-18T12:34:46+01:00"
+ "fetched": "2026-12-18T17:54:46+01:00"
 }
