@@ -43,6 +43,14 @@
    },
    {
     "channel": "rtv10",
+    "id": "rxN2_mgz5pE",
+    "published": "2026-12-18",
+    "short": false,
+    "title": "Ple extraordinari 17 desembre 2026",
+    "views": 202
+   },
+   {
+    "channel": "rtv10",
     "id": "t3OC3Z_-hIE",
     "published": "2026-07-23",
     "short": false,
@@ -79,15 +87,7 @@
     "published": "2026-07-15",
     "short": true,
     "title": "Missatge Alcaldessa cas abocaments ilegals",
-    "views": 40
-   },
-   {
-    "channel": "rtv10",
-    "id": "rxN2_mgz5pE",
-    "published": "2026-12-17",
-    "short": false,
-    "title": "Ple extraordinari 17 desembre 2026",
-    "views": 39
+    "views": 41
    },
    {
     "channel": "rtv10",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-17T20:55:45+01:00"
+ "fetched": "2026-12-18T12:34:46+01:00"
 }

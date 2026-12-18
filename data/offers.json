@@ -635,6 +635,45 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327317"
   },
   {
+   "company": "Com a casa menjadors escolars S.L",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial (3 hores - jornada diaria)",
+   "salary": [
+    410,
+    515
+   ],
+   "title": "Vetllador/a espai migdia (sant andreu de la barca)",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330966"
+  },
+  {
+   "company": "PRODILLE ESPECTACLES SL",
+   "contract": "Contracte laboral temporal (1 mesos)",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial (8 hores - jornada diaria)",
+   "salary": [
+    1300,
+    1500
+   ],
+   "title": "Acompanyant/acompanyanta tren turistic sant andreu de la barca",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330971"
+  },
+  {
+   "company": "Com a casa menjadors escolars S.L",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-18",
+   "hours": "Jornada parcial (2 hores - jornada diaria)",
+   "salary": [
+    410,
+    515
+   ],
+   "title": "Monitors/monitores de menjador (sant andreu de la barca)",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330973"
+  },
+  {
    "company": "Oficina de Treball del SOC",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-14",
@@ -674,19 +713,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330528"
   },
   {
-   "company": "Com a casa menjadors escolars S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada parcial (3 hores - jornada diaria)",
-   "salary": [
-    410,
-    515
-   ],
-   "title": "Vetlladors/es espai migdia (sant andreu de la barca)",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329997"
-  },
-  {
    "company": "EULEN.SA",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-25",
@@ -698,19 +724,6 @@
    "title": "Limpiadores/as - fines de semana / indefinido (sant andreu de la barca)",
    "town": "SANT ANDREU DE LA BARCA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329599"
-  },
-  {
-   "company": "Com a casa menjadors escolars S.L",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-24",
-   "hours": "Jornada parcial (3 hores - jornada diaria)",
-   "salary": [
-    410,
-    515
-   ],
-   "title": "Monitors/monitores de menjador (sant andreu de la barca)",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329530"
   },
   {
    "company": "Empresa sector construcció",
@@ -934,5 +947,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-17T20:55:45+01:00"
+ "fetched": "2026-12-18T12:34:46+01:00"
 }

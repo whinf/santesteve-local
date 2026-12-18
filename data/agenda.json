@@ -1,7 +1,19 @@
 {
  "data": {
-  "events": [],
+  "events": [
+   {
+    "category": "Teatre i dansa",
+    "end": "2027-01-31",
+    "free": false,
+    "place": "Teatre Municipal El Casino",
+    "source": "gencat",
+    "start": "2027-01-31",
+    "time": "12 h",
+    "title": "El gran circ",
+    "url": ""
+   }
+  ],
   "permanent": []
  },
- "fetched": "2026-12-17T21:05:31+01:00"
+ "fetched": "2026-12-18T12:34:46+01:00"
 }

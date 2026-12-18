@@ -1,160 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 22.1,
-   "org": "Ajuntament d'Esplugues de Llobregat",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Director de l'Oficina de Transformació Digital (OTD)",
-   "url": "https://cido.diba.cat/oposicions/22498191"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 25.2,
-   "org": "Ajuntament de Castelldefels",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic superior d'administració especial, Urbanisme, de la Secció Jurídica-Administrativa",
-   "url": "https://cido.diba.cat/oposicions/22433753"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 25.2,
-   "org": "Ajuntament de Castelldefels",
-   "places": 2,
-   "pool": true,
-   "title": "2 places de Tècnic mitjà comptabilitat",
-   "url": "https://cido.diba.cat/oposicions/22394148"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "Agrupacions professionals",
-   "kind": "Interí o temporal",
-   "km": 25.2,
-   "org": "Ajuntament de Castelldefels",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Personal d'oficis, cementiri, peó, subaltern i similars (ampliació)",
-   "url": "https://cido.diba.cat/oposicions/22521853"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 9.7,
-   "org": "Ajuntament de Corbera de Llobregat",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic de serveis públics",
-   "url": "https://cido.diba.cat/oposicions/22498758"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "Agrupacions professionals",
-   "kind": "Interí o temporal",
-   "km": 14.8,
-   "org": "Ajuntament de Molins de Rei",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Operari de manteniment",
-   "url": "https://cido.diba.cat/oposicions/22594747"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 14.8,
-   "org": "Ajuntament de Molins de Rei",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Professor de música especialitat guitarra",
-   "url": "https://cido.diba.cat/oposicions/22645492"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "C1",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places d'Encarregat de paleteria",
-   "url": "https://cido.diba.cat/oposicions/22552682"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "C1",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic auxiliar d'educació",
-   "url": "https://cido.diba.cat/oposicions/22552947"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic d'Arxiu",
-   "url": "https://cido.diba.cat/oposicions/22553028"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic d'esports",
-   "url": "https://cido.diba.cat/oposicions/22552730"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A2",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic de Joventut",
-   "url": "https://cido.diba.cat/oposicions/22553003"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 21.5,
-   "org": "Ajuntament de Sant Boi de Llobregat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Tècnic de desenvolupament professional",
-   "url": "https://cido.diba.cat/oposicions/22552980"
-  },
-  {
-   "end": "2026-12-17",
-   "group": "A1",
-   "kind": "Funcionari",
-   "km": 23.2,
-   "org": "Ajuntament de Viladecans",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic superior especialista informàtica",
-   "url": "https://cido.diba.cat/oposicions/16723111"
-  },
-  {
    "end": "2026-12-18",
    "group": "Agrupacions professionals",
    "kind": "Laboral temporal",
@@ -318,6 +164,17 @@
    "pool": false,
    "title": "9 places de Fisioterapeuta",
    "url": "https://cido.diba.cat/oposicions/22628069"
+  },
+  {
+   "end": "2026-12-18",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Titulat superior, Psicòleg, a la Unitat d'Esport i Salut (Esplugues de Llobregat)",
+   "url": "https://cido.diba.cat/oposicions/22678291"
   },
   {
    "end": "2026-12-18",
@@ -626,6 +483,17 @@
    "pool": true,
    "title": "1 plaça de Tècnic mitjà reactivació econòmica",
    "url": "https://cido.diba.cat/oposicions/18050707"
+  },
+  {
+   "end": "2026-12-28",
+   "group": "A1",
+   "kind": "Funcionari interí",
+   "km": 22.3,
+   "org": "Generalitat de Catalunya - Departament d'Esports",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Tècnic superior a l'Assessoria Jurídica (Esplugues de Llobregat)",
+   "url": "https://cido.diba.cat/oposicions/22678268"
   },
   {
    "end": "2026-12-28",
@@ -1255,6 +1123,17 @@
    "url": "https://cido.diba.cat/oposicions/22633265"
   },
   {
+   "end": "2027-01-10",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Quantum Optics Theory Group: Post-doctoral positions working on quantum simulators, quantum correlations and their applications in quantum and classical physics",
+   "url": "https://cido.diba.cat/oposicions/22678661"
+  },
+  {
    "end": "2027-01-11",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -1323,6 +1202,17 @@
   {
    "end": "2027-01-15",
    "group": "A",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Innovation Hubs Project Manager",
+   "url": "https://cido.diba.cat/oposicions/22678593"
+  },
+  {
+   "end": "2027-01-15",
+   "group": "A",
    "kind": "Laboral",
    "km": 26.1,
    "org": "Institut de Ciències Fotòniques (ICFO)",
@@ -1330,6 +1220,17 @@
    "pool": false,
    "title": "1 plaça de Cap de Labor Affairs",
    "url": "https://cido.diba.cat/oposicions/22626746"
+  },
+  {
+   "end": "2027-01-17",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Assistent júnior de l'Oficina de Direcció",
+   "url": "https://cido.diba.cat/oposicions/22678609"
   },
   {
    "end": "2027-01-17",
@@ -1409,5 +1310,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-17T21:05:31+01:00"
+ "fetched": "2026-12-18T12:34:46+01:00"
 }

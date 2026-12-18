@@ -2,15 +2,6 @@
  "data": [
   {
    "lines": [
-    "R8"
-   ],
-   "text": {
-    "ca": "Circulació amb demores que poden superar els 30 minuts a causa d'una incidència operativa.",
-    "es": "Circulación con demoras que pueden superar los 30 minutos a causa de una incidencia operativa."
-   }
-  },
-  {
-   "lines": [
     "R4"
    ],
    "text": {
@@ -19,5 +10,5 @@
    }
   }
  ],
- "fetched": "2026-12-17T21:05:31+01:00"
+ "fetched": "2026-12-18T12:34:46+01:00"
 }
