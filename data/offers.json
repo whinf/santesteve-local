@@ -220,19 +220,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327664"
   },
   {
-   "company": "Serveis Municipals",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-20",
-   "hours": "Jornada completa",
-   "salary": [
-    2650,
-    2694
-   ],
-   "title": "Infermer/ infermera due",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327219"
-  },
-  {
    "company": "Ajuntament de Martorell",
    "contract": "Contracte laboral temporal (18 mesos)",
    "date": "2026-12-17",
@@ -739,19 +726,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327938"
   },
   {
-   "company": "Fundación Seeliger y Conde",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-20",
-   "hours": "Jornada completa",
-   "salary": [
-    1560,
-    1790
-   ],
-   "title": "Mozos/zas especialistas - carretilleros/as - sant andreu de la barca - lliçà d'amun",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327215"
-  },
-  {
    "company": "COMSA SERVICE FM S.A.U",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-16",
@@ -946,5 +920,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-19T23:30:13+01:00"
+ "fetched": "2026-12-20T12:05:35+01:00"
 }

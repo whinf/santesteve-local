@@ -87,13 +87,6 @@
     "kind": "new",
     "name": "GESTION ESPECIALIZADA EN METALES PRECIOSOS S.L.",
     "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-165-08"
-   },
-   {
-    "date": "2026-08-21",
-    "id": "2026-08-21-387375-moved_in",
-    "kind": "moved_in",
-    "name": "SESROVIRES ASSEGURANCES SL",
-    "url": "https://www.boe.es/diario_borme/txt.php?id=BORME-A-2026-161-08"
    }
   ],
   "known": {
@@ -132,8 +125,8 @@
    "B 667739": "CELLERS GIL S.L.",
    "B 668003": "CHIMAERA LABS S.L."
   },
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "since": "2025-11-24"
  },
- "fetched": "2026-12-19T23:30:13+01:00"
+ "fetched": "2026-12-20T12:05:35+01:00"
 }
