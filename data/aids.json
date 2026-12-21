@@ -3387,6 +3387,117 @@
     "who": [
      "people"
     ]
+   },
+   "950143": {
+    "budget": 1.01,
+    "checked": "2026-12-21",
+    "end": "",
+    "id": "950143",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-21",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "25-07-2026",
+    "title": "Ayudas a la inversión del régimen económico y fiscal de Canarias del art. 94 Ley 20/1991 y en Ley 19/1994. Año 2025",
+    "title_ca": "",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "950149": {
+    "budget": 1.01,
+    "checked": "2026-12-21",
+    "end": "",
+    "id": "950149",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-21",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "25-07-2026",
+    "title": "Ayudas de funcionamiento del régimen económico y fiscal de Canarias del art. 94 Ley 20/1991 y en Ley 19/1994.Año 2025. A partir 01/01/2024 se le integra Deducción por inversiones en producciones cinematográficas y series audiovisuales en CanariasSA100485",
+    "title_ca": "",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "950181": {
+    "budget": 0.01,
+    "checked": "2026-12-21",
+    "end": "",
+    "id": "950181",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Cultura",
+    "received": "2026-12-21",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "25-07-2026",
+    "title": "Deducción por inversiones en producciones cinematográficas españolas y extranjeras arts. 36.1., 36.2, y 39.3 LIS.AÑO 2025",
+    "title_ca": "",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "950242": {
+    "budget": 2100000,
+    "checked": "2026-12-21",
+    "end": "2027-03-11",
+    "id": "950242",
+    "level": "AUTONOMICA",
+    "organ": "AGÈNCIA DE GESTIÓ D'AJUTS UNIVERSITARIS I DE RECERCA (AGAUR)",
+    "purpose": "Investigación, desarrollo e innovación",
+    "received": "2026-12-21",
+    "region": "CATALUÑA",
+    "start": "2027-02-15",
+    "term": "",
+    "title": "Convocatoria de ayudas para desarrollar proyectos con impacto del connocimiento en la sociedad",
+    "title_ca": "Convocatòria d'ajuts per desenvolupar projectes amb impacte del coneixement en la societat",
+    "who": [
+     "entities"
+    ]
+   },
+   "950337": {
+    "budget": 60000,
+    "checked": "2026-12-21",
+    "end": "",
+    "id": "950337",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE TERRITORI, HABITATGE I TRANSICIÓ ECOLÒGICA",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-21",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "30 Dies Naturals",
+    "title": "Premio Cataluña Ecodiseño 2027",
+    "title_ca": "Premi Catalunya Ecodisseny 2027",
+    "who": [
+     "entities"
+    ]
+   },
+   "950554": {
+    "budget": 45000,
+    "checked": "2026-12-21",
+    "end": "2027-10-01",
+    "id": "950554",
+    "level": "AUTONOMICA",
+    "organ": "CONSORCI PER A LA FORMACIÓ CONTÍNUA DE CATALUNYA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-21",
+    "region": "CATALUÑA",
+    "start": "2027-01-30",
+    "term": "31 de diciembre de 2022",
+    "title": "Resolución de 21 de diciembre, por la que se abre la convocatoria anticipada para el año 2027 de ayudas y becas a las personas trabajadoras desempleadas que participan en acciones de formación promovidas por el CFCC (Ref. BDNS xxxxx).",
+    "title_ca": "Resolució de 21 de desembre, per la qual s'obre la convocatòria anticipada per a l'any 2027 d'ajuts i beques a les persones treballadores desocupades que participen en accions de formació promogudes pel CFCC (ref. BDNS xxxxx).",
+    "who": [
+     "people"
+    ]
    }
   },
   "closed": [
@@ -5190,8 +5301,40 @@
    "949838",
    "949871",
    "949957",
-   "949959"
+   "949959",
+   "950144",
+   "950186",
+   "950234",
+   "950277",
+   "950333",
+   "950399",
+   "950401",
+   "950408",
+   "950411",
+   "950412",
+   "950416",
+   "950419",
+   "950422",
+   "950425",
+   "950426",
+   "950434",
+   "950437",
+   "950438",
+   "950440",
+   "950443",
+   "950448",
+   "950453",
+   "950524",
+   "950527",
+   "950528",
+   "950529",
+   "950541",
+   "950542",
+   "950543",
+   "950547",
+   "950549",
+   "950552"
   ]
  },
- "fetched": "2026-12-21T14:28:48+01:00"
+ "fetched": "2026-12-21T23:43:33+01:00"
 }

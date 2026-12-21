@@ -5,10 +5,19 @@
     "R4"
    ],
    "text": {
+    "ca": "Circulació amb demores que poden superar els 20 minuts a causa d'una incidència ja resolta a la infraestructura, provocada pel robatori de cables entre Sant Vicenç de Calders i el Vendrell.",
+    "es": "Circulación con demoras que pueden superar los 20 minutos, debido a una incidencia ya resuelta, en la infraestructura provocada por el robo de cables, entre St. Vicenç de Calders i El Vendrell."
+   }
+  },
+  {
+   "lines": [
+    "R4"
+   ],
+   "text": {
     "ca": "Sense servei ferroviari per obres a l'entorn de Montcada Bifurcació. El tram entre Fabra i Puig i Montcada Bifurcació es realitza mitjançant els serveis de la línia R4. Servei alternatiu per carretera entre Cerdanyola del Vallès i Cerdanyola Universitat.",
     "es": "Sin servicio ferroviario por obras en el entorno de Montcada Bifurcació. El trayecto entre Fabra i Puig y Montcada Bifurcació se realiza mediante los servicios de la línea R4. Servicio alternativo por carretera entre Cerdanyola del Vallès y Cerdanyola Universitat."
    }
   }
  ],
- "fetched": "2026-12-21T14:28:48+01:00"
+ "fetched": "2026-12-21T23:43:33+01:00"
 }
