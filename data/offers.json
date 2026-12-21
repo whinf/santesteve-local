@@ -583,30 +583,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327354"
   },
   {
-   "company": "EULEN.SA",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada intensiva",
+   "company": "FACILITY EUROPE CC, S.L.",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-12-21",
+   "hours": "Jornada parcial matí (15 hores - jornada setmanal)",
    "salary": [
-    1603,
-    1603
+    550,
+    570
    ],
-   "title": "Mozos/as con diploma de carretilla - martorell",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327279"
-  },
-  {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-21",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/es de botiga joguines ( campanya nadal) - martorell",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327317"
+   "title": "Limpiador/a sant andreu de la barca",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331048"
   },
   {
    "company": "Com a casa menjadors escolars S.L",
@@ -646,19 +633,6 @@
    "title": "Monitors/monitores de menjador (sant andreu de la barca)",
    "town": "SANT ANDREU DE LA BARCA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330973"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-14",
-   "hours": "Jornada completa",
-   "salary": [
-    1221,
-    1221
-   ],
-   "title": "Assistent/a de la llar",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634686"
   },
   {
    "company": "Oficina de Treball del SOC",
@@ -920,5 +894,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-20T23:45:04+01:00"
+ "fetched": "2026-12-21T14:28:48+01:00"
 }

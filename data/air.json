@@ -2,50 +2,50 @@
  "data": {
   "Martorell": {
    "NO2": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 4,
-    "value": 12.0
+    "value": 2.0
    },
    "O3": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 4,
-    "value": 24.0
+    "value": 62.0
    },
    "PM10": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 4,
-    "value": 6.0
+    "value": 4.0
    },
    "PM2.5": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 4,
-    "value": 5.0
+    "value": 1.0
    }
   },
   "Pallejà (Roca de Vilana)": {
    "NO2": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 3,
-    "value": 3.0
+    "value": 1.0
    }
   },
   "Sant Andreu de la Barca": {
    "NO2": {
-    "date": "2026-12-18",
-    "hour": 4,
-    "value": 16.0
+    "date": "2026-12-21",
+    "hour": 3,
+    "value": 1.0
    },
    "PM10": {
-    "date": "2026-12-18",
-    "hour": 4,
-    "value": 7.0
+    "date": "2026-12-21",
+    "hour": 3,
+    "value": 3.0
    },
    "PM2.5": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "hour": 4,
-    "value": 5.0
+    "value": 2.0
    }
   }
  },
- "fetched": "2026-12-20T23:45:04+01:00"
+ "fetched": "2026-12-21T14:28:48+01:00"
 }

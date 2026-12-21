@@ -694,6 +694,17 @@
    "url": "https://cido.diba.cat/oposicions/22491364"
   },
   {
+   "end": "2027-01-01",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Laboratory Technician for the Cancer Immunotherapy Lab",
+   "url": "https://cido.diba.cat/oposicions/22688675"
+  },
+  {
    "end": "2027-01-03",
    "group": "C2",
    "kind": "Laboral",
@@ -813,6 +824,17 @@
    "pool": true,
    "title": "Borsa de treball de places de Subaltern",
    "url": "https://cido.diba.cat/oposicions/22580601"
+  },
+  {
+   "end": "2027-01-08",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 15.9,
+   "org": "Ajuntament de Sant Vicenç dels Horts",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic superior - Arquitecte",
+   "url": "https://cido.diba.cat/oposicions/22483954"
   },
   {
    "end": "2027-01-08",
@@ -969,6 +991,28 @@
    "url": "https://cido.diba.cat/oposicions/22670464"
   },
   {
+   "end": "2027-01-21",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 22.5,
+   "org": "Ajuntament de Cornellà de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Enginyer industrial - Cap d'obres i serveis de manteniment",
+   "url": "https://cido.diba.cat/oposicions/16461547"
+  },
+  {
+   "end": "2027-01-21",
+   "group": "A1",
+   "kind": "Funcionari",
+   "km": 22.5,
+   "org": "Ajuntament de Cornellà de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Enginyer industrial - Enginyer d'activitats",
+   "url": "https://cido.diba.cat/oposicions/19617706"
+  },
+  {
    "end": "2027-01-28",
    "group": "C2",
    "kind": "Laboral temporal",
@@ -1013,5 +1057,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-20T23:45:04+01:00"
+ "fetched": "2026-12-21T14:28:48+01:00"
 }
