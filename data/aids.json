@@ -3461,6 +3461,170 @@
     "who": [
      "people"
     ]
+   },
+   "950673": {
+    "budget": 1.01,
+    "checked": "2026-12-22",
+    "end": "",
+    "id": "950673",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Industria y Energía",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "31/12/2026",
+    "title": "Reducción del 85% del Impuesto especial sobre la Electricidad destinada al uso en actividades industriales cuyas compras o consumo de electricidad representan al menos el 5% del valor de la producción art. 98.1 f) Ley 38/1992. Año 2026",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "950681": {
+    "budget": 1.01,
+    "checked": "2026-12-22",
+    "end": "",
+    "id": "950681",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "31-12-2026",
+    "title": "Impuesto especial sobre la electricidad: Reducción del 85% del Impuesto especial sobre la Electricidad destinada a riegos agrícolas art. 98.1e) Ley 38/1992. Año 2026",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "950687": {
+    "budget": 1.01,
+    "checked": "2026-12-22",
+    "end": "",
+    "id": "950687",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "31-12-2026",
+    "title": "Ayuda derivada de la reducción del artículo 98.2 sobre la cantidad de energía eléctrica suministrada a las embarcaciones atracadas en puerto que no tengan la condición de embarcaciones privadas de recreo. Año 2026",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "950690": {
+    "budget": 1.01,
+    "checked": "2026-12-22",
+    "end": "",
+    "id": "950690",
+    "level": "ESTADO",
+    "organ": "AGENCIA ESTATAL DE ADMINISTRACIÓN TRIBUTARIA",
+    "purpose": "Infraestructuras",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE HACIENDA",
+    "start": "",
+    "term": "31-12-2026",
+    "title": "Reducción del 100% del Impuesto Especial sobre la Electricidad prevista en el artículo 98.3 de la Ley 38/1992, a aplicar sobre la cantidad de energía eléctrica suministrada o consumida en el transporte por ferrocarril. Año 2026",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "950696": {
+    "budget": 123872,
+    "checked": "2026-12-22",
+    "end": "2027-07-30",
+    "id": "950696",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-22",
+    "region": "CATALUÑA",
+    "start": "2027-02-15",
+    "term": "",
+    "title": "Resolución EMT/ /2026, de , por la que se aprueba la convocatoria anticipada para el año 2027 en relación con la concesión de subvenciones para movilidades al extranjero para el aprendizaje para las personas participantes en el Programa Erasmus+ IT",
+    "title_ca": "Resolució EMT/ /2026, de , per la qual s'aprova la convocatòria anticipada per a l'any 2027 en relació amb la concessió de subvencions per a mobilitats a l'estranger per a l'aprenentatge per a les persones participants en el Programa Erasmus+ ITER",
+    "who": [
+     "people"
+    ]
+   },
+   "950710": {
+    "budget": 48109719.6,
+    "checked": "2026-12-22",
+    "end": "2027-02-16",
+    "id": "950710",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-22",
+    "region": "CATALUÑA",
+    "start": "2027-01-11",
+    "term": "",
+    "title": "Resolución EMT/ /2026, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa Trabajo y Formación, para la participación de las entidades locales (SOC-TRFO EELL)",
+    "title_ca": "Resolució EMT/ /2026, de de , per la qual s'aprova la convocatòria anticipada de subvencions per a l'any 2027 en relació amb les actuacions del programa Treball i Formació, per a la participació de les entitats locals (SOC-TRFO EELL)",
+    "who": [
+     "entities"
+    ]
+   },
+   "950721": {
+    "budget": 35769.26,
+    "checked": "2026-12-22",
+    "end": "2027-02-08",
+    "id": "950721",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-22",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "31 de diciembre de 2021",
+    "title": "2027 - Premios iFest (convocatoria anticipada)",
+    "title_ca": "2027 - Premis iFest (convocatòria anticipada)",
+    "who": [
+     "people"
+    ]
+   },
+   "950926": {
+    "budget": 90000,
+    "checked": "2026-12-22",
+    "end": "2027-02-09",
+    "id": "950926",
+    "level": "ESTADO",
+    "organ": "SECRETARÍA GENERAL DE AGENDA URBANA, VIVIENDA Y ARQUITECTURA",
+    "purpose": "Cultura",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE VIVIENDA Y AGENDA URBANA",
+    "start": "2026-12-28",
+    "term": "09/02/2027",
+    "title": "Resolución de 22 de diciembre de 2026 de la Secretaría de Estado de Vivienda y Agenda Urbana por la que se convocan los premios de la Casa de la Arquitectura correspondientes al año 2027.",
+    "title_ca": "",
+    "who": [
+     "business",
+     "entities",
+     "people"
+    ]
+   },
+   "950950": {
+    "budget": 30000,
+    "checked": "2026-12-22",
+    "end": "2026-12-23",
+    "id": "950950",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE DERECHOS CULTURALES",
+    "purpose": "Cultura",
+    "received": "2026-12-22",
+    "region": "MINISTERIO DE CULTURA",
+    "start": "2026-07-22",
+    "term": "",
+    "title": "Real Decreto 615/2026, de 22 de julio, por el que se regula la concesión directa de subvenciones destinadas a actuaciones de interés público, social y cultural relacionadas con diversos ámbitos de la cultura en el año 2026. Artículo 3. 54.",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
    }
   },
   "closed": [
@@ -5298,8 +5462,34 @@
    "950543",
    "950547",
    "950549",
-   "950552"
+   "950552",
+   "950586",
+   "950605",
+   "950606",
+   "950607",
+   "950612",
+   "950613",
+   "950619",
+   "950638",
+   "950639",
+   "950648",
+   "950719",
+   "950736",
+   "950738",
+   "950739",
+   "950749",
+   "950751",
+   "950755",
+   "950761",
+   "950767",
+   "950774",
+   "950816",
+   "950855",
+   "950878",
+   "950886",
+   "950920",
+   "950940"
   ]
  },
- "fetched": "2026-12-22T13:56:18+01:00"
+ "fetched": "2026-12-22T22:00:14+01:00"
 }
