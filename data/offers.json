@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "company": "Oficina de Treball del SOC",
+   "contract": "Contracte laboral indefinit",
+   "date": "2026-12-22",
+   "hours": "Jornada completa",
+   "salary": [
+    1221,
+    1221
+   ],
+   "title": "Ajudant/a conductor/a de camió",
+   "town": "SANT ESTEVE SESROVIRES",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635427"
+  },
+  {
    "company": "DIVERSPORT SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-17",
@@ -66,19 +79,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330457"
   },
   {
-   "company": "GROWING UP HR SL",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-01",
-   "hours": "Jornada completa",
-   "salary": [
-    1950,
-    2300
-   ],
-   "title": "Coordinador/a magatzem - san esteve sesrovires - 209",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329961"
-  },
-  {
    "company": "Empresa de Sant Esteve Sesrovires",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -103,18 +103,6 @@
    "title": "Gerocultor/a residència geriàtrica indefinit tardes",
    "town": "SANT ESTEVE SESROVIRES",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329899"
-  },
-  {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-26",
-   "hours": "Jornada intensiva",
-   "salary": [
-    1979
-   ],
-   "title": "Operari/a de la indústria metal·lúrgica i fabricació de productes metàl·lics",
-   "town": "SANT ESTEVE SESROVIRES",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633239"
   },
   {
    "company": "Empresa gestora de residuos",
@@ -557,30 +545,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327545"
   },
   {
-   "company": "SERNET SERVEIS",
-   "contract": "Contracte laboral temporal (1 mesos)",
-   "date": "2026-10-22",
-   "hours": "Jornada completa",
-   "salary": [
-    1424,
-    1424
-   ],
-   "title": "Operario/ria de limpieza - sant esteves de sosrovires - vacaciones",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327350"
-  },
-  {
-   "company": "UPC formació i Mobilitat",
+   "company": "JAN BCS, S.L",
    "contract": "Contracte laboral indefinit",
-   "date": "2026-10-22",
-   "hours": "Jornada completa",
+   "date": "2026-12-22",
+   "hours": "Jornada parcial tarda (1 hores - jornada setmanal)",
    "salary": [
-    2000,
-    2300
+    100,
+    100
    ],
-   "title": "Coordinador/a- tècnic/a de formació subvencionada",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327354"
+   "title": "Tallerista coral - sant andreu de la barca (h/d)",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331129"
   },
   {
    "company": "FACILITY EUROPE CC, S.L.",
@@ -817,19 +792,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327718"
   },
   {
-   "company": "TOYS CENTRE SL",
-   "contract": "Contracte laboral temporal (2 mesos)",
-   "date": "2026-10-22",
-   "hours": "Jornada parcial (20 hores - jornada setmanal)",
-   "salary": [
-    757,
-    757
-   ],
-   "title": "Ajudants/antes de botiga joguines ( campanya nadal) - abrera",
-   "town": "ABRERA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327341"
-  },
-  {
    "company": "RESIDÈNCIA PER LA TERCERA EDAT L'ONADA SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -894,5 +856,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-21T23:43:33+01:00"
+ "fetched": "2026-12-22T13:56:18+01:00"
 }

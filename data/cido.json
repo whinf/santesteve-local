@@ -1,39 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-21",
-   "group": "C1",
-   "kind": "Funcionari interí",
-   "km": 5.6,
-   "org": "Ajuntament d'Olesa de Montserrat",
-   "places": 0,
-   "pool": true,
-   "title": "Borsa de treball de places de Cap de Departament d'Innovació i Qualitat",
-   "url": "https://cido.diba.cat/oposicions/22586574"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 15.9,
-   "org": "Ajuntament de Sant Vicenç dels Horts",
-   "places": 3,
-   "pool": false,
-   "title": "3 places d'Auxiliar tècnic de sistemes informàtics. Pla local d'ocupació 2025",
-   "url": "https://cido.diba.cat/oposicions/22610205"
-  },
-  {
-   "end": "2026-12-21",
-   "group": "C2",
-   "kind": "Laboral temporal",
-   "km": 22.3,
-   "org": "Generalitat de Catalunya - Departament d'Esports",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Cambrer - Netejador a la Residència Joaquim Blume (Esplugues de Llobregat)",
-   "url": "https://cido.diba.cat/oposicions/22633512"
-  },
-  {
    "end": "2026-12-22",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -749,6 +716,39 @@
    "url": "https://cido.diba.cat/oposicions/22670952"
   },
   {
+   "end": "2027-01-04",
+   "group": "C2",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça d'Auxiliary support - Microbiology group",
+   "url": "https://cido.diba.cat/oposicions/22699775"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "C1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Clinical Research Assistant - Cardiovascular Diseases Research Group (BIO-HEART)",
+   "url": "https://cido.diba.cat/oposicions/22699796"
+  },
+  {
+   "end": "2027-01-04",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 25.7,
+   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Predoctoral Researcher - Cognition and Brain Plasticity Unit",
+   "url": "https://cido.diba.cat/oposicions/22699745"
+  },
+  {
    "end": "2027-01-05",
    "group": "C1",
    "kind": "Funcionari",
@@ -1024,6 +1024,17 @@
    "url": "https://cido.diba.cat/oposicions/22645378"
   },
   {
+   "end": "2027-01-31",
+   "group": "A1",
+   "kind": "Laboral temporal",
+   "km": 26.1,
+   "org": "Institut de Ciències Fotòniques (ICFO)",
+   "places": 1,
+   "pool": false,
+   "title": "1 plaça de Single Molecule Biophotonics: Post-doctoral Position in Membrane-Based Mechanobiology & Receptor Signaling",
+   "url": "https://cido.diba.cat/oposicions/22700059"
+  },
+  {
    "end": "2027-12-31",
    "group": "A2",
    "kind": "Laboral temporal",
@@ -1057,5 +1068,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-21T23:43:33+01:00"
+ "fetched": "2026-12-22T13:56:18+01:00"
 }
