@@ -1,28 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-22",
-   "group": "A2",
-   "kind": "Laboral temporal",
-   "km": 21.3,
-   "org": "Consorci Sanitari Integral (CSI)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Fisioterapeuta al Centre d'Atenció Primària (CAP) La Torrassa de l'Hospitalet de Llobregat",
-   "url": "https://cido.diba.cat/oposicions/21980978"
-  },
-  {
-   "end": "2026-12-22",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 26.1,
-   "org": "Institut de Ciències Fotòniques (ICFO)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Photon Harvesting in Plants and Biomolecules Group: Post-doctoral position in ultrafast multipulse spectroscopy",
-   "url": "https://cido.diba.cat/oposicions/22626776"
-  },
-  {
    "end": "2026-12-23",
    "group": "C1",
    "kind": "Laboral temporal",
@@ -1068,5 +1046,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-22T22:00:14+01:00"
+ "fetched": "2026-12-23T13:38:37+01:00"
 }

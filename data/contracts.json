@@ -1,6 +1,21 @@
 {
  "data": [
   {
+   "amount": 1469100.78,
+   "date": "2026-12-22",
+   "deadline": "2026-04-08T13:00",
+   "id": "203633/OP. ENE-12243",
+   "lots": 0,
+   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
+   "phase": "Formalització",
+   "title": "Execució de les obres d'Instal·lació fotovoltaica al Centre Penitenciari Brians 2 (Edificis interns) de Sant Esteve Sesrovires. Clau: ENE-12243",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/53bc3067-e47e-40d1-832c-1035d203c08a/300979124",
+   "winners": [
+    "FERROVIAL ENERGÍA, S.A.U."
+   ]
+  },
+  {
    "amount": 1033106.9,
    "date": "2026-12-10",
    "deadline": "2027-01-29T14:00",
@@ -12,21 +27,6 @@
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/58792223-565f-4551-9e9b-2a176f2d9729/300965540",
    "winners": []
-  },
-  {
-   "amount": 1469100.78,
-   "date": "2026-11-24",
-   "deadline": "2026-04-08T13:00",
-   "id": "203633/OP. ENE-12243",
-   "lots": 0,
-   "organ": "Infraestructures de la Generalitat de Catalunya, SAU",
-   "phase": "Adjudicació",
-   "title": "Execució de les obres d'Instal·lació fotovoltaica al Centre Penitenciari Brians 2 (Edificis interns) de Sant Esteve Sesrovires. Clau: ENE-12243",
-   "type": "Obres",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/53bc3067-e47e-40d1-832c-1035d203c08a/300948540",
-   "winners": [
-    "FERROVIAL ENERGÍA, S.A.U."
-   ]
   },
   {
    "amount": 41816.59,
@@ -706,5 +706,5 @@
    ]
   }
  ],
- "fetched": "2026-12-22T22:00:14+01:00"
+ "fetched": "2026-12-23T13:38:37+01:00"
 }

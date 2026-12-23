@@ -1698,24 +1698,6 @@
      "business"
     ]
    },
-   "942060": {
-    "budget": 7222222.22,
-    "checked": "2026-12-22",
-    "end": "",
-    "id": "942060",
-    "level": "AUTONOMICA",
-    "organ": "AGÈNCIA CATALANA DE COOPERACIÓ AL DESENVOLUPAMENT",
-    "purpose": "Cooperación internacional para el desarrollo y cultural",
-    "received": "2026-11-13",
-    "region": "CATALUÑA",
-    "start": "2026-11-21",
-    "term": "22 Dies Hàbils",
-    "title": "Convocatoria de subvenciones para actuaciones de innovación digital, tecnológica y social (Innova Global), (2027-28).",
-    "title_ca": "Convocatòria de subvencions per actuacions de innovació digital, tecnològica i social (Innova Global), (2027-28).",
-    "who": [
-     "entities"
-    ]
-   },
    "942269": {
     "budget": 19780000,
     "checked": "2026-12-22",
@@ -1770,24 +1752,6 @@
      "business"
     ]
    },
-   "942560": {
-    "budget": 250000000,
-    "checked": "2026-12-22",
-    "end": "",
-    "id": "942560",
-    "level": "ESTADO",
-    "organ": "SERVICIO PÚBLICO DE EMPLEO ESTATAL",
-    "purpose": "Fomento del Empleo",
-    "received": "2026-11-17",
-    "region": "MINISTERIO DE TRABAJO Y ECONOMÍA SOCIAL",
-    "start": "",
-    "term": "20 días hábiles",
-    "title": "Convocatoria programas de ambito estatal 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "943899": {
     "budget": 1000000,
     "checked": "2026-12-22",
@@ -1827,7 +1791,7 @@
    },
    "944551": {
     "budget": 40000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-02-04",
     "id": "944551",
     "level": "ESTADO",
@@ -1845,7 +1809,7 @@
    },
    "944562": {
     "budget": 39000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-04",
     "id": "944562",
     "level": "ESTADO",
@@ -1861,27 +1825,9 @@
      "business"
     ]
    },
-   "944611": {
-    "budget": 8256,
-    "checked": "2026-12-16",
-    "end": "2026-12-22",
-    "id": "944611",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-11-25",
-    "term": "",
-    "title": "Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación INDX KIDSWEAR Birmingham del 14 al 15 de febrero de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944613": {
     "budget": 18000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-15",
     "id": "944613",
     "level": "ESTADO",
@@ -1899,7 +1845,7 @@
    },
    "944624": {
     "budget": 45000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-15",
     "id": "944624",
     "level": "ESTADO",
@@ -1917,7 +1863,7 @@
    },
    "944626": {
     "budget": 70000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-08",
     "id": "944626",
     "level": "ESTADO",
@@ -1935,7 +1881,7 @@
    },
    "944631": {
     "budget": 30000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-04-23",
     "id": "944631",
     "level": "ESTADO",
@@ -1953,7 +1899,7 @@
    },
    "944636": {
     "budget": 21540,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-25",
     "id": "944636",
     "level": "ESTADO",
@@ -1971,7 +1917,7 @@
    },
    "944644": {
     "budget": 39400,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-29",
     "id": "944644",
     "level": "ESTADO",
@@ -1989,7 +1935,7 @@
    },
    "944669": {
     "budget": 20000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-31",
     "id": "944669",
     "level": "ESTADO",
@@ -2007,7 +1953,7 @@
    },
    "944671": {
     "budget": 30000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-03-18",
     "id": "944671",
     "level": "ESTADO",
@@ -2025,7 +1971,7 @@
    },
    "944673": {
     "budget": 20872,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2026-12-31",
     "id": "944673",
     "level": "ESTADO",
@@ -2035,7 +1981,7 @@
     "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
     "start": "2026-11-25",
     "term": "",
-    "title": "Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación GROWTECH WEST AFRICA Lagos del 26 al 28 de enero de 2027.",
+    "title": "Adenda + Resolución de 24 de noviembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria_Asociación GROWTECH WEST AFRICA Lagos del 26 al 28 de enero de 2027.",
     "title_ca": "",
     "who": [
      "business"
@@ -2043,7 +1989,7 @@
    },
    "944683": {
     "budget": 30000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-15",
     "id": "944683",
     "level": "ESTADO",
@@ -2059,27 +2005,9 @@
      "business"
     ]
    },
-   "944743": {
-    "budget": 300000,
-    "checked": "2026-12-16",
-    "end": "2026-12-22",
-    "id": "944743",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DE PATRIMONIO CULTURAL Y BELLAS ARTES",
-    "purpose": "Cultura",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE CULTURA",
-    "start": "2026-11-30",
-    "term": "",
-    "title": "Resolución de la Secretaría de Estado de Cultura por la que se convocan las ayudas, en régimen de concurrencia competitiva, para la promoción del arte contemporáneo español, correspondientes al año 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944819": {
     "budget": 665000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "944819",
     "level": "ESTADO",
@@ -2097,7 +2025,7 @@
    },
    "944854": {
     "budget": 3000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-29",
     "id": "944854",
     "level": "ESTADO",
@@ -2318,7 +2246,7 @@
    },
    "945741": {
     "budget": 49740,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "945741",
     "level": "ESTADO",
@@ -2336,7 +2264,7 @@
    },
    "945863": {
     "budget": 2600000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "945863",
     "level": "AUTONOMICA",
@@ -2354,7 +2282,7 @@
    },
    "945966": {
     "budget": 700000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-12-09",
     "id": "945966",
     "level": "AUTONOMICA",
@@ -2518,7 +2446,7 @@
    },
    "947333": {
     "budget": 26636.4,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-01-25",
     "id": "947333",
     "level": "AUTONOMICA",
@@ -2554,7 +2482,7 @@
    },
    "947503": {
     "budget": 8300000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-02-01",
     "id": "947503",
     "level": "AUTONOMICA",
@@ -2572,7 +2500,7 @@
    },
    "947520": {
     "budget": 9077623.89,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "947520",
     "level": "AUTONOMICA",
@@ -2739,7 +2667,7 @@
    },
    "948813": {
     "budget": 24000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-04-15",
     "id": "948813",
     "level": "AUTONOMICA",
@@ -2757,7 +2685,7 @@
    },
    "948819": {
     "budget": 132000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "948819",
     "level": "AUTONOMICA",
@@ -2765,7 +2693,7 @@
     "purpose": "Fomento del Empleo",
     "received": "2026-12-15",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-19",
     "term": "20 Dies Hàbils",
     "title": "Ayudas económicas para promover la preparación y participación en los procesos selectivos para el acceso al cuerpo superior de inspectores de trabajo y subinspectores laborales y Seguridad Social",
     "title_ca": "Ajuts econòmics per promoure la preparació i participació en els processos selectius per a l'accés al cos superior d'inspectors de treball i subinspectors laborals i Seguretat Social",
@@ -2775,7 +2703,7 @@
    },
    "948939": {
     "budget": 198000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "",
     "id": "948939",
     "level": "ESTADO",
@@ -2793,7 +2721,7 @@
    },
    "949030": {
     "budget": 14625000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-02-19",
     "id": "949030",
     "level": "AUTONOMICA",
@@ -2812,7 +2740,7 @@
    },
    "949031": {
     "budget": 8000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2026-12-30",
     "id": "949031",
     "level": "AUTONOMICA",
@@ -2820,7 +2748,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-16",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-19",
     "term": "",
     "title": "Ayudas de la medida de promoción de productos vinícolas en los mercados de terceros países",
     "title_ca": "Ajuts de la mesura de promoció de productes vinícoles en els mercats de països tercers",
@@ -2830,7 +2758,7 @@
    },
    "949134": {
     "budget": 21000000,
-    "checked": "2026-12-16",
+    "checked": "2026-12-23",
     "end": "2027-08-02",
     "id": "949134",
     "level": "AUTONOMICA",
@@ -2838,7 +2766,7 @@
     "purpose": "Fomento del Empleo",
     "received": "2026-12-16",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-22",
     "term": "",
     "title": "Resolución EMT/ /, de de , por la que se aprueba la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa de la Línea 2. Entidades contratantes del Programa Integral Plus para la inserción de personas",
     "title_ca": "Resolució EMT/ /,de de, per la qual saprova la convocatòria anticipada de subvencions per a lany 2027 en relació amb les actuacions del programa de la Línia 2. Entitats contractants del Programa Integral Plus per a la inserció de persones",
@@ -3628,31 +3556,6 @@
    }
   },
   "closed": [
-   "876987",
-   "876991",
-   "876993",
-   "876997",
-   "877033",
-   "877038",
-   "877068",
-   "877081",
-   "877088",
-   "877097",
-   "877101",
-   "877106",
-   "877113",
-   "877157",
-   "877160",
-   "877164",
-   "877171",
-   "877173",
-   "877179",
-   "877186",
-   "877189",
-   "877191",
-   "877192",
-   "877239",
-   "877310",
    "877378",
    "877383",
    "877402",
@@ -5187,6 +5090,7 @@
    "942053",
    "942057",
    "942058",
+   "942060",
    "942178",
    "942184",
    "942188",
@@ -5208,6 +5112,7 @@
    "942478",
    "942551",
    "942557",
+   "942560",
    "942599",
    "942607",
    "942608",
@@ -5278,6 +5183,7 @@
    "944506",
    "944571",
    "944578",
+   "944611",
    "944616",
    "944632",
    "944640",
@@ -5286,6 +5192,7 @@
    "944703",
    "944709",
    "944714",
+   "944743",
    "944809",
    "944814",
    "944853",
@@ -5491,5 +5398,5 @@
    "950940"
   ]
  },
- "fetched": "2026-12-22T22:00:14+01:00"
+ "fetched": "2026-12-23T13:38:37+01:00"
 }
