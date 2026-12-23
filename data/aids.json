@@ -3553,6 +3553,98 @@
     "who": [
      "people"
     ]
+   },
+   "951170": {
+    "budget": 1200000,
+    "checked": "2026-12-23",
+    "end": "2027-04-30",
+    "id": "951170",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-23",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "",
+    "title": "Ajuts a la marineria modalitat encerclament per compensar la paralització temporal d'activitats pesqueres 2026-2027 (FEMPA)",
+    "title_ca": "",
+    "who": [
+     "business"
+    ]
+   },
+   "951187": {
+    "budget": 6700000,
+    "checked": "2026-12-23",
+    "end": "",
+    "id": "951187",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'AGRICULTURA, RAMADERIA, PESCA I ALIMENTACIÓ",
+    "purpose": "Agricultura, Pesca y Alimentación",
+    "received": "2026-12-23",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "02 Mesos",
+    "title": "Ayudas medidas generales FEMPA 2027-2028",
+    "title_ca": "Ajuts mesures generals FEMPA 2027-2028",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "951216": {
+    "budget": 1800000,
+    "checked": "2026-12-23",
+    "end": "2027-02-05",
+    "id": "951216",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-23",
+    "region": "CATALUÑA",
+    "start": "2027-01-11",
+    "term": "10 días naturales des del día siguiente de la publicación en el DOGC",
+    "title": "Resolución EMT/ /2026, de de , por la que se abre la convocatoria anticipada para el año 2027 para la concesión de subvenciones para el fomento de la contratación con formación en el marco de las campañas agrarias en Lleida (SOC - CAMPAÑA AGRARIA",
+    "title_ca": "Resolució EMT/ /2026, de de , per la qual s'obre la convocatòria anticipada per a l'any 2027 per a la concessió de subvencions per al foment de la contractació amb formació en el marc de les campanyes agràries a Lleida (SOC - CAMPANYA AGRÀRIA",
+    "who": [
+     "entities"
+    ]
+   },
+   "951272": {
+    "budget": 12000000,
+    "checked": "2026-12-23",
+    "end": "2027-10-29",
+    "id": "951272",
+    "level": "AUTONOMICA",
+    "organ": "SERVICIO PÚBLICO DE EMPLEO DE CATALUÑA",
+    "purpose": "Fomento del Empleo",
+    "received": "2026-12-23",
+    "region": "CATALUÑA",
+    "start": "2027-01-18",
+    "term": "15 días naturales des del día siguiente de la publicación en el DOGC",
+    "title": "Resolución EMT/ /2026, de de , por la que se abre la convocatoria anticipada de subvenciones para el año 2027 en relación con las actuaciones del programa Forma y Contrata (SOC-FyC)",
+    "title_ca": "Resolució EMT/ /2026, de de , per la qual s'obre la convocatòria anticipada de subvencions per a l'any 2027 en relació amb les actuacions del programa Forma i Contracta (SOC-FiC)",
+    "who": [
+     "business",
+     "entities"
+    ]
+   },
+   "951470": {
+    "budget": 2110000,
+    "checked": "2026-12-23",
+    "end": "2027-01-20",
+    "id": "951470",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT D'EMPRESA I TREBALL  ",
+    "purpose": "Comercio, Turismo y Pymes",
+    "received": "2026-12-23",
+    "region": "CATALUÑA",
+    "start": "2027-01-11",
+    "term": "10 días hábiles desde el día siguiente al de la publicación de la Resolución en el DOGC",
+    "title": "Subvenciones para la financiación del Programa para promover el emprendimiento territorial especializado (Programa primero de preaceleración).",
+    "title_ca": "Subvencions per al finanament del Programa per promoure l'emprenedoria territorial especialitzada (Programa primer de preacceleració).",
+    "who": [
+     "entities"
+    ]
    }
   },
   "closed": [
@@ -5395,8 +5487,30 @@
    "950878",
    "950886",
    "950920",
-   "950940"
+   "950940",
+   "951164",
+   "951178",
+   "951189",
+   "951201",
+   "951218",
+   "951227",
+   "951268",
+   "951275",
+   "951277",
+   "951410",
+   "951411",
+   "951413",
+   "951417",
+   "951431",
+   "951434",
+   "951435",
+   "951437",
+   "951614",
+   "951650",
+   "951655",
+   "951657",
+   "951659"
   ]
  },
- "fetched": "2026-12-23T13:38:37+01:00"
+ "fetched": "2026-12-23T21:52:33+01:00"
 }
