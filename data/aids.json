@@ -1626,24 +1626,6 @@
      "business"
     ]
    },
-   "941239": {
-    "budget": 150000000,
-    "checked": "2026-12-22",
-    "end": "2026-12-23",
-    "id": "941239",
-    "level": "ESTADO",
-    "organ": "CENTRO PARA EL DESARROLLO TECNOLÓGICO Y LA INNOVACIÓN E.P.E",
-    "purpose": "Investigación, desarrollo e innovación",
-    "received": "2026-11-10",
-    "region": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-    "start": "2026-11-17",
-    "term": "",
-    "title": "Resolución de 6 de noviembre de 2026 de la Presidencia del CDTI E.P.E. por la que se aprueba la convocatoria para el año 2026 del procedimiento de concesión de ayudas destinadas a proyectos INNTERCONECTA-STEP, cofinanciada por FEDER",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "941791": {
     "budget": 30000,
     "checked": "2026-12-22",
@@ -1698,24 +1680,6 @@
      "business"
     ]
    },
-   "942269": {
-    "budget": 19780000,
-    "checked": "2026-12-22",
-    "end": "",
-    "id": "942269",
-    "level": "ESTADO",
-    "organ": "SECRETARÍA GENERAL DE UNIVERSIDADES",
-    "purpose": "Educación",
-    "received": "2026-11-16",
-    "region": "MINISTERIO DE CIENCIA, INNOVACIÓN Y UNIVERSIDADES",
-    "start": "",
-    "term": "Un mes desde la publicación del extracto de la convocatoria en el BOE.",
-    "title": "Orden de 13 de noviembre de 2026 del Ministerio de Ciencia, Innovación y Universidades por la que se convocan por tramitación anticipada las ayudas del programa de movilidad de estudiantes universitarios «Luisa de Medrano».",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
    "942437": {
     "budget": 4375000,
     "checked": "2026-12-22",
@@ -1748,24 +1712,6 @@
     "term": "",
     "title": "Ayudas para las inversiones para las instalaciones de transformación y comercialización vitivinícolas 2023-2027",
     "title_ca": "Ajuts per a les inversions per a les installacions de transformació i i comercialització vitivinícoles 2023-2027",
-    "who": [
-     "business"
-    ]
-   },
-   "943899": {
-    "budget": 1000000,
-    "checked": "2026-12-22",
-    "end": "",
-    "id": "943899",
-    "level": "ESTADO",
-    "organ": "SECRETARÍA DE ESTADO DE DIGITALIZACIÓN E INTELIGENCIA ARTIFICIAL",
-    "purpose": "Otras Prestaciones económicas",
-    "received": "2026-11-23",
-    "region": "MINISTERIO PARA LA TRANSFORMACIÓN DIGITAL Y DE LA FUNCIÓN PÚBLICA",
-    "start": "",
-    "term": "N/A",
-    "title": "Concesión directa de una subvención a la sociedad de garantía recíproca Audiovisual Fianzas SGR (CREA SGR) para facilitar el acceso a la financiación por parte de las PYMEs del sector audiovisual.",
-    "title_ca": "",
     "who": [
      "business"
     ]
@@ -2045,7 +1991,7 @@
    },
    "944949": {
     "budget": 1000000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "",
     "id": "944949",
     "level": "AUTONOMICA",
@@ -2063,7 +2009,7 @@
    },
    "945017": {
     "budget": 1800000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-07-20",
     "id": "945017",
     "level": "AUTONOMICA",
@@ -2081,7 +2027,7 @@
    },
    "945034": {
     "budget": 12000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2026-12-29",
     "id": "945034",
     "level": "AUTONOMICA",
@@ -2244,24 +2190,6 @@
      "people"
     ]
    },
-   "945741": {
-    "budget": 49740,
-    "checked": "2026-12-23",
-    "end": "",
-    "id": "945741",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DE EVALUACIÓN Y COOPERACIÓN TERRITORIAL",
-    "purpose": "Educación",
-    "received": "2026-12-01",
-    "region": "MINISTERIO DE EDUCACIÓN, FORMACIÓN PROFESIONAL Y DEPORTES",
-    "start": "",
-    "term": "15 días naturales a partir del primer día hábil siguiente a la publicación en el BOE",
-    "title": "Resolución de la Secretaría de Estado de Educación de 13 de noviembre de 2026, por la que se convocan los Premios Nacionales eTwinning 2027 dirigidos a profesorado de enseñanzas oficiales no universitarias",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
    "945863": {
     "budget": 2600000,
     "checked": "2026-12-23",
@@ -2301,7 +2229,7 @@
    },
    "946362": {
     "budget": 500000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-01-20",
     "id": "946362",
     "level": "AUTONOMICA",
@@ -2319,7 +2247,7 @@
    },
    "946400": {
     "budget": 98000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-01-25",
     "id": "946400",
     "level": "AUTONOMICA",
@@ -2337,7 +2265,7 @@
    },
    "946404": {
     "budget": 3000000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-03-01",
     "id": "946404",
     "level": "AUTONOMICA",
@@ -2355,7 +2283,7 @@
    },
    "946472": {
     "budget": 1948487.2,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-01-20",
     "id": "946472",
     "level": "AUTONOMICA",
@@ -2777,7 +2705,7 @@
    },
    "949435": {
     "budget": 3000000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-07-30",
     "id": "949435",
     "level": "AUTONOMICA",
@@ -2795,7 +2723,7 @@
    },
    "949439": {
     "budget": 180000,
-    "checked": "2026-12-17",
+    "checked": "2026-12-24",
     "end": "2027-08-31",
     "id": "949439",
     "level": "AUTONOMICA",
@@ -3536,24 +3464,6 @@
      "people"
     ]
    },
-   "950950": {
-    "budget": 30000,
-    "checked": "2026-12-22",
-    "end": "2026-12-23",
-    "id": "950950",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DE DERECHOS CULTURALES",
-    "purpose": "Cultura",
-    "received": "2026-12-22",
-    "region": "MINISTERIO DE CULTURA",
-    "start": "2026-07-22",
-    "term": "",
-    "title": "Real Decreto 615/2026, de 22 de julio, por el que se regula la concesión directa de subvenciones destinadas a actuaciones de interés público, social y cultural relacionadas con diversos ámbitos de la cultura en el año 2026. Artículo 3. 54.",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
    "951170": {
     "budget": 1200000,
     "checked": "2026-12-23",
@@ -3648,27 +3558,6 @@
    }
   },
   "closed": [
-   "877378",
-   "877383",
-   "877402",
-   "877407",
-   "877409",
-   "877422",
-   "877425",
-   "877427",
-   "877434",
-   "877435",
-   "877440",
-   "877442",
-   "877462",
-   "877496",
-   "877498",
-   "877501",
-   "877504",
-   "877518",
-   "877523",
-   "877564",
-   "877597",
    "877748",
    "877767",
    "877803",
@@ -5162,6 +5051,7 @@
    "940881",
    "940893",
    "940897",
+   "941239",
    "941319",
    "941322",
    "941326",
@@ -5196,6 +5086,7 @@
    "942229",
    "942232",
    "942234",
+   "942269",
    "942279",
    "942283",
    "942285",
@@ -5251,6 +5142,7 @@
    "943865",
    "943895",
    "943896",
+   "943899",
    "943942",
    "943946",
    "944005",
@@ -5327,6 +5219,7 @@
    "945700",
    "945711",
    "945713",
+   "945741",
    "945748",
    "945754",
    "945755",
@@ -5488,6 +5381,7 @@
    "950886",
    "950920",
    "950940",
+   "950950",
    "951164",
    "951178",
    "951189",
@@ -5512,5 +5406,5 @@
    "951659"
   ]
  },
- "fetched": "2026-12-23T21:52:33+01:00"
+ "fetched": "2026-12-24T13:45:38+01:00"
 }
