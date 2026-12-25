@@ -2,61 +2,61 @@
  "data": {
   "days": [
    {
-    "date": "2026-12-24",
-    "rain_mm": 0.0,
-    "symbol": "partlycloudy_night",
-    "tmax": 6,
-    "tmin": 6,
-    "wind_kmh": 13
-   },
-   {
     "date": "2026-12-25",
     "rain_mm": 0.0,
     "symbol": "fair_day",
     "tmax": 16,
-    "tmin": 6,
-    "wind_kmh": 17
+    "tmin": 8,
+    "wind_kmh": 16
    },
    {
     "date": "2026-12-26",
     "rain_mm": 0.0,
     "symbol": "clearsky_day",
     "tmax": 16,
-    "tmin": 3,
+    "tmin": 4,
     "wind_kmh": 14
    },
    {
     "date": "2026-12-27",
-    "rain_mm": 10.3,
-    "symbol": "lightrainshowers_day",
-    "tmax": 11,
+    "rain_mm": 0.0,
+    "symbol": "partlycloudy_day",
+    "tmax": 12,
     "tmin": 3,
-    "wind_kmh": 15
+    "wind_kmh": 12
    },
    {
     "date": "2026-12-28",
-    "rain_mm": 0.1,
+    "rain_mm": 0.0,
     "symbol": "fair_day",
     "tmax": 12,
-    "tmin": 3,
-    "wind_kmh": 7
+    "tmin": 1,
+    "wind_kmh": 8
    },
    {
     "date": "2026-12-29",
     "rain_mm": 0.0,
-    "symbol": "clearsky_day",
+    "symbol": "fair_day",
+    "tmax": 12,
+    "tmin": 3,
+    "wind_kmh": 8
+   },
+   {
+    "date": "2026-12-30",
+    "rain_mm": 0.0,
+    "symbol": "cloudy",
     "tmax": 11,
-    "tmin": 0,
-    "wind_kmh": 7
+    "tmin": 4,
+    "wind_kmh": 13
    }
   ],
   "now": {
-   "symbol": "partlycloudy_night",
-   "temp": 5.7,
-   "time": "2026-12-24T21:00:00+01:00",
-   "wind_kmh": 12
+   "symbol": "fair_day",
+   "temp": 14.2,
+   "time": "2026-12-25T13:00:00+01:00",
+   "wind_kmh": 16
   },
-  "updated": "2026-12-24T19:19:25Z"
+  "updated": "2026-12-25T11:17:02Z"
  },
- "fetched": "2026-12-24T21:49:28+01:00"
+ "fetched": "2026-12-25T13:33:46+01:00"
 }

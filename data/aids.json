@@ -2045,7 +2045,7 @@
    },
    "945161": {
     "budget": 140000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-20",
     "id": "945161",
     "level": "LOCAL",
@@ -2063,7 +2063,7 @@
    },
    "945164": {
     "budget": 4000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "945164",
     "level": "ESTADO",
@@ -2081,7 +2081,7 @@
    },
    "945201": {
     "budget": 1000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-18",
     "id": "945201",
     "level": "LOCAL",
@@ -2099,16 +2099,16 @@
    },
    "945229": {
     "budget": 300000,
-    "checked": "2026-12-18",
-    "end": "",
+    "checked": "2026-12-25",
+    "end": "2027-01-07",
     "id": "945229",
     "level": "AUTONOMICA",
     "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
     "purpose": "Servicios Sociales y Promoción Social",
     "received": "2026-11-27",
     "region": "CATALUÑA",
-    "start": "",
-    "term": "15 Dies Hàbils",
+    "start": "2026-12-03",
+    "term": "",
     "title": "Proyectos de inversión en locales destinados al desarrollo de actividades de educación en el ocio por parte de entidades sin afán de lucro. Línea de actuación subvencionable en esta convocatoria: a) Inversiones destinadas a mejorar la seguridad",
     "title_ca": "Projectes d'inversió en locals destinats al desenvolupament d'activitats d'educació en el lleure per part d'entitats sense afany de lucre. Línia d'actuació subvencionable en aquesta convocatòria: a) Inversions destinades a millorar la seguretat",
     "who": [
@@ -2117,7 +2117,7 @@
    },
    "945238": {
     "budget": 200000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-29",
     "id": "945238",
     "level": "LOCAL",
@@ -2135,7 +2135,7 @@
    },
    "945340": {
     "budget": 2194800,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "945340",
     "level": "ESTADO",
@@ -2154,7 +2154,7 @@
    },
    "945376": {
     "budget": 2300000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-18",
     "id": "945376",
     "level": "AUTONOMICA",
@@ -2302,7 +2302,7 @@
    },
    "946721": {
     "budget": 425000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-28",
     "id": "946721",
     "level": "AUTONOMICA",
@@ -2320,7 +2320,7 @@
    },
    "946956": {
     "budget": 344358,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "946956",
     "level": "ESTADO",
@@ -2338,7 +2338,7 @@
    },
    "947012": {
     "budget": 77446.69,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947012",
     "level": "AUTONOMICA",
@@ -2356,7 +2356,7 @@
    },
    "947054": {
     "budget": 20000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-18",
     "id": "947054",
     "level": "LOCAL",
@@ -2392,7 +2392,7 @@
    },
    "947369": {
     "budget": 42000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947369",
     "level": "ESTADO",
@@ -2447,7 +2447,7 @@
    },
    "947638": {
     "budget": 125000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "947638",
     "level": "AUTONOMICA",
@@ -2465,7 +2465,7 @@
    },
    "947662": {
     "budget": 10137814.8,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-24",
     "id": "947662",
     "level": "AUTONOMICA",
@@ -2485,7 +2485,7 @@
    },
    "948002": {
     "budget": 3000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "948002",
     "level": "ESTADO",
@@ -2741,7 +2741,7 @@
    },
    "949639": {
     "budget": 125000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "949639",
     "level": "AUTONOMICA",
@@ -2759,7 +2759,7 @@
    },
    "949642": {
     "budget": 600000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-18",
     "id": "949642",
     "level": "LOCAL",
@@ -2777,7 +2777,7 @@
    },
    "949651": {
     "budget": 700000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-12",
     "id": "949651",
     "level": "LOCAL",
@@ -2795,7 +2795,7 @@
    },
    "949703": {
     "budget": 475000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-15",
     "id": "949703",
     "level": "LOCAL",
@@ -2813,7 +2813,7 @@
    },
    "949742": {
     "budget": 150000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-15",
     "id": "949742",
     "level": "LOCAL",
@@ -2831,7 +2831,7 @@
    },
    "949743": {
     "budget": 80000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-10-30",
     "id": "949743",
     "level": "AUTONOMICA",
@@ -2839,7 +2839,7 @@
     "purpose": "Agricultura, Pesca y Alimentación",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-23",
     "term": "",
     "title": "Ayudas a los seguros de invernaderos correspondientes a la campaña 2026-2027",
     "title_ca": "Ajuts a les assegurances d'hivernacles corresponents a la campanya 2026-2027.",
@@ -2849,7 +2849,7 @@
    },
    "949745": {
     "budget": 30000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2026-12-26",
     "id": "949745",
     "level": "ESTADO",
@@ -2867,7 +2867,7 @@
    },
    "949755": {
     "budget": 11500,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-14",
     "id": "949755",
     "level": "ESTADO",
@@ -2885,7 +2885,7 @@
    },
    "949795": {
     "budget": 36650,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-04-05",
     "id": "949795",
     "level": "ESTADO",
@@ -2903,7 +2903,7 @@
    },
    "949807": {
     "budget": 28800,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-18",
     "id": "949807",
     "level": "ESTADO",
@@ -2921,7 +2921,7 @@
    },
    "949819": {
     "budget": 20000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-08-01",
     "id": "949819",
     "level": "ESTADO",
@@ -2939,7 +2939,7 @@
    },
    "949841": {
     "budget": 16000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-09-01",
     "id": "949841",
     "level": "ESTADO",
@@ -2957,7 +2957,7 @@
    },
    "949852": {
     "budget": 800000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-04",
     "id": "949852",
     "level": "AUTONOMICA",
@@ -2975,7 +2975,7 @@
    },
    "949864": {
     "budget": 100000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-29",
     "id": "949864",
     "level": "AUTONOMICA",
@@ -2983,7 +2983,7 @@
     "purpose": "Educación",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-24",
     "term": "",
     "title": "Convocatoria derivada de las ayudas Joan Fuster para la movilidad del estudiantado de máster y doctorado entre las universidades que integran la Red Vives de Universidades",
     "title_ca": "Convocatòria derivada convocatòria dels ajuts Joan Fuster per a la mobilitat de l'estudiantat de màster i doctorat entre les universitats que integren la Xarxa Vives d'Universitats",
@@ -2993,7 +2993,7 @@
    },
    "949868": {
     "budget": 44000000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-28",
     "id": "949868",
     "level": "AUTONOMICA",
@@ -3011,7 +3011,7 @@
    },
    "949875": {
     "budget": 20000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-31",
     "id": "949875",
     "level": "ESTADO",
@@ -3029,7 +3029,7 @@
    },
    "949886": {
     "budget": 50000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-19",
     "id": "949886",
     "level": "ESTADO",
@@ -3047,7 +3047,7 @@
    },
    "949892": {
     "budget": 106000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-10",
     "id": "949892",
     "level": "ESTADO",
@@ -3065,7 +3065,7 @@
    },
    "949901": {
     "budget": 39000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-01-21",
     "id": "949901",
     "level": "ESTADO",
@@ -3083,7 +3083,7 @@
    },
    "949907": {
     "budget": 12000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-11",
     "id": "949907",
     "level": "ESTADO",
@@ -3101,7 +3101,7 @@
    },
    "949921": {
     "budget": 5200,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-26",
     "id": "949921",
     "level": "ESTADO",
@@ -3119,7 +3119,7 @@
    },
    "949940": {
     "budget": 6200,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-03-26",
     "id": "949940",
     "level": "ESTADO",
@@ -3137,7 +3137,7 @@
    },
    "949964": {
     "budget": 38000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-17",
     "id": "949964",
     "level": "ESTADO",
@@ -3155,7 +3155,7 @@
    },
    "949973": {
     "budget": 21000,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "2027-02-26",
     "id": "949973",
     "level": "ESTADO",
@@ -3173,7 +3173,7 @@
    },
    "950015": {
     "budget": 2557440,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "950015",
     "level": "AUTONOMICA",
@@ -3181,7 +3181,7 @@
     "purpose": "Justicia",
     "received": "2026-12-18",
     "region": "CATALUÑA",
-    "start": "",
+    "start": "2026-12-23",
     "term": "20 Dies Hàbils",
     "title": "Preparar el acceso, por el turno libre, a las carreras judicial y fiscal",
     "title_ca": "Preparar l'accés, pel torn lliure, a les carreres judicial i fiscal",
@@ -3191,7 +3191,7 @@
    },
    "950066": {
     "budget": 284160,
-    "checked": "2026-12-18",
+    "checked": "2026-12-25",
     "end": "",
     "id": "950066",
     "level": "AUTONOMICA",
@@ -5406,5 +5406,5 @@
    "951659"
   ]
  },
- "fetched": "2026-12-24T21:49:28+01:00"
+ "fetched": "2026-12-25T13:33:46+01:00"
 }
