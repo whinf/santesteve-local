@@ -1951,24 +1951,6 @@
      "business"
     ]
    },
-   "944819": {
-    "budget": 665000000,
-    "checked": "2026-12-23",
-    "end": "",
-    "id": "944819",
-    "level": "ESTADO",
-    "organ": "FONDO ESPAÑOL DE GARANTÍA AGRARIA",
-    "purpose": "Agricultura, Pesca y Alimentación",
-    "received": "2026-11-25",
-    "region": "MINISTERIO DE AGRICULTURA, PESCA Y ALIMENTACIÓN",
-    "start": "",
-    "term": "NO APLICA",
-    "title": "Ayuda extraordinaria por el incremento de los costes de los agricultores por el uso de productos fertilizantes.",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "944854": {
     "budget": 3000000,
     "checked": "2026-12-23",
@@ -2130,25 +2112,6 @@
     "title": "Subvenciones Cocrea Bibliolab para financiar proyectos de creación comunitaria que se desarrollen en una o más bibliotecas o bibliobuses del Sistema de Lectura Pública de Cataluña en la província de Barcelona, 2027-2028",
     "title_ca": "Subvencions Cocrea Bibliolab per finançar projectes de creació comunitària que es desenvolupin en una o més biblioteques o bibliobusos del Sistema de Lectura Pública de Catalunya a la Província de Barcelona, 2027-2028",
     "who": [
-     "entities"
-    ]
-   },
-   "945340": {
-    "budget": 2194800,
-    "checked": "2026-12-25",
-    "end": "",
-    "id": "945340",
-    "level": "ESTADO",
-    "organ": "DIRECCIÓN GENERAL DEL LIBRO, DEL CÓMIC Y DE LA LECTURA",
-    "purpose": "Cultura",
-    "received": "2026-11-27",
-    "region": "MINISTERIO DE CULTURA",
-    "start": "",
-    "term": "Quince días hábiles contados a partir del día siguiente al de la publicación en el BOE",
-    "title": "Resolución de 27 de noviembre de 2026 de la Secretaría de Estado de Cultura por la que se convocan subvenciones, en régimen de concurrencia competitiva, para la promoción de la lectura y las letras españolas, correspondientes al año 2027",
-    "title_ca": "",
-    "who": [
-     "business",
      "entities"
     ]
    },
@@ -5179,10 +5142,12 @@
    "944743",
    "944809",
    "944814",
+   "944819",
    "944853",
    "945036",
    "945086",
    "945255",
+   "945340",
    "945390",
    "945392",
    "945397",
@@ -5406,5 +5371,5 @@
    "951659"
   ]
  },
- "fetched": "2026-12-25T21:49:52+01:00"
+ "fetched": "2026-12-26T12:54:33+01:00"
 }

@@ -211,16 +211,6 @@
    "sub": "Formació de persones adultes (ADULTS)"
   },
   {
-   "address": "Carrer Major, 12",
-   "cat": "Emergències. Seguretat",
-   "cp": "08635",
-   "lat": "41.493547152",
-   "lon": "1.874473665",
-   "name": "Policia Local de Sant Esteve Sesrovires",
-   "phone": "93 771 40 11",
-   "sub": "Policies Locals"
-  },
-  {
    "address": "C. dels Esports, s/n, Sant Esteve Sesrovires",
    "cat": "Esports. Lleure",
    "cp": "08635",
@@ -291,46 +281,6 @@
    "sub": "Instal·lacions esportives"
   },
   {
-   "address": "Carretera de Martorell a Capellades,, km 23 (Brians 1)",
-   "cat": "Justícia",
-   "cp": "08635",
-   "lat": "41.4689105203",
-   "lon": "1.882428624",
-   "name": "Centre Penitenciari Brians 1",
-   "phone": "93 775 80 00",
-   "sub": "Centres penitenciaris"
-  },
-  {
-   "address": "Carretera de Martorell a Capellades,, Km 23 (Brians 2)",
-   "cat": "Justícia",
-   "cp": "08635",
-   "lat": "41.472538",
-   "lon": "1.880146",
-   "name": "Centre Penitenciari Brians 2",
-   "phone": "93 693 50 00",
-   "sub": "Centres penitenciaris"
-  },
-  {
-   "address": "Pau Costas",
-   "cat": "Justícia",
-   "cp": "08635",
-   "lat": "41.4925768",
-   "lon": "1.8739579",
-   "name": "Oficina de Justícia de Sant Esteve Sesrovires",
-   "phone": "937715190",
-   "sub": "Jutjats de pau"
-  },
-  {
-   "address": "Finca Can Duran",
-   "cat": "Justícia",
-   "cp": "08760",
-   "lat": "41.4977786",
-   "lon": "1.8695787",
-   "name": "CP Brians",
-   "phone": "",
-   "sub": "Jutjats i tribunals"
-  },
-  {
    "address": "C/ DE MIQUEL SERVET 23",
    "cat": "Medi ambient",
    "cp": "08635",
@@ -381,5 +331,5 @@
    "sub": "Punt TIC"
   }
  ],
- "fetched": "2026-12-25T13:33:46+01:00"
+ "fetched": "2026-12-26T12:54:33+01:00"
 }
