@@ -2810,24 +2810,6 @@
      "business"
     ]
    },
-   "949745": {
-    "budget": 30000,
-    "checked": "2026-12-25",
-    "end": "2026-12-26",
-    "id": "949745",
-    "level": "ESTADO",
-    "organ": "ICEX ESPAÑA EXPORTACIÓN E INVERSIONES, EP E.",
-    "purpose": "Comercio, Turismo y Pymes",
-    "received": "2026-12-18",
-    "region": "MINISTERIO DE ECONOMÍA, COMERCIO Y EMPRESA",
-    "start": "2026-12-18",
-    "term": "",
-    "title": "Resolución de 17 de diciembre de 2026 de ICEX España Exportación e Inversiones, E.P.E. por la que se convoca concesión de ayudas para la Participación Agrupada en la Feria Feria_Asociación SAUDI INTERNATIONAL RAIL 2027 Riad, 14 al 15 de noviembre de 2027",
-    "title_ca": "",
-    "who": [
-     "business"
-    ]
-   },
    "949755": {
     "budget": 11500,
     "checked": "2026-12-25",
@@ -3521,10 +3503,6 @@
    }
   },
   "closed": [
-   "877748",
-   "877767",
-   "877803",
-   "877869",
    "878094",
    "878106",
    "878112",
@@ -5282,6 +5260,7 @@
    "949552",
    "949619",
    "949621",
+   "949745",
    "949796",
    "949833",
    "949838",
@@ -5371,5 +5350,5 @@
    "951659"
   ]
  },
- "fetched": "2026-12-26T20:39:30+01:00"
+ "fetched": "2026-12-27T13:01:36+01:00"
 }
