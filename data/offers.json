@@ -312,19 +312,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330652"
   },
   {
-   "company": "Oficina de Treball del SOC",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-12-14",
-   "hours": "Jornada completa",
-   "salary": [
-    1857,
-    1857
-   ],
-   "title": "Electromecànic/a d'autobusos i autocars - ref. 34687",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634687"
-  },
-  {
    "company": "AKTRION IBERIA S.L.",
    "contract": "Contracte laboral temporal (3 mesos)",
    "date": "2026-12-11",
@@ -480,17 +467,17 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328002"
   },
   {
-   "company": "BonArea",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-28",
-   "hours": "Jornada parcial tarda (30 hores - jornada setmanal)",
+   "company": "FACILITY EUROPE CC, S.L.",
+   "contract": "Contracte laboral temporal (5 mesos)",
+   "date": "2026-12-28",
+   "hours": "Jornada parcial (33 hores - jornada setmanal)",
    "salary": [
-    1050,
-    1200
+    1250,
+    1255
    ],
-   "title": "Dependiente/a - cajero/a de supermercado",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327830"
+   "title": "Limpiadora/a san andreu de la barca",
+   "town": "SANT ANDREU DE LA BARCA",
+   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331292"
   },
   {
    "company": "JAN BCS, S.L",
@@ -504,19 +491,6 @@
    "title": "Tallerista coral - sant andreu de la barca (h/d)",
    "town": "SANT ANDREU DE LA BARCA",
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331129"
-  },
-  {
-   "company": "FACILITY EUROPE CC, S.L.",
-   "contract": "Contracte laboral temporal (5 mesos)",
-   "date": "2026-12-21",
-   "hours": "Jornada parcial matí (15 hores - jornada setmanal)",
-   "salary": [
-    550,
-    570
-   ],
-   "title": "Limpiador/a sant andreu de la barca",
-   "town": "SANT ANDREU DE LA BARCA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331048"
   },
   {
    "company": "Com a casa menjadors escolars S.L",
@@ -714,19 +688,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328261"
   },
   {
-   "company": "Empresa de càtering",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-10-28",
-   "hours": "Jornada parcial (3 hores - jornada diaria)",
-   "salary": [
-    400,
-    500
-   ],
-   "title": "Monitors/monitores de menjador (abrera)",
-   "town": "ABRERA",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327783"
-  },
-  {
    "company": "RESIDÈNCIA PER LA TERCERA EDAT L'ONADA SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-11-30",
@@ -791,5 +752,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2026-12-27T13:01:36+01:00"
+ "fetched": "2026-12-28T15:47:10+01:00"
 }
