@@ -3536,6 +3536,42 @@
     "who": [
      "entities"
     ]
+   },
+   "952402": {
+    "budget": 100000000,
+    "checked": "2026-12-29",
+    "end": "2027-01-29",
+    "id": "952402",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE LA PRESIDÈNCIA",
+    "purpose": "Otras actuaciones de carácter económico",
+    "received": "2026-12-29",
+    "region": "CATALUÑA",
+    "start": "",
+    "term": "15 de noviembre de 2019",
+    "title": "Plan de Pueblos 2027",
+    "title_ca": "Pla de Pobles 2027",
+    "who": [
+     "entities"
+    ]
+   },
+   "952709": {
+    "budget": 17044948.37,
+    "checked": "2026-12-29",
+    "end": "2026-12-31",
+    "id": "952709",
+    "level": "ESTADO",
+    "organ": "DIRECCIÓN GENERAL DE LA MARINA MERCANTE",
+    "purpose": "Subvenciones al transporte",
+    "received": "2026-12-29",
+    "region": "MINISTERIO DE TRANSPORTES Y MOVILIDAD SOSTENIBLE",
+    "start": "2026-01-01",
+    "term": "",
+    "title": "Bonificaciones al transporte marítimo regular de pasajeros miembros de FAMILIAS NUMEROSAS 2026",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
    }
   },
   "closed": [
@@ -5423,8 +5459,15 @@
    "952028",
    "952029",
    "952030",
-   "952132"
+   "952132",
+   "952434",
+   "952435",
+   "952436",
+   "952610",
+   "952704",
+   "952719",
+   "952721"
   ]
  },
- "fetched": "2026-12-29T14:54:33+01:00"
+ "fetched": "2026-12-29T22:54:32+01:00"
 }
