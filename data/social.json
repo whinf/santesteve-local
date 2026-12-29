@@ -7,7 +7,7 @@
     "published": "2026-11-12",
     "short": false,
     "title": "Ple extraordinari 12 novembre 2026",
-    "views": 1202
+    "views": 1203
    },
    {
     "channel": "rtv10",
@@ -91,14 +91,6 @@
    },
    {
     "channel": "rtv10",
-    "id": "yGtVFAUGYiM",
-    "published": "2026-06-26",
-    "short": true,
-    "title": "Premis Sesrovirencs de l'any 2025",
-    "views": 35
-   },
-   {
-    "channel": "rtv10",
     "id": "MlvtCpZn27I",
     "published": "2026-10-15",
     "short": true,
@@ -120,8 +112,16 @@
     "short": true,
     "title": "Balls gallegos i aragonesos",
     "views": 26
+   },
+   {
+    "channel": "rtv10",
+    "id": "kDNaM9G61_8",
+    "published": "2026-12-29",
+    "short": false,
+    "title": "Concert 50è aniversari Coral Sant Esteve. 26.12.2026",
+    "views": 5
    }
   ]
  },
- "fetched": "2026-12-29T01:17:08+01:00"
+ "fetched": "2026-12-29T14:54:33+01:00"
 }

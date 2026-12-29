@@ -1,105 +1,6 @@
 {
  "data": [
   {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 14.8,
-   "org": "Ajuntament de Molins de Rei",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Cap del negociat d'informàtica",
-   "url": "https://cido.diba.cat/oposicions/22561119"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 20.6,
-   "org": "Ajuntament de Sant Joan Despí",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça d'Arquitecte",
-   "url": "https://cido.diba.cat/oposicions/22629130"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 12.8,
-   "org": "Ajuntament de Vallirana",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà - Intervenció",
-   "url": "https://cido.diba.cat/oposicions/21485826"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 12.8,
-   "org": "Ajuntament de Vallirana",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà - Tresoreria",
-   "url": "https://cido.diba.cat/oposicions/21485829"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A2",
-   "kind": "Funcionari",
-   "km": 12.8,
-   "org": "Ajuntament de Vallirana",
-   "places": 1,
-   "pool": true,
-   "title": "1 plaça de Tècnic mitjà reactivació econòmica",
-   "url": "https://cido.diba.cat/oposicions/18050707"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Funcionari interí",
-   "km": 22.3,
-   "org": "Generalitat de Catalunya - Departament d'Esports",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Tècnic superior a l'Assessoria Jurídica (Esplugues de Llobregat)",
-   "url": "https://cido.diba.cat/oposicions/22678268"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Clinical Research Technician - AECC Prehabilitation Project",
-   "url": "https://cido.diba.cat/oposicions/22654039"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "C1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Research Technician - Molecular Epidemiology and Genetics Unit",
-   "url": "https://cido.diba.cat/oposicions/22654053"
-  },
-  {
-   "end": "2026-12-28",
-   "group": "A1",
-   "kind": "Laboral temporal",
-   "km": 25.7,
-   "org": "Institut d'Investigació Biomèdica de Bellvitge (IDIBELL)",
-   "places": 1,
-   "pool": false,
-   "title": "1 plaça de Study Coordinator in Nuclear Medicine Department",
-   "url": "https://cido.diba.cat/oposicions/22654077"
-  },
-  {
    "end": "2026-12-29",
    "group": "A2",
    "kind": "Funcionari",
@@ -695,6 +596,17 @@
   },
   {
    "end": "2027-01-08",
+   "group": "Agrupacions professionals",
+   "kind": "Interí o temporal",
+   "km": 13.0,
+   "org": "Ajuntament de Cervelló",
+   "places": 0,
+   "pool": true,
+   "title": "Borsa de treball de places d'Operari polivalent",
+   "url": "https://cido.diba.cat/oposicions/22728777"
+  },
+  {
+   "end": "2027-01-08",
    "group": "A2",
    "kind": "Funcionari",
    "km": 19.0,
@@ -936,6 +848,17 @@
    "url": "https://cido.diba.cat/oposicions/22715018"
   },
   {
+   "end": "2027-01-27",
+   "group": "A2",
+   "kind": "Laboral",
+   "km": 22.5,
+   "org": "Ajuntament de Cornellà de Llobregat",
+   "places": 2,
+   "pool": true,
+   "title": "2 places de Logopeda",
+   "url": "https://cido.diba.cat/oposicions/21825933"
+  },
+  {
    "end": "2027-01-28",
    "group": "C2",
    "kind": "Laboral temporal",
@@ -945,6 +868,50 @@
    "pool": false,
    "title": "10 places d'Auxiliar administratiu",
    "url": "https://cido.diba.cat/oposicions/22645378"
+  },
+  {
+   "end": "2027-01-28",
+   "group": "C2",
+   "kind": "Funcionari",
+   "km": 25.7,
+   "org": "Ajuntament del Prat de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça d'Oficial mecànic",
+   "url": "https://cido.diba.cat/oposicions/21981441"
+  },
+  {
+   "end": "2027-01-28",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 25.7,
+   "org": "Ajuntament del Prat de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic mitjà de gestió",
+   "url": "https://cido.diba.cat/oposicions/22705783"
+  },
+  {
+   "end": "2027-01-28",
+   "group": "A2",
+   "kind": "Funcionari",
+   "km": 25.7,
+   "org": "Ajuntament del Prat de Llobregat",
+   "places": 1,
+   "pool": true,
+   "title": "1 plaça de Tècnic mitjà de residus",
+   "url": "https://cido.diba.cat/oposicions/21996591"
+  },
+  {
+   "end": "2027-01-28",
+   "group": "Agrupacions professionals",
+   "kind": "Laboral",
+   "km": 25.7,
+   "org": "Ajuntament del Prat de Llobregat",
+   "places": 6,
+   "pool": true,
+   "title": "6 places de Conserge",
+   "url": "https://cido.diba.cat/oposicions/20864534"
   },
   {
    "end": "2027-01-31",
@@ -991,5 +958,5 @@
    "url": "https://cido.diba.cat/oposicions/22648544"
   }
  ],
- "fetched": "2026-12-28T15:47:10+01:00"
+ "fetched": "2026-12-29T14:54:33+01:00"
 }

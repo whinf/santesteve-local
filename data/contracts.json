@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 43950.0,
+   "date": "2026-12-28",
+   "deadline": "2027-01-29T14:30",
+   "id": "4879414/2886/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Contracte de serveis per la realització de les inspeccions de les activitats incloses dins del pla de verificació de l’ajuntament de sant esteve sesrovires",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/e4e7e4c4-6ea3-4b00-ab5f-600f0ef27716/300982818",
+   "winners": []
+  },
+  {
    "amount": 1469100.78,
    "date": "2026-12-22",
    "deadline": "2026-04-08T13:00",
@@ -706,5 +719,5 @@
    ]
   }
  ],
- "fetched": "2026-12-29T01:17:08+01:00"
+ "fetched": "2026-12-29T14:54:33+01:00"
 }
