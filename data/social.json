@@ -83,6 +83,14 @@
    },
    {
     "channel": "rtv10",
+    "id": "kDNaM9G61_8",
+    "published": "2026-12-29",
+    "short": false,
+    "title": "Concert 50è aniversari Coral Sant Esteve. 26.12.2026",
+    "views": 46
+   },
+   {
+    "channel": "rtv10",
     "id": "jUdIlQoxONk",
     "published": "2026-07-15",
     "short": true,
@@ -107,14 +115,6 @@
    },
    {
     "channel": "rtv10",
-    "id": "kDNaM9G61_8",
-    "published": "2026-12-29",
-    "short": false,
-    "title": "Concert 50è aniversari Coral Sant Esteve. 26.12.2026",
-    "views": 30
-   },
-   {
-    "channel": "rtv10",
     "id": "n4rQuTf0CDU",
     "published": "2026-07-14",
     "short": true,
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-29T22:54:32+01:00"
+ "fetched": "2026-12-30T14:06:23+01:00"
 }

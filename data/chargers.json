@@ -2,10 +2,10 @@
  "data": [
   {
    "access": "targeta",
-   "address": "Calle de Isaac Peral",
-   "lat": "41.50124",
-   "lon": "1.88388",
-   "name": "Atlante - Nieves Sant Esteve",
+   "address": "Carrer Pou del Merli, 58,",
+   "lat": "41.478863",
+   "lon": "1.896761",
+   "name": "Ajuntament de Martorell - XCHARGE EdRR 17",
    "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
    "speed": "superRAPID i semiRAPID"
   },
@@ -20,15 +20,6 @@
   },
   {
    "access": "targeta",
-   "address": "Carrer Pou del Merli, 58,",
-   "lat": "41.478863",
-   "lon": "1.896761",
-   "name": "Ajuntament de Martorell - XCHARGE EdRR 17",
-   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "superRAPID i semiRAPID"
-  },
-  {
-   "access": "targeta",
    "address": "Carrer Martorell, 08635 Sant Esteve Sesrov...",
    "lat": "41.49304",
    "lon": "1.87452",
@@ -38,12 +29,12 @@
   },
   {
    "access": "targeta",
-   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
-   "lat": "41.492126",
-   "lon": "1.848447",
-   "name": "21XP22T3KK4AM00312",
+   "address": "Calle de Isaac Peral",
+   "lat": "41.50124",
+   "lon": "1.88388",
+   "name": "Atlante - Nieves Sant Esteve",
    "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
-   "speed": "semiRAPID"
+   "speed": "superRAPID i semiRAPID"
   },
   {
    "access": "targeta",
@@ -56,6 +47,15 @@
   },
   {
    "access": "targeta",
+   "address": "CLUB DE GOLF BARCELONA Av. Golf Masia Bach",
+   "lat": "41.492126",
+   "lon": "1.848447",
+   "name": "21XP22T3KK4AM00312",
+   "operator": "Institut Català d'Energia - Ajuntament de Sant Esteve Sesrovires",
+   "speed": "semiRAPID"
+  },
+  {
+   "access": "targeta",
    "address": "Calle de Isaac Peral",
    "lat": "41.50124",
    "lon": "1.88388",
@@ -64,5 +64,5 @@
    "speed": "superRAPID i semiRAPID"
   }
  ],
- "fetched": "2026-12-29T14:54:33+01:00"
+ "fetched": "2026-12-30T14:06:23+01:00"
 }

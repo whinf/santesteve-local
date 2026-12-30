@@ -1,6 +1,19 @@
 {
  "data": [
   {
+   "amount": 9893.52,
+   "date": "2026-12-29",
+   "deadline": "2026-11-23T14:30",
+   "id": "4879414/2880/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Expedient en avaluació",
+   "title": "Servei de monitoratge i control d’accés pel “Jovinfant” que organitza l’ajuntament de Sant Esteve Sesrovires",
+   "type": "Serveis",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ada51912-44d0-4569-ab51-b04dc2e21dca/300984781",
+   "winners": []
+  },
+  {
    "amount": 43950.0,
    "date": "2026-12-28",
    "deadline": "2027-01-29T14:30",
@@ -67,19 +80,6 @@
    "title": "Servei d’assessorament extern en contractació pública municipal",
    "type": "Serveis",
    "url": "https://contractaciopublica.cat/ca/detall-publicacio/0db024db-b4bc-4c5c-b9bd-5130c87c8627/300938791",
-   "winners": []
-  },
-  {
-   "amount": 9893.52,
-   "date": "2026-11-06",
-   "deadline": "2026-11-23T14:30",
-   "id": "4879414/2880/2026",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Esteve Sesrovires",
-   "phase": "Anunci de licitació",
-   "title": "Servei de monitoratge i control d’accés pel “Jovinfant” que organitza l’ajuntament de Sant Esteve Sesrovires",
-   "type": "Serveis",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/ada51912-44d0-4569-ab51-b04dc2e21dca/300927908",
    "winners": []
   },
   {
@@ -719,5 +719,5 @@
    ]
   }
  ],
- "fetched": "2026-12-29T14:54:33+01:00"
+ "fetched": "2026-12-30T14:06:23+01:00"
 }
