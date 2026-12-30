@@ -2648,6 +2648,24 @@
      "entities"
     ]
    },
+   "949202": {
+    "budget": 15000,
+    "checked": "2026-12-30",
+    "end": "",
+    "id": "949202",
+    "level": "ESTADO",
+    "organ": "CONSEJO DE ADMINISTRACIÓN DEL PATRIMONIO NACIONAL",
+    "purpose": "Educación",
+    "received": "2026-12-16",
+    "region": "MINISTERIO DE LA PRESIDENCIA, JUSTICIA Y RELACIONES CON LAS CORTES",
+    "start": "",
+    "term": "15 días naturales a partir del día siguiente a la publicación en el BOE",
+    "title": "Convocatoria Beca Nacional Fundación Iberdrola España - Patrimonio Nacional de Formación e Investigación en Restauración de Textiles",
+    "title_ca": "",
+    "who": [
+     "people"
+    ]
+   },
    "949435": {
     "budget": 3000000,
     "checked": "2026-12-24",
@@ -3553,6 +3571,78 @@
     "title_ca": "",
     "who": [
      "people"
+    ]
+   },
+   "953007": {
+    "budget": 86238506.02,
+    "checked": "2026-12-30",
+    "end": "2027-02-11",
+    "id": "953007",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-18",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953009": {
+    "budget": 36122107.04,
+    "checked": "2026-12-30",
+    "end": "2027-02-25",
+    "id": "953009",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-02-01",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953011": {
+    "budget": 125793150.92,
+    "checked": "2026-12-30",
+    "end": "2027-02-18",
+    "id": "953011",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
+    ]
+   },
+   "953039": {
+    "budget": 50936440.4,
+    "checked": "2026-12-30",
+    "end": "2027-02-18",
+    "id": "953039",
+    "level": "AUTONOMICA",
+    "organ": "DEPARTAMENT DE DRETS SOCIALS I INCLUSIÓ",
+    "purpose": "Servicios Sociales y Promoción Social",
+    "received": "2026-12-30",
+    "region": "CATALUÑA",
+    "start": "2027-01-25",
+    "term": "20 días hábiles a partir del día siguiente de la publicación de la convocatoria",
+    "title": "Convocatoria ordinaria anticipada de subvenciones a entidades del ámbito de políticas sociales del Departamento de Derechos Sociales e Inclusión para los ejercicios 2027 y 2028",
+    "title_ca": "Convocatòria ordinària anticipada de subvencions a entitats de l'àmbit de polítiques socials del Departament de Drets Socials i Inclusió per als exercicis 2027 i 2028",
+    "who": [
+     "entities"
     ]
    }
   },
@@ -5439,8 +5529,18 @@
    "952610",
    "952704",
    "952719",
-   "952721"
+   "952721",
+   "952888",
+   "952898",
+   "952903",
+   "952918",
+   "952999",
+   "953015",
+   "953022",
+   "953024",
+   "953071",
+   "953148"
   ]
  },
- "fetched": "2026-12-30T14:06:23+01:00"
+ "fetched": "2026-12-30T22:38:39+01:00"
 }
