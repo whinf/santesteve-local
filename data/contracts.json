@@ -1,6 +1,58 @@
 {
  "data": [
   {
+   "amount": 81382.19,
+   "date": "2026-12-30",
+   "deadline": "2027-01-29T14:30",
+   "id": "4879414/6385/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Obres d'execució del projecte modificat per a la restauració de façanes a la llar d'infants la ginesta a sant esteve sesrovires",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/8b7ec40b-7e92-4135-a31d-77837a6500d5/300983453",
+   "winners": []
+  },
+  {
+   "amount": 41440.71,
+   "date": "2026-12-30",
+   "deadline": "2027-01-29T14:30",
+   "id": "4879414/6285/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Subministrament i instal·lació de punts de videovigilància i la seva integració al VMS de la Policia Local, al municipi de Sant Esteve Sesrovires.",
+   "type": "Subministraments",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/3fed2f4b-12e1-4d38-a9de-8f0cd87a991e/300984476",
+   "winners": []
+  },
+  {
+   "amount": 29492.25,
+   "date": "2026-12-30",
+   "deadline": "2027-01-29T14:30",
+   "id": "4879414/6198/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Obres d’instal·lació del sistema de climatització de la sala polivalent del casal social de vallserrat",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/1c9c4df1-81ad-4107-bd65-2ca31da1a2c2/300984382",
+   "winners": []
+  },
+  {
+   "amount": 1166418.95,
+   "date": "2026-12-30",
+   "deadline": "2027-01-29T14:30",
+   "id": "4879414/5214/2026",
+   "lots": 0,
+   "organ": "Ajuntament de Sant Esteve Sesrovires",
+   "phase": "Anunci de licitació",
+   "title": "Obres de la fase 2 (carrer Joan Maragall i carrer Quatre Vents) del projecte executiu per a la reurbanització del barri de la Coma de Sant Esteve Sesrovires",
+   "type": "Obres",
+   "url": "https://contractaciopublica.cat/ca/detall-publicacio/f55f9448-65b3-4752-b4e7-2da9bbd01489/300983630",
+   "winners": []
+  },
+  {
    "amount": 9893.52,
    "date": "2026-12-29",
    "deadline": "2026-11-23T14:30",
@@ -702,22 +754,7 @@
    "winners": [
     "SOGESA INSTALACIONES INTEGRALES, SAU"
    ]
-  },
-  {
-   "amount": 41501.25,
-   "date": "2025-11-25",
-   "deadline": "2025-10-30T14:30",
-   "id": "4879414/4782/2025",
-   "lots": 0,
-   "organ": "Ajuntament de Sant Esteve Sesrovires",
-   "phase": "Adjudicació",
-   "title": "Subministrament en règim d’arrendament d’enllumenat decoratiu i el servei de muntatge, desmuntatge i manteniment dels elements d’ornamentació de nadal de sant esteve sesrovires",
-   "type": "Subministraments",
-   "url": "https://contractaciopublica.cat/ca/detall-publicacio/4b6b0cb2-fe26-4d2d-8ce0-1cbd6d773ed4/300629134",
-   "winners": [
-    "SERVEI PAPIOL JPS, SL"
-   ]
   }
  ],
- "fetched": "2026-12-30T22:38:39+01:00"
+ "fetched": "2026-12-31T14:26:37+01:00"
 }
