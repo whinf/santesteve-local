@@ -15,7 +15,7 @@
     "published": "2026-10-01",
     "short": false,
     "title": "Ple ordinari 30 setembre 2026",
-    "views": 1008
+    "views": 1009
    },
    {
     "channel": "rtv10",
@@ -23,7 +23,7 @@
     "published": "2026-10-05",
     "short": false,
     "title": "Ple extraordinari 5 octubre 2026",
-    "views": 688
+    "views": 689
    },
    {
     "channel": "rtv10",
@@ -31,7 +31,7 @@
     "published": "2026-11-30",
     "short": false,
     "title": "Ple ordinari 30 novembre 2026",
-    "views": 669
+    "views": 670
    },
    {
     "channel": "rtv10",
@@ -71,7 +71,7 @@
     "published": "2026-12-29",
     "short": false,
     "title": "Concert 50è aniversari Coral Sant Esteve. 26.12.2026",
-    "views": 104
+    "views": 115
    },
    {
     "channel": "rtv10",
@@ -123,5 +123,5 @@
    }
   ]
  },
- "fetched": "2026-12-31T22:30:16+01:00"
+ "fetched": "2027-01-01T14:54:58+01:00"
 }
