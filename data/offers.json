@@ -440,32 +440,6 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328268"
   },
   {
-   "company": "Empresa sector alimentari",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada parcial (10 hores - jornada setmanal)",
-   "salary": [
-    350,
-    450
-   ],
-   "title": "Dependiente/a - cajero/a de supermercado",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328003"
-  },
-  {
-   "company": "Empresa sector alimentari",
-   "contract": "Contracte laboral indefinit",
-   "date": "2026-11-02",
-   "hours": "Jornada parcial tarda (36 hores - jornada setmanal)",
-   "salary": [
-    1250,
-    1400
-   ],
-   "title": "Dependiente/a - cajero/a de supermercado",
-   "town": "MARTORELL",
-   "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328002"
-  },
-  {
    "company": "ONTIME CATALUNYA SL",
    "contract": "Contracte laboral indefinit",
    "date": "2026-12-29",
@@ -751,5 +725,5 @@
    "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330166"
   }
  ],
- "fetched": "2027-01-01T14:54:58+01:00"
+ "fetched": "2027-01-02T13:36:06+01:00"
 }

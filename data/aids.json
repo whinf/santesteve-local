@@ -1378,24 +1378,6 @@
      "entities"
     ]
    },
-   "946956": {
-    "budget": 344358,
-    "checked": "2027-01-01",
-    "end": "",
-    "id": "946956",
-    "level": "ESTADO",
-    "organ": "SUBSECRETARÍA DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "purpose": "Educación",
-    "received": "2026-12-04",
-    "region": "MINISTERIO DE ASUNTOS EXTERIORES, UNIÓN EUROPEA Y COOPERACIÓN",
-    "start": "",
-    "term": "15 días hábiles a partir de la publicación del extracto de convocatoria en el BOE",
-    "title": "Orden de 3 de diciembre de 2026, por la que se aprueba la convocatoria del programa de becas de prácticas 2027 para nacionales españoles Másteres ED y CEI",
-    "title_ca": "",
-    "who": [
-     "people"
-    ]
-   },
    "947012": {
     "budget": 77446.69,
     "checked": "2027-01-01",
@@ -4390,6 +4372,7 @@
    "946870",
    "946871",
    "946952",
+   "946956",
    "946980",
    "947299",
    "947344",
@@ -4601,5 +4584,5 @@
    "953148"
   ]
  },
- "fetched": "2027-01-01T22:48:51+01:00"
+ "fetched": "2027-01-02T13:36:06+01:00"
 }
